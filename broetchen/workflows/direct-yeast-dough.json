@@ -65,13 +65,13 @@
       "operation": "prepare",
       "title": {"en": "Set up and weigh", "de": "Alles bereitstellen und abwiegen"},
       "instruction": {
-        "en": "While the oven is cold, take everything out of it. The tray will go in at the middle level. If it does not hold in the side rails by itself, push one wire rack in there now. Keep another rack outside for cooling. If you have only one, that is fine: it is lifted out after baking, and the rolls cool on it. Check that all the rolls fit on the tray: nine of them, in three rows of three, need about 45 × 37 cm. On a smaller tray stop here and plan fewer rolls. Then clear and wash the worktop and wash your hands. Take two small dishes for salt and yeast, and weigh each ingredient separately. Put a timer, a towel, a dough scraper or blunt knife, tape for marking the bowl and a little extra flour within reach: your hands will be sticky soon. Do not eat raw flour or raw dough.",
-        "de": "Räum den kalten Ofen ganz leer. Das Blech kommt später auf die mittlere Ebene. Hält es dort nicht von selbst in den seitlichen Schienen, schieb jetzt einen Rost ein. Ein weiterer Rost bleibt draußen zum Auskühlen. Hast du nur einen, geht das auch: Er kommt nach dem Backen heraus, und die Brötchen kühlen darauf aus. Prüf, ob alle Brötchen aufs Blech passen: Neun Stück in drei Reihen zu je drei brauchen etwa 45 × 37 cm. Ist das Blech kleiner, hör hier auf und plane weniger Brötchen. Dann Arbeitsfläche frei räumen und abwaschen und Hände waschen. Nimm zwei kleine Schälchen für Salz und Hefe und wieg jede Zutat einzeln ab. Leg Timer, Handtuch, Teigschaber oder stumpfes Messer, Klebeband für die Schüssel und etwas Mehl zum Stäuben in Reichweite, denn gleich kleben die Hände. Rohes Mehl und rohen Teig nicht essen."
+        "en": "While the oven is cold, take everything out of it. The tray will go in at the middle level. If it does not hold in the side rails by itself, push in an oven rack now, the kind that belongs to your oven. A separate cooling rack must not go in: it may have a coating or plastic feet. If the tray needs an oven rack and you have none, stop here. Keep a rack outside for cooling. If the oven rack is your only one, that is fine: it is lifted out after baking, and the rolls cool on it. Check that all the rolls fit on the tray: nine of them, in three rows of three, need about 45 × 37 cm. On a smaller tray stop here and plan fewer rolls. Then clear and wash the worktop and wash your hands. Take two small dishes for salt and yeast, and weigh each ingredient separately. Put a timer, a towel, a dough scraper or blunt knife, tape for marking the bowl and a little extra flour within reach: your hands will be sticky soon. Do not eat raw flour or raw dough.",
+        "de": "Räum den kalten Ofen ganz leer. Das Blech kommt später auf die mittlere Ebene. Hält es dort nicht von selbst in den seitlichen Schienen, schieb jetzt einen Ofenrost ein, also einen, der zu deinem Ofen gehört. Ein eigenes Kuchengitter darf nicht hinein, denn es kann eine Beschichtung oder Plastikfüße haben. Braucht das Blech einen Ofenrost und du hast keinen, hör hier auf. Ein Rost bleibt draußen zum Auskühlen. Ist der Ofenrost dein einziger, geht das auch: Er kommt nach dem Backen heraus, und die Brötchen kühlen darauf aus. Prüf, ob alle Brötchen aufs Blech passen: Neun Stück in drei Reihen zu je drei brauchen etwa 45 × 37 cm. Ist das Blech kleiner, hör hier auf und plane weniger Brötchen. Dann Arbeitsfläche frei räumen und abwaschen und Hände waschen. Nimm zwei kleine Schälchen für Salz und Hefe und wieg jede Zutat einzeln ab. Leg Timer, Handtuch, Teigschaber oder stumpfes Messer, Klebeband für die Schüssel und etwas Mehl zum Stäuben in Reichweite, denn gleich kleben die Hände. Rohes Mehl und rohen Teig nicht essen."
       },
       "duration_minutes": {"min": 10, "max": 20, "earliest": 5},
       "readiness": [
         {"en": "Every ingredient is weighed and stands in front of you.", "de": "Alle Zutaten stehen abgewogen vor dir."},
-        {"en": "Nothing is in the oven except a rack for the tray, if your tray needs one.", "de": "Im Ofen ist nichts außer einem Rost fürs Blech, falls dein Blech einen braucht."}
+        {"en": "Nothing is in the oven except an oven rack for the tray, if your tray needs one.", "de": "Im Ofen ist nichts außer einem Ofenrost fürs Blech, falls dein Blech einen braucht."}
       ],
       "check_in": {"en": "Is everything weighed and the oven cleared?", "de": "Ist alles abgewogen und der Ofen ausgeräumt?"},
       "equipment": ["scale", "bowl", "baking-tray", "wire-rack", "knife", "oven-gloves", "tea-towel"],
@@ -259,7 +259,7 @@
       "title": {"en": "Moisten and load", "de": "Befeuchten und in den Ofen schieben"},
       "instruction": {
         "en": "Spray the rolls with water, brush them gently or stroke them with wet, clean hands, on the worktop and well away from the oven. Wipe up drips and dry your hands. Put on dry, sound oven gloves. Stand to the side, open the door and let the hot air out, slide the tray onto the middle shelf and close the door. Never spray or pour water into the hot oven. Start your timer.",
-        "de": "Brötchen auf der Arbeitsfläche, ein gutes Stück vom Ofen entfernt, mit Wasser besprühen, sanft bepinseln oder mit nassen, sauberen Händen einstreichen. Tropfen aufwischen und Hände abtrocknen. Trockene, heile Ofenhandschuhe anziehen. Seitlich hinstellen, Tür öffnen, die heiße Luft entweichen lassen, Blech in die Mitte schieben und Tür schließen. Niemals Wasser in den heißen Ofen sprühen oder gießen. Timer starten."
+        "de": "Brötchen auf der Arbeitsfläche, ein gutes Stück vom Ofen entfernt, mit Wasser besprühen, sanft bepinseln oder mit nassen, sauberen Händen einstreichen. Tropfen aufwischen und Hände abtrocknen. Trockene, unbeschädigte Ofenhandschuhe anziehen. Seitlich hinstellen, Tür öffnen, die heiße Luft entweichen lassen, Blech in die Mitte schieben und Tür schließen. Niemals Wasser in den heißen Ofen sprühen oder gießen. Timer starten."
       },
       "duration_minutes": {"min": 1, "max": 3, "earliest": 1},
       "readiness": [
@@ -296,7 +296,7 @@
       "title": {"en": "Let the steam out", "de": "Dampf ablassen"},
       "instruction": {
         "en": "First check that the heat-proof place for the tray is still free. Hot steam comes out of the door, and you may not see it. Put on dry, sound oven gloves, stand to the side and keep your face and children away. Open the door slowly and wait a few seconds. If one side is darker, take the tray out, set it down on that place and put it back with the front now at the back. Shut the door.",
-        "de": "Prüf zuerst, ob der hitzefeste Platz für das Blech noch frei ist. Aus der Tür kommt heißer Dampf, den man nicht immer sieht. Trockene, heile Ofenhandschuhe anziehen, seitlich stehen, Gesicht und Kinder fernhalten. Tür langsam öffnen und ein paar Sekunden warten. Ist eine Seite dunkler, nimm das Blech heraus, stell es auf diesen Platz und schieb es so wieder hinein, dass die vordere Seite jetzt hinten ist. Tür wieder schließen."
+        "de": "Prüf zuerst, ob der hitzefeste Platz für das Blech noch frei ist. Aus der Tür kommt heißer Dampf, den man nicht immer sieht. Trockene, unbeschädigte Ofenhandschuhe anziehen, seitlich stehen, Gesicht und Kinder fernhalten. Tür langsam öffnen und ein paar Sekunden warten. Ist eine Seite dunkler, nimm das Blech heraus, stell es auf diesen Platz und schieb es so wieder hinein, dass die vordere Seite jetzt hinten ist. Tür wieder schließen."
       },
       "duration_minutes": {"min": 1, "max": 2, "earliest": 0.5},
       "readiness": [
@@ -333,8 +333,8 @@
       "operation": "cool",
       "title": {"en": "Take the rolls out", "de": "Brötchen herausnehmen"},
       "instruction": {
-        "en": "Check that the heat-proof place is free. With dry, sound oven gloves lift the tray out, put it down there, and switch the oven off. If your only rack is in the oven, lift it out now, still with the gloves, and put it beside the tray. Close the oven door. Move the rolls to the rack with the gloves on. The tray stays hot for a long time: leave it where nobody will touch it.",
-        "de": "Prüf, ob der hitzefeste Platz frei ist. Blech mit trockenen, heilen Ofenhandschuhen herausheben, dort abstellen und den Ofen ausschalten. Steckt dein einziger Rost im Ofen, heb ihn jetzt heraus, weiter mit Handschuhen, und leg ihn neben das Blech. Ofentür schließen. Brötchen mit den Handschuhen auf den Rost legen. Das Blech bleibt lange heiß: Lass es dort stehen, wo niemand hinfasst."
+        "en": "Check that the heat-proof place is free, with room for the rack too if your only one is in the oven. With dry, sound oven gloves lift the tray out, put it down there, and switch the oven off. If your only rack is in the oven, lift it out now, still with the gloves, and put it on its heat-proof place beside the tray. It is as hot as the oven. Close the oven door. Move the rolls to the rack with the gloves on. Tray and oven rack stay hot for a long time: leave them where nobody will touch it.",
+        "de": "Prüf, ob der hitzefeste Platz frei ist, auch für den Rost, falls dein einziger im Ofen steckt. Blech mit trockenen, unbeschädigten Ofenhandschuhen herausheben, dort abstellen und den Ofen ausschalten. Steckt dein einziger Rost im Ofen, heb ihn jetzt heraus, weiter mit Handschuhen, und leg ihn auf seinen hitzefesten Platz neben dem Blech. Er ist so heiß wie der Ofen. Ofentür schließen. Brötchen mit den Handschuhen auf den Rost legen. Blech und Ofenrost bleiben lange heiß: Lass sie dort, wo niemand hinfasst."
       },
       "duration_minutes": {"min": 1, "max": 4, "earliest": 1},
       "readiness": [
@@ -422,8 +422,8 @@
       "id": "preheat",
       "title": {"en": "Preheat the oven", "de": "Ofen vorheizen"},
       "instruction": {
-        "en": "Do this with clean hands. Check that nothing is in the oven except a rack for the tray, if it needs one. Then set the heat and temperature from your plan. The tray stays outside.",
-        "de": "Mach das mit sauberen Händen. Prüf, dass nichts im Ofen ist außer einem Rost fürs Blech, falls es einen braucht. Dann Heizart und Temperatur aus deinem Plan einstellen. Das Blech bleibt draußen."
+        "en": "Do this with clean hands. Check that nothing is in the oven except an oven rack for the tray, if it needs one. Then set the heat and temperature from your plan. The tray stays outside.",
+        "de": "Mach das mit sauberen Händen. Prüf, dass nichts im Ofen ist außer einem Ofenrost fürs Blech, falls es einen braucht. Dann Heizart und Temperatur aus deinem Plan einstellen. Das Blech bleibt draußen."
       },
       "duration_minutes": 30,
       "start_at": {"step": "shape", "offset_minutes": 0},
@@ -435,8 +435,8 @@
       "id": "clear-hot-place",
       "title": {"en": "Make room for the hot tray", "de": "Platz für das heiße Blech schaffen"},
       "instruction": {
-        "en": "Clear a heat-proof place for the hot tray, for example on the hob if it is off and cold. Put the wire rack for cooling beside it. If your only rack is in the oven, leave space for it there. You need this before you open the oven door.",
-        "de": "Mach einen hitzefesten Platz für das heiße Blech frei, zum Beispiel auf dem ausgeschalteten, kalten Herd. Stell den Rost zum Auskühlen daneben. Steckt dein einziger Rost im Ofen, lass dort Platz für ihn. Das alles brauchst du, bevor du die Ofentür öffnest."
+        "en": "Clear a heat-proof place for the hot tray, for example on the hob if it is off and cold. Put the wire rack for cooling beside it. If your only rack is in the oven, leave heat-proof space for it too: it comes out as hot as the oven. You need this before you open the oven door.",
+        "de": "Mach einen hitzefesten Platz für das heiße Blech frei, zum Beispiel auf dem ausgeschalteten, kalten Herd. Stell den Rost zum Auskühlen daneben. Steckt dein einziger Rost im Ofen, lass auch für ihn hitzefesten Platz: Er kommt so heiß heraus, wie der Ofen ist. Das alles brauchst du, bevor du die Ofentür öffnest."
       },
       "duration_minutes": 3,
       "start_at": {"step": "bake-closed", "offset_minutes": 0},

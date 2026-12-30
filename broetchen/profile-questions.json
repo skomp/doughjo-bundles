@@ -86,7 +86,7 @@
     },
     {
       "id": "small-tools",
-      "question": {"en": "Which of these do you have: large bowl, sharp knife, wire rack, dry oven gloves without holes, clean tea towel?", "de": "Was davon hast du: große Schüssel, scharfes Messer, Rost zum Auskühlen, trockene, heile Ofenhandschuhe, sauberes Geschirrtuch?"},
+      "question": {"en": "Which of these do you have: large bowl, sharp knife, wire rack, dry oven gloves without holes, clean tea towel?", "de": "Was davon hast du: große Schüssel, scharfes Messer, Rost zum Auskühlen, trockene, unbeschädigte Ofenhandschuhe, sauberes Geschirrtuch?"},
       "kind": "text",
       "why": {"en": "These are all the tools you need. An oven rack is fine for cooling.", "de": "Mehr Werkzeug brauchst du nicht. Zum Auskühlen reicht ein Ofenrost."}
     },

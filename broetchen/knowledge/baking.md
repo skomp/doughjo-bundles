@@ -22,4 +22,4 @@ Why 220 °C? Opened recipes range from 210 °C for about 30 minutes in a home ov
 
 **Ovens differ.** The set temperature may not be the real one. Note which corner browns first.
 
-**Cooling.** On a rack, uncovered. If the only rack held the tray in the oven, lift it out with gloves after the tray and use that. Moisture still leaves and the crumb sets; bread cut hot can seem gummy [ka-done]. 45 minutes for small rolls is a rule of thumb. Crust softens over hours. To refresh, a few minutes in a hot oven.
+**Cooling.** On a rack, uncovered. If the oven rack that held the tray is the only one, lift it out with gloves after the tray, put it on a heat-proof place and use that. A separate cooling rack does not go into the oven: it may have a coating or plastic feet. Moisture still leaves and the crumb sets; bread cut hot can seem gummy [ka-done]. 45 minutes for small rolls is a rule of thumb. Crust softens over hours. To refresh, a few minutes in a hot oven.
