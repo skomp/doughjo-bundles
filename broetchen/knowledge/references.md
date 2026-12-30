@@ -1,0 +1,38 @@
+# Sources
+
+Every page here was opened on 2026-12-30 while this bundle was written. Claims without a tag in the other files are rules of thumb. No source gives the baseline recipe; it is an untested hypothesis.
+
+| Tag | Source | Supports |
+|---|---|---|
+| hessen-school | "Herstellung von Weizenbrot und Weizenkleingebäck, Lösungsblatt", teaching material, Bildungsserver Hessen. https://djaco.bildung.hessen.de/materialien/beruf/gastgewerbe/fachstufe/weizenkleingeback/weizenkleingeback-losungen.pdf | Roll dough with 58% water, 4% yeast, 2% salt; water temperature formula; 25 °C dough; signs of kneaded dough |
+| weinheim | "Weizenbrötchen aus traditioneller Herstellung", Akademie Deutsches Bäckerhandwerk Weinheim. https://akademie-weinheim.de/fileadmin/editorial-content/documents/Rezept/Weizenbroetchen_aus_traditioneller_Herstellung.PDF | Bakery recipe with preferments: about 3% yeast, 24 to 25 °C dough, 30 + 30 + 55 minutes, 240 °C, 18 to 20 minutes |
+| kuechengoetter-kaiser | "Kaiserbrötchen", Küchengötter. https://www.kuechengoetter.de/rezepte/download/Kaiserbroetchen-63837.pdf | Ten rolls from 500 g flour, 10 minutes kneading by hand, 210 °C for about 30 minutes, rolls sprayed with water |
+| kuechengoetter-gf | "Weißbrötchen oder Weißbrot", Küchengötter. https://www.kuechengoetter.de/rezepte/download/Weissbroetchen-oder-Weissbrot-11192.pdf | Only for 225 °C or 200 °C with fan (a gluten-free recipe) |
+| lecker | "Brötchen", LECKER. https://www.lecker.de/broetchen-42917.html | Only for 200 °C or 175 °C with fan |
+| wikipedia-broetchen | "Brötchen", copy of a German Wikipedia article on de-academic.com. https://de-academic.com/dic.nsf/dewiki/1229066 | TA 158 to 163, softer by hand; ¾ proof for scored rolls; signs of young and overripe rolls; pale sides; excess yeast. An encyclopedia, not a primary source |
+| test-yeast | "So gelingt das Brot, mit und ohne Hefe", Stiftung Warentest, 2021. https://www.test.de/Backen-So-gelingt-das-Brot-mit-und-ohne-Hefe-5613629-0/ | 1 g dried for 3 g fresh yeast; slow rise with 10 g per 500 g |
+| utopia-yeast | "Trockenhefe und frische Hefe", Pascal Thiele, Utopia, 2025. https://utopia.de/ratgeber/trockenhefe-und-frische-hefe-unterschiede-und-wie-du-sie-ersetzt_164308 | Two 7 g packets for a 42 g cube; dried yeast goes into the flour |
+| oekotest | "Mehl-Typen: Was bedeuten die Zahlen auf dem Mehl?", Lena Rauschecker, ÖKO-TEST, 2026. https://www.oekotest.de/essen-trinken/mehl-typen-was-bedeuten-die-zahlen-auf-dem-mehl_11593_1.html | Type number as ash content |
+| libretexts-flour | "Flour in Baking", Chemistry of Cooking, S. Rodriguez-Velazquez, LibreTexts. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Chemistry_of_Cooking_(Rodriguez-Velazquez)/02%3A_Flour/2.08%3A_Flour_in_Baking | Absorption 55 to 65%; gluten; moisture lost in storage |
+| libretexts-malt | "Malt", same book. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Chemistry_of_Cooking_(Rodriguez-Velazquez)/04%3A_Sugar/4.07%3A_Malt | Two kinds of malt; flour usually has enough enzymes; dose table |
+| ka-malt | "What's the difference between diastatic and non-diastatic malt?", Annabelle Shippee, King Arthur Baking, 2022. https://www.kingarthurbaking.com/blog/2022/03/14/difference-between-diastatic-malt-non-diastatic-malt-barley-malt-syrup | Enzymes; 0.1 to 0.2% to start; no direct swap; gummy crumb |
+| ka-ddt | "Desired dough temperature", Barb Alpern, King Arthur Baking, 2018. https://www.kingarthurbaking.com/blog/2018/05/29/desired-dough-temperature | 75 to 78 °F; three-factor formula; 6 to 8 °F by hand |
+| ka-friction | "Determining the friction factor in baking", Barb Alpern, King Arthur Baking, 2018. https://www.kingarthurbaking.com/blog/2018/08/27/determining-the-friction-factor-in-baking | 0 to 4 °F by hand for many bakers; values are personal |
+| atk-friction | "Precise water temperature for the perfect loaf", America's Test Kitchen. https://www.americastestkitchen.com/how-tos/5818-precise-water-temperature-for-the-perfect-loaf | 5 °F for hand kneading |
+| sourdough-journey | Article on dough temperature, Tom Cucuzza, The Sourdough Journey, 2023. https://thesourdoughjourney.com/?p=6282 | Approximate speed at 21 and 27 °C, for sourdough |
+| ka-windowpane | "How do you know when your yeast dough has been kneaded long enough?", PJ Hamel, King Arthur Baking, 2022. https://www.kingarthurbaking.com/blog/2022/10/14/what-is-the-windowpane-test-for-bread-dough | How to do the test and what it shows |
+| atk-sticky | "Tips for handling sticky yeasted doughs", America's Test Kitchen. https://www.americastestkitchen.com/how_tos/11921-tips-for-handling-sticky-yeasted-doughs | Scraper, a little oil, less extra flour |
+| ka-preshape | Article on preshaping sourdough, Maurizio Leo, King Arthur Baking, 2019. https://www.kingarthurbaking.com/blog/2019/02/08/preshape-sourdough | Rounding, torn skin, rest of 10 to 45 minutes; written for sourdough |
+| ka-risen | "How to tell if bread dough has risen enough", Annabelle Shippee, King Arthur Baking, 2022. https://www.kingarthurbaking.com/blog/2022/08/22/how-to-tell-if-bread-dough-has-risen-enough | Dent test where a lasting dent means ready; fragile when overproved |
+| perfect-loaf-poke | "How to use the dough poke test", Maurizio Leo, The Perfect Loaf, 2024. https://www.theperfectloaf.com/how-to-use-the-dough-poke-test/ | Three outcomes of the dent test and its limits |
+| ka-score | "Scoring bread dough", Martin Philip, King Arthur Baking, 2024. https://www.kingarthurbaking.com/blog/2024/05/30/scoring-bread-dough | Why and how deep to cut |
+| ka-steam | "A guide to baking bread with steam at home", Jennifer Latham, King Arthur Baking, 2024. https://www.kingarthurbaking.com/blog/2024/04/26/baking-bread-with-steam-at-home | Effect of steam; trapping it under a cover. It also describes water in hot pans, which we do not advise |
+| exploratorium | "Ask the Inquisitive Cooks", Anne Gardiner and Sue Wilson, Exploratorium, 2003. https://annex.exploratorium.edu/cooking/icooks/4-1-03.html | Steam early, dry oven later |
+| innograin | "Baking II", Innograin, 2024. https://innograin.uva.es/en/2024/01/13/baking-ii/ | Crumb sets at about 70 °C; browning |
+| ka-done | "How to tell if bread is done baking", Annabelle Shippee, King Arthur Baking, 2023. https://www.kingarthurbaking.com/blog/2023/05/31/how-to-tell-if-bread-is-done | Signs of a finished bake; thermometer alone misleads; cooling |
+| bosch | User manual CSG656B.2B, Bosch. https://media3.bosch-home.com/Documents/9001674610_A.pdf | No water into a hot oven; no water dish on the floor; hidden steam; loose paper |
+| miele | Operating instructions H6160B, page 16, Miele, on manualslib.com. https://www.manualslib.com/manual/986465/Miele-H6160b.html?page=16 | Scalding steam and enamel damage from cold liquid |
+| balay | Manual 3HB507C, page 7, Balay, on manualslib.com. https://www.manualslib.com/manual/1586593/Balay-3hb507c.html?page=7 | No water into a hot oven |
+| aeg | Manual BCP6240M, page 14, AEG, on manualslib.com. https://www.manualslib.com/manual/3053129/Aeg-Bcp6240m.html?page=14 | A steam function filled when cold, at most 250 ml, never refilled hot |
+| utopia-paper | "Backpapier richtig verwenden", Benita Wintermantel, Utopia, 2026. https://utopia.de/ratgeber/backpapier-richtig-verwenden-diese-temperatur-solltest-du-nicht-ueberschreiten-2_741127/ | 220 °C as the usual limit; greased and floured tray instead |
+| bfr | "Escherichia coli in flour and dough", Bundesinstitut für Risikobewertung, 2024. https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse | Do not eat raw dough; hygiene |

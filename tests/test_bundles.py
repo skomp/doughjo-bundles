@@ -1,0 +1,204 @@
+"""Checks for every bundle listed in catalog.json.
+
+The Doughjo plugin is found at $DOUGHJO_REPO or in the sibling directory ../doughjo.
+"""
+
+import json
+import os
+import re
+import subprocess
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PLUGIN = Path(os.environ.get("DOUGHJO_REPO") or ROOT.parent / "doughjo").resolve()
+CLI = PLUGIN / "bin" / "doughjo"
+LANGUAGES = {"en", "de"}
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+CATALOG = load(ROOT / "catalog.json")
+
+
+class Bundle:
+    def __init__(self, entry):
+        self.entry = entry
+        self.root = ROOT / entry["source"]["path"]
+        self.manifest = load(self.root / "bundle.json")
+        self.workflow = load(self.root / self.manifest["workflow"])
+        self.recipes = [load(self.root / name) for name in self.manifest["baseline_recipes"]]
+
+
+BUNDLES = [Bundle(entry) for entry in CATALOG["bundles"]]
+
+
+class BundleCase(unittest.TestCase):
+    def each_recipe(self):
+        return [(bundle, recipe) for bundle in BUNDLES for recipe in bundle.recipes]
+
+    def assert_translated(self, value, where):
+        self.assertIsInstance(value, dict, f"{where} is not a language map")
+        self.assertLessEqual(LANGUAGES, set(value), where)
+        for language in LANGUAGES:
+            self.assertTrue(value[language].strip(), f"{where}/{language} is empty")
+
+
+@unittest.skipUnless(
+    CLI.is_file(),
+    f"Doughjo plugin not found at {PLUGIN}: set DOUGHJO_REPO or check it out beside this repository",
+)
+class ValidatorTest(BundleCase):
+    def test_validator_reports_nothing(self):
+        for bundle in BUNDLES:
+            result = subprocess.run(
+                [str(CLI), "bundle", "validate", str(bundle.root)],
+                capture_output=True, text=True, timeout=60,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            data = json.loads(result.stdout)["data"]
+            self.assertEqual(data["findings"], [])
+            self.assertEqual((data["id"], data["version"]),
+                             (bundle.manifest["id"], bundle.manifest["version"]))
+
+
+class CatalogTest(BundleCase):
+    def test_metadata_matches_the_manifest(self):
+        self.assertEqual(CATALOG["catalog_version"], 1)
+        ids = [bundle.entry["id"] for bundle in BUNDLES]
+        self.assertEqual(len(ids), len(set(ids)))
+        for bundle in BUNDLES:
+            entry = bundle.entry
+            self.assertEqual(entry["id"], bundle.manifest["id"])
+            self.assertEqual(entry["version"], bundle.manifest["version"])
+            self.assertEqual(entry["title"], bundle.manifest["name"])
+            self.assertEqual(entry["source"]["type"], "relative")
+            self.assert_translated(entry["description"], "description")
+
+    def test_every_bundle_directory_is_listed(self):
+        found = {path.parent.name for path in ROOT.glob("*/bundle.json")}
+        self.assertEqual(found, {bundle.entry["source"]["path"] for bundle in BUNDLES})
+
+
+class LanguageTest(BundleCase):
+    def test_workflow_text(self):
+        for bundle in BUNDLES:
+            workflow = bundle.workflow
+            self.assert_translated(bundle.manifest["name"], "name")
+            self.assert_translated(workflow["title"], "workflow title")
+            for table in ("operations", "measurements"):
+                for name, item in workflow[table].items():
+                    self.assert_translated(item["title"], f"{table}/{name}")
+            for item in workflow["phases"] + workflow["preparations"]:
+                self.assert_translated(item["title"], item["id"])
+            for step in workflow["steps"]:
+                for key in ("title", "instruction", "check_in"):
+                    self.assert_translated(step[key], f"{step['id']}/{key}")
+                self.assertTrue(step["readiness"], f"{step['id']} has no readiness sign")
+                for sign in step["readiness"]:
+                    self.assert_translated(sign, f"{step['id']}/readiness")
+
+    def test_recipe_text(self):
+        for _, recipe in self.each_recipe():
+            for key in ("title", "goal", "hypothesis"):
+                if recipe[key] is not None:
+                    self.assert_translated(recipe[key], key)
+            for change in recipe["changes"]:
+                self.assert_translated(change, "changes")
+            for item in recipe["ingredients"]:
+                self.assert_translated(item["name"], item["id"])
+            for name, override in recipe["step_overrides"].items():
+                if "instruction" in override:
+                    self.assert_translated(override["instruction"], name)
+
+    def test_question_text(self):
+        for bundle in BUNDLES:
+            if "profile_questions" not in bundle.manifest:
+                continue
+            for item in load(bundle.root / bundle.manifest["profile_questions"])["questions"]:
+                self.assert_translated(item["question"], item["id"])
+                self.assert_translated(item["why"], item["id"])
+                for option in item.get("options", []):
+                    self.assert_translated(option["title"], f"{item['id']}/{option['id']}")
+
+
+class ArithmeticTest(BundleCase):
+    def test_percentages_match_the_masses(self):
+        for _, recipe in self.each_recipe():
+            stated = recipe["formula"].get("bakers_percent")
+            if stated is None:
+                continue
+            flour = sum(i["mass_g"] for i in recipe["ingredients"] if i["role"] == "flour")
+            self.assertEqual(set(stated), {i["id"] for i in recipe["ingredients"]})
+            for item in recipe["ingredients"]:
+                self.assertAlmostEqual(stated[item["id"]], item["mass_g"] * 100 / flour, places=2)
+
+    def test_pieces_reconcile_with_the_dough(self):
+        for _, recipe in self.each_recipe():
+            if recipe["pieces"] is None:
+                continue
+            dough = sum(i["mass_g"] for i in recipe["ingredients"])
+            used = recipe["pieces"]["count"] * recipe["pieces"]["target_mass_g"]
+            self.assertLessEqual(used, dough)
+            self.assertGreaterEqual(used, dough * 0.95)
+            formula = recipe["formula"]
+            if "dough_mass_g" in formula:
+                self.assertAlmostEqual(formula["dough_mass_g"], dough)
+                self.assertAlmostEqual(formula["handling_allowance_g"], dough - used)
+
+
+class ScheduleTest(BundleCase):
+    def test_every_temperature_names_equipment(self):
+        for bundle in BUNDLES:
+            for item in bundle.workflow["steps"] + bundle.workflow["preparations"]:
+                if "temperature_c" in item.get("settings", {}):
+                    self.assertTrue(item.get("equipment"), item["id"])
+
+    def test_preparations_finish_when_steps_end_at_their_earliest(self):
+        for bundle, recipe in self.each_recipe():
+            start, now = {}, 0
+            for step in bundle.workflow["steps"]:
+                start[step["id"]] = now
+                override = recipe["step_overrides"].get(step["id"], {})
+                duration = override.get("duration_minutes") or step.get("duration_minutes")
+                if duration:
+                    now += duration.get("earliest", duration["min"])
+            for item in bundle.workflow["preparations"]:
+                begin = start[item["start_at"]["step"]] + item["start_at"]["offset_minutes"]
+                self.assertLessEqual(begin + item["duration_minutes"], start[item["before_step"]],
+                                     item["id"])
+
+
+class BroetchenTest(unittest.TestCase):
+    ROOT = ROOT / "broetchen"
+
+    def test_baseline_is_a_plain_hypothesis(self):
+        recipe = load(self.ROOT / "recipes" / "direct-baseline.json")
+        self.assertEqual({i["id"] for i in recipe["ingredients"]}, {"flour", "water", "salt", "yeast"})
+        self.assertEqual((recipe["status"], recipe["revision"]), ("hypothesis", 1))
+        self.assertEqual(recipe["formula"]["yeast_type"], "fresh")
+
+    def test_only_the_baseline_is_offered(self):
+        manifest = load(self.ROOT / "bundle.json")
+        self.assertEqual(manifest["baseline_recipes"], ["recipes/direct-baseline.json"])
+
+    def test_every_source_tag_is_listed_and_used(self):
+        folder = self.ROOT / "knowledge"
+        listed = set(re.findall(r"^\| ([a-z-]+) \|", (folder / "references.md").read_text(), re.M))
+        used = set()
+        for path in folder.glob("*.md"):
+            if path.name != "references.md":
+                used |= set(re.findall(r"\[([a-z]+(?:-[a-z]+)*)\](?!\()", path.read_text()))
+        self.assertEqual(used, listed)
+
+    def test_no_mixer_or_thermometer_is_required(self):
+        workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
+        needed = {name for item in workflow["steps"] + workflow["preparations"]
+                  for name in item.get("equipment", [])}
+        self.assertFalse({n for n in needed if "mixer" in n or "thermometer" in n})
+
+
+if __name__ == "__main__":
+    unittest.main()

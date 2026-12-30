@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "roll-style",
+      "question": {"en": "What does your ideal roll look and taste like?", "de": "Wie sieht dein Lieblingsbrötchen aus, und wie schmeckt es?"},
+      "kind": "text",
+      "why": {"en": "Your own target decides what counts as a good result. Bigger is not automatically better.", "de": "Dein eigenes Ziel entscheidet, was ein gutes Ergebnis ist. Größer ist nicht automatisch besser."}
+    },
+    {
+      "id": "yeast-type",
+      "question": {"en": "Which yeast do you have or can you buy?", "de": "Welche Hefe hast du da oder kannst du kaufen?"},
+      "kind": "choice",
+      "options": [
+        {"id": "fresh", "title": {"en": "Fresh yeast in a cube", "de": "Frischhefe im Würfel"}},
+        {"id": "instant", "title": {"en": "Dried yeast that goes straight into the flour", "de": "Trockenhefe, die direkt ins Mehl kommt"}},
+        {"id": "active-dry", "title": {"en": "Dried yeast that must be dissolved first", "de": "Trockenhefe, die erst angerührt werden muss"}},
+        {"id": "unsure", "title": {"en": "I am not sure", "de": "Weiß ich nicht genau"}}
+      ],
+      "why": {"en": "The amounts differ a lot. The starting recipe is written for fresh yeast.", "de": "Die Mengen sind sehr verschieden. Das Ausgangsrezept ist für Frischhefe geschrieben."}
+    },
+    {
+      "id": "flour",
+      "question": {"en": "Which flour will you use? Brand, type and protein per 100 g, if they are on the bag.", "de": "Welches Mehl nimmst du? Marke, Type und Eiweiß pro 100 g, falls es auf der Packung steht."},
+      "kind": "text",
+      "why": {"en": "Flours take up different amounts of water, even with the same type number.", "de": "Mehle nehmen unterschiedlich viel Wasser auf, auch bei gleicher Typenzahl."}
+    },
+    {
+      "id": "oven-heat",
+      "question": {"en": "Which heat can your oven use?", "de": "Welche Heizart hat dein Ofen?"},
+      "kind": "choice",
+      "options": [
+        {"id": "top-bottom", "title": {"en": "Top and bottom heat", "de": "Ober-/Unterhitze"}},
+        {"id": "fan-only", "title": {"en": "Fan only", "de": "Nur Umluft"}},
+        {"id": "both", "title": {"en": "Both", "de": "Beides"}},
+        {"id": "gas", "title": {"en": "Gas", "de": "Gas"}},
+        {"id": "unsure", "title": {"en": "I am not sure", "de": "Weiß ich nicht genau"}}
+      ],
+      "why": {"en": "The starting recipe is for top and bottom heat. Fan needs a lower setting.", "de": "Das Ausgangsrezept ist für Ober-/Unterhitze. Bei Umluft wird niedriger eingestellt."}
+    },
+    {
+      "id": "oven-maximum",
+      "question": {"en": "What is the highest temperature you can set on your oven, in °C?", "de": "Wie viel Grad Celsius kannst du an deinem Ofen höchstens einstellen?"},
+      "kind": "number",
+      "why": {"en": "The rolls need 220 °C.", "de": "Die Brötchen brauchen 220 °C."}
+    },
+    {
+      "id": "oven-steam",
+      "question": {"en": "Does your oven have its own steam function, and what does the manual say about water in the oven?", "de": "Hat dein Ofen eine eigene Dampffunktion, und was sagt die Anleitung zu Wasser im Ofen?"},
+      "kind": "text",
+      "why": {"en": "Water in a hot oven can scald you and damage the oven. It works without steam too.", "de": "Wasser im heißen Ofen kann dich verbrühen und den Ofen beschädigen. Es geht auch ohne Dampf."}
+    },
+    {
+      "id": "tray",
+      "question": {"en": "Which baking tray do you have: size, coating, and the highest temperature it may get?", "de": "Welches Backblech hast du: Größe, Beschichtung, und wie heiß darf es höchstens werden?"},
+      "kind": "text",
+      "why": {"en": "Nine rolls need room, and some coatings must not reach 220 °C.", "de": "Neun Brötchen brauchen Platz, und manche Beschichtungen vertragen keine 220 °C."}
+    },
+    {
+      "id": "baking-paper",
+      "question": {"en": "Do you want to use baking paper? Which temperature is printed on the packet?", "de": "Möchtest du Backpapier nehmen? Welche Temperatur steht auf der Packung?"},
+      "kind": "text",
+      "why": {"en": "Many papers are made for 220 °C at most. Without paper, grease and flour the tray.", "de": "Viele Papiere sind nur bis 220 °C geeignet. Ohne Papier wird das Blech gefettet und bemehlt."}
+    },
+    {
+      "id": "scale",
+      "question": {"en": "Do you have a kitchen scale, and does it show single grams?", "de": "Hast du eine Küchenwaage, und zeigt sie einzelne Gramm an?"},
+      "kind": "text",
+      "why": {"en": "Salt and yeast are only 10 g each.", "de": "Salz und Hefe sind nur je 10 g."}
+    },
+    {
+      "id": "small-tools",
+      "question": {"en": "Which of these do you have: large bowl, sharp knife, wire rack, dry oven gloves, clean tea towel?", "de": "Was davon hast du: große Schüssel, scharfes Messer, Rost zum Auskühlen, trockene Ofenhandschuhe, sauberes Geschirrtuch?"},
+      "kind": "text",
+      "why": {"en": "These are all the tools you need. A spare oven rack is fine for cooling.", "de": "Mehr Werkzeug brauchst du nicht. Zum Auskühlen reicht ein freier Ofenrost."}
+    },
+    {
+      "id": "kneading",
+      "question": {"en": "How do you want to knead?", "de": "Wie möchtest du kneten?"},
+      "kind": "choice",
+      "options": [
+        {"id": "hand", "title": {"en": "By hand", "de": "Von Hand"}},
+        {"id": "stand-mixer", "title": {"en": "With a stand mixer", "de": "Mit der Küchenmaschine"}},
+        {"id": "hand-mixer", "title": {"en": "With dough hooks on a hand mixer", "de": "Mit den Knethaken am Handrührgerät"}}
+      ],
+      "why": {"en": "The recipe is written for hands. A mixer is quicker and warms the dough more.", "de": "Das Rezept ist fürs Kneten von Hand geschrieben. Eine Maschine ist schneller und erwärmt den Teig stärker."}
+    },
+    {
+      "id": "thermometer",
+      "question": {"en": "Do you have a thermometer for food or for the room? It is fine if not.", "de": "Hast du ein Thermometer für Lebensmittel oder für den Raum? Ohne geht es auch."},
+      "kind": "text",
+      "why": {"en": "It makes bakes easier to compare, but is not needed.", "de": "Damit lassen sich Backversuche besser vergleichen, nötig ist es nicht."}
+    },
+    {
+      "id": "kitchen-warmth",
+      "question": {"en": "How warm is your kitchen today?", "de": "Wie warm ist deine Küche heute?"},
+      "kind": "choice",
+      "options": [
+        {"id": "cool", "title": {"en": "Cool, below about 20 °C", "de": "Kühl, unter etwa 20 °C"}},
+        {"id": "normal", "title": {"en": "Normal, about 20 to 25 °C", "de": "Normal, etwa 20 bis 25 °C"}},
+        {"id": "warm", "title": {"en": "Warm, above about 25 °C", "de": "Warm, über etwa 25 °C"}}
+      ],
+      "why": {"en": "Dough rises much faster in the warm.", "de": "Im Warmen geht der Teig deutlich schneller."}
+    },
+    {
+      "id": "time",
+      "question": {"en": "When do you want to start, and when should the rolls be ready?", "de": "Wann möchtest du anfangen, und wann sollen die Brötchen fertig sein?"},
+      "kind": "text",
+      "why": {"en": "Allow four to seven hours. Most of it is waiting.", "de": "Rechne mit vier bis sieben Stunden. Das meiste davon ist Wartezeit."}
+    },
+    {
+      "id": "needs",
+      "question": {"en": "Is there anything we should plan around, such as sore hands, little space or allergies?", "de": "Gibt es etwas, worauf wir Rücksicht nehmen sollen, zum Beispiel schmerzende Hände, wenig Platz oder Allergien?"},
+      "kind": "text",
+      "why": {"en": "Kneading can be split up or done by machine. The rolls contain wheat gluten.", "de": "Kneten kann man aufteilen oder der Maschine überlassen. Die Brötchen enthalten Weizengluten."}
+    }
+  ]
+}
