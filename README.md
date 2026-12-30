@@ -24,7 +24,7 @@ A valid bundle is well formed. That does not show that a recipe works.
 python3 -m unittest discover -s tests -t .
 ```
 
-Python 3.11 or later, nothing to install. The tests look for the plugin at `$DOUGHJO_REPO`, then at `../doughjo`. Without it, the validator test is skipped with a message and the others still run.
+Python 3.11 or later, nothing to install. The tests look for the plugin at `$DOUGHJO_REPO`, then at `../doughjo`. Without it, the validator and plan tests are skipped with a message and the others still run.
 
 ## Add a bundle
 

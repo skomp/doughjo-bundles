@@ -7,6 +7,7 @@ import json
 import os
 import re
 import subprocess
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -14,6 +15,10 @@ ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = Path(os.environ.get("DOUGHJO_REPO") or ROOT.parent / "doughjo").resolve()
 CLI = PLUGIN / "bin" / "doughjo"
 LANGUAGES = {"en", "de"}
+NEEDS_PLUGIN = unittest.skipUnless(
+    CLI.is_file(),
+    f"Doughjo plugin not found at {PLUGIN}: set DOUGHJO_REPO or check it out beside this repository",
+)
 
 
 def load(path):
@@ -35,7 +40,7 @@ class Bundle:
 def heating(item, recipe):
     """Temperature and oven mode of a step or preparation once the recipe's override applies."""
     override = recipe["step_overrides"].get(item["id"], {})
-    settings = override.get("settings", item.get("settings", {}))
+    settings = item.get("settings", {}) | override.get("settings", {})
     return settings.get("temperature_c"), settings.get("oven_mode")
 
 
@@ -69,10 +74,7 @@ class BundleCase(unittest.TestCase):
             self.assertTrue(value[language].strip(), f"{where}/{language} is empty")
 
 
-@unittest.skipUnless(
-    CLI.is_file(),
-    f"Doughjo plugin not found at {PLUGIN}: set DOUGHJO_REPO or check it out beside this repository",
-)
+@NEEDS_PLUGIN
 class ValidatorTest(BundleCase):
     def test_validator_reports_nothing(self):
         for bundle in BUNDLES:
@@ -111,7 +113,7 @@ class LanguageTest(BundleCase):
             workflow = bundle.workflow
             self.assert_translated(bundle.manifest["name"], "name")
             self.assert_translated(workflow["title"], "workflow title")
-            for table in ("operations", "measurements"):
+            for table in ("operations", "measurements", "equipment"):
                 for name, item in workflow[table].items():
                     self.assert_translated(item["title"], f"{table}/{name}")
             for item in workflow["phases"] + workflow["preparations"]:
@@ -175,6 +177,12 @@ class ArithmeticTest(BundleCase):
 
 
 class ScheduleTest(BundleCase):
+    def test_equipment_is_declared_exactly_when_used(self):
+        for bundle in BUNDLES:
+            used = {name for item in bundle.workflow["steps"] + bundle.workflow["preparations"]
+                    for key in ("equipment", "optional_equipment") for name in item.get(key, [])}
+            self.assertEqual(set(bundle.workflow["equipment"]), used)
+
     def test_every_temperature_names_equipment(self):
         for bundle in BUNDLES:
             for item in bundle.workflow["steps"] + bundle.workflow["preparations"]:
@@ -191,12 +199,11 @@ class ScheduleTest(BundleCase):
                 if duration:
                     now += duration.get("earliest", duration["min"])
             for item in bundle.workflow["preparations"]:
+                item = item | recipe["step_overrides"].get(item["id"], {})
                 begin = start[item["start_at"]["step"]] + item["start_at"]["offset_minutes"]
-                duration = recipe["step_overrides"].get(item["id"], {}).get(
-                    "duration_minutes", item["duration_minutes"])
+                duration = item["duration_minutes"]
                 self.assertLessEqual(begin + duration, start[item["before_step"]],
                                      item["id"])
-
 
     def test_preheat_matches_the_bake(self):
         for bundle, recipe in self.each_recipe():
@@ -227,7 +234,7 @@ class BroetchenTest(unittest.TestCase):
 
     def test_a_fan_recipe_must_change_the_preheat_too(self):
         workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
-        fan = {"settings": {"temperature_c": 200, "oven_mode": "fan", "shelf": "middle"}}
+        fan = {"settings": {"temperature_c": 200, "oven_mode": "fan"}}
         overrides = {name: fan for name in ("load", "bake-closed", "vent", "bake-finish")}
         self.assertEqual(wrong_preheats(workflow, {"step_overrides": overrides}), ["preheat"])
         overrides["preheat"] = fan
@@ -244,6 +251,98 @@ class BroetchenTest(unittest.TestCase):
         needed = {name for item in workflow["steps"] + workflow["preparations"]
                   for name in item.get("equipment", [])}
         self.assertFalse({n for n in needed if "mixer" in n or "thermometer" in n})
+
+    def test_what_goes_into_the_oven_has_its_rating_checked(self):
+        equipment = load(self.ROOT / "workflows" / "direct-yeast-dough.json")["equipment"]
+        for name in ("oven", "baking-tray", "baking-paper"):
+            self.assertTrue(equipment[name].get("heated", True), name)
+        for name in ("oven-gloves", "scale", "bowl"):
+            self.assertFalse(equipment[name].get("heated", True), name)
+
+
+@NEEDS_PLUGIN
+class BroetchenPlanTest(unittest.TestCase):
+    """Real plans, made by the plugin from an installed copy of the bundle."""
+
+    BASIC = ("oven", "baking-tray", "scale", "bowl", "knife", "wire-rack", "oven-gloves", "tea-towel")
+    FAN = {"settings": {"temperature_c": 200, "oven_mode": "fan"}}
+
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.home = Path(temporary.name)
+        self.workspace = self.home / "kitchen"
+        self.workspace.mkdir()
+        self.doughjo("workspace", "init")
+        catalog = {"id": "local", "source": {"type": "file", "path": str(ROOT / "catalog.json")}}
+        self.doughjo("catalog", "add", "--input", "-", given=catalog)
+        source = self.doughjo("bundle", "inspect", "broetchen", "--catalog", "local")["source"]
+        self.doughjo("bundle", "install", "broetchen", "--catalog", "local", "--trust-source", source)
+        self.doughjo("bundle", "select", "broetchen")
+
+    def doughjo(self, *arguments, given=None):
+        environment = {key: value for key, value in os.environ.items()
+                       if not key.startswith(("XDG_", "DOUGHJO_"))}
+        environment |= {"HOME": str(self.home),
+                        **{f"XDG_{kind}_HOME": str(self.home / kind.lower())
+                           for kind in ("CONFIG", "CACHE", "DATA", "STATE")}}
+        result = subprocess.run(
+            [str(CLI), "--workspace", str(self.workspace), *arguments],
+            input=None if given is None else json.dumps(given),
+            capture_output=True, text=True, timeout=60, env=environment)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return json.loads(result.stdout)["data"]
+
+    def own(self, **ratings):
+        """Record the basic tools as there, and those named with a rating in °C."""
+        equipment = {name: {"available": True} for name in self.BASIC}
+        for name, rating in ratings.items():
+            equipment[name.replace("_", "-")] = {"available": True, "max_temperature_c": rating}
+        revision = self.doughjo("profile", "get")["revision"]
+        self.doughjo("profile", "update", "--input", "-", "--expect-revision", str(revision),
+                     given={"equipment": equipment})
+
+    def plan(self, recipe="direct-baseline", overrides=None, language="en"):
+        return self.doughjo("plan", "create", "--recipe", recipe, "--language", language,
+                            "--input", "-", given={"step_overrides": overrides or {}})
+
+    def codes(self, plan):
+        return [(finding["level"], finding["code"]) for finding in plan["findings"]]
+
+    def test_everything_there_and_rated_gives_no_finding(self):
+        self.own(oven=250, baking_tray=230, baking_paper=220)
+        for language in sorted(LANGUAGES):
+            self.assertEqual(self.plan(language=language)["findings"], [])
+
+    def test_a_tray_or_paper_for_200_degrees_stops_the_plan(self):
+        for ratings in ({"baking_tray": 200, "baking_paper": 220},
+                        {"baking_tray": 230, "baking_paper": 200}):
+            self.own(oven=250, **ratings)
+            self.assertEqual(self.codes(self.plan()), [("error", "temperature_exceeds_rating")])
+
+    def test_a_personal_fan_recipe_needs_its_preheat(self):
+        self.own(oven=250, baking_tray=200, baking_paper=200)
+        recipe = self.doughjo("recipe", "get", "direct-baseline")
+        overrides = {name: self.FAN for name in ("load", "bake-closed", "vent", "bake-finish")}
+        for ident, changes, expected in (
+                ("my-fan-forgotten", overrides, [("warning", "preparation_temperature_differs")]),
+                ("my-fan", overrides | {"preheat": self.FAN}, [])):
+            own = {key: value for key, value in recipe.items() if key != "revision"} | {
+                "id": ident, "parent_revision": None, "step_overrides": changes,
+                "derived_from": {"id": recipe["id"], "revision": recipe["revision"]}}
+            self.doughjo("recipe", "create", "--input", "-", given=own)
+            self.assertEqual(self.codes(self.plan(ident)), expected)
+
+    def test_the_cool_kitchen_example_of_the_instructions_works(self):
+        text = (ROOT / "broetchen" / "instructions.md").read_text(encoding="utf-8")
+        (example,) = re.findall(r"```json\n(.*?)```", text, re.S)
+        self.own(oven=250, baking_tray=230)
+        plan = self.plan(overrides=json.loads(example)["step_overrides"])
+        self.assertEqual(plan["findings"], [])
+        times = {entry["id"]: entry for entry in plan["schedule"]["entries"]}
+        self.assertEqual(times["score"]["earliest"] - times["preheat"]["earliest"], 30)
+        early = times["score"]["usual_min"] - times["preheat"]["usual_min"]
+        self.assertTrue(30 <= early <= 40, early)
 
 
 if __name__ == "__main__":

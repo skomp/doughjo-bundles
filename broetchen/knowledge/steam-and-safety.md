@@ -11,7 +11,7 @@ Never let water hit the hot door glass, the lamp, the fan or a heating element. 
 
 ## Ways that fit
 
-1. **Without steam (baseline).** Spray or brush the rolls with water on the worktop, then load quickly and keep the door shut. The dough gives off moisture itself. Expect a duller crust and perhaps a narrower cut than from a bakery.
+1. **Without steam (baseline).** Spray or brush the rolls with water on the worktop, or stroke them with wet hands, then load quickly and keep the door shut. The dough gives off moisture itself. Expect a duller crust and perhaps a narrower cut than from a bakery.
 2. **The oven's own steam function.** Follow its manual. One AEG model, for example, is filled when cold with at most 250 ml, and never refilled when hot [aeg]. Other ovens work differently.
 3. **A cover, as a later experiment.** An upturned roasting pan over the rolls traps their own steam [ka-steam]. It must be rated for the temperature, stand safely and leave room to rise. It is heavy and very hot, and steam bursts out when you lift it: tilt it away from you.
 
@@ -19,7 +19,7 @@ Change the steam method on its own, not together with other things.
 
 ## Hot things
 
-- Dry oven gloves (Ofenhandschuhe). A damp cloth lets heat through at once.
+- Dry oven gloves (Ofenhandschuhe) without holes or thin spots. Damp cloth lets heat through at once.
 - Open the door slowly, stand to the side. Steam may be invisible. Keep children away [bosch].
 - Clear a heat-proof place before you take the tray out. Never put a hot tray in water.
 - Do not carry a dish of boiling water. Let it cool in the oven.

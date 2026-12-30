@@ -23,7 +23,7 @@ First what you see, then what it may be. Most signs have several causes. Ask for
 
 - Sticky: scrape, rest five minutes, go on. No handfuls of flour.
 - Dent stays: bake at once, cut shallowly.
-- Browning too fast: 200 °C, finish to the signs.
+- Browning too fast: 20 °C less than the plan says, finish to the signs.
 - Oven not hot, rolls ready: tray to the coolest place, wait for the oven.
 - Yeast forgotten: dissolve it in a spoon of water, knead it in, begin the first rise again.
 - Salt forgotten: knead it in as soon as you notice, before shaping.

@@ -16,10 +16,10 @@ Why 220 °C? Opened recipes range from 210 °C for about 30 minutes in a home ov
 
 **Done?** Golden brown, coloured underneath, firm all round, hollow when knocked. Use several signs. A core temperature alone does not prove a good crust or crumb, and the core can reach its target minutes before the bread is done [ka-done].
 
-**Too dark too soon:** set 200 °C and finish. **Pale after 29 minutes:** stay with it, look every two minutes.
+**Too dark too soon:** set 20 °C less than the plan says (200 instead of 220 °C, with fan 180 instead of 200 °C) and finish. **Pale after 29 minutes:** stay with it, look every two minutes.
 
 **Gas ovens** are not covered here. We opened no source for them.
 
 **Ovens differ.** The set temperature may not be the real one. Note which corner browns first.
 
-**Cooling.** On a rack, uncovered. Moisture still leaves and the crumb sets; bread cut hot can seem gummy [ka-done]. 45 minutes for small rolls is a rule of thumb. Crust softens over hours. To refresh, a few minutes in a hot oven.
+**Cooling.** On a rack, uncovered. If the only rack held the tray in the oven, lift it out with gloves after the tray and use that. Moisture still leaves and the crumb sets; bread cut hot can seem gummy [ka-done]. 45 minutes for small rolls is a rule of thumb. Crust softens over hours. To refresh, a few minutes in a hot oven.
