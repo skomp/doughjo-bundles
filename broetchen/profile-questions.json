@@ -52,15 +52,31 @@
     },
     {
       "id": "tray",
-      "question": {"en": "Which baking tray do you have: size, coating, and the highest temperature it may get?", "de": "Welches Backblech hast du: Größe, Beschichtung, und wie heiß darf es höchstens werden?"},
+      "question": {"en": "Which baking tray do you have: size and coating?", "de": "Welches Backblech hast du: Größe und Beschichtung?"},
       "kind": "text",
-      "why": {"en": "Nine rolls need a tray of about 45 × 37 cm, and some coatings must not reach 220 °C.", "de": "Neun Brötchen brauchen ein Blech von etwa 45 × 37 cm, und manche Beschichtungen vertragen keine 220 °C."}
+      "why": {"en": "Nine rolls need a tray of about 45 × 37 cm.", "de": "Neun Brötchen brauchen ein Blech von etwa 45 × 37 cm."}
+    },
+    {
+      "id": "tray-heat-limit",
+      "question": {"en": "How hot may the tray get, in °C? Look on the tray, the packaging or the maker's site. If you find nothing, say so.", "de": "Wie viel Grad Celsius verträgt das Blech höchstens? Schau aufs Blech, auf die Verpackung oder auf die Seite des Herstellers. Wenn nichts dasteht, sag das einfach."},
+      "kind": "number",
+      "why": {"en": "The rolls bake at 220 °C, and some coatings must not get that hot.", "de": "Die Brötchen backen bei 220 °C, und manche Beschichtungen vertragen das nicht."}
     },
     {
       "id": "baking-paper",
-      "question": {"en": "Do you want to use baking paper? Which temperature is printed on the packet?", "de": "Möchtest du Backpapier nehmen? Welche Temperatur steht auf der Packung?"},
-      "kind": "text",
-      "why": {"en": "Many papers are made for 220 °C at most. Without paper, grease and flour the tray.", "de": "Viele Papiere sind nur bis 220 °C geeignet. Ohne Papier wird das Blech gefettet und bemehlt."}
+      "question": {"en": "Do you want to use baking paper?", "de": "Möchtest du Backpapier nehmen?"},
+      "kind": "choice",
+      "options": [
+        {"id": "yes", "title": {"en": "Yes", "de": "Ja"}},
+        {"id": "no", "title": {"en": "No, I will grease and flour the tray", "de": "Nein, ich fette und bemehle das Blech"}}
+      ],
+      "why": {"en": "Both work. Paper has a heat limit that we need to check.", "de": "Beides geht. Backpapier hat eine Höchsttemperatur, die wir prüfen müssen."}
+    },
+    {
+      "id": "baking-paper-heat-limit",
+      "question": {"en": "If you use baking paper: which highest temperature is printed on the packet, in °C?", "de": "Falls du Backpapier nimmst: Welche Höchsttemperatur in °C steht auf der Packung?"},
+      "kind": "number",
+      "why": {"en": "Many papers are made for 220 °C at most, some for less.", "de": "Viele Papiere sind nur bis 220 °C geeignet, manche für weniger."}
     },
     {
       "id": "scale",

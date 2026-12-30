@@ -60,6 +60,7 @@
       ],
       "check_in": {"en": "Is everything weighed and the oven cleared?", "de": "Ist alles abgewogen und der Ofen ausgeräumt?"},
       "equipment": ["scale", "bowl", "baking-tray", "wire-rack", "knife", "oven-gloves", "tea-towel"],
+      "optional_equipment": ["thermometer"],
       "measurements": ["room_temperature", "flour_temperature"]
     },
     {
@@ -77,6 +78,7 @@
       ],
       "check_in": {"en": "Is all the flour wet?", "de": "Ist alles Mehl feucht?"},
       "equipment": ["bowl"],
+      "optional_equipment": ["thermometer"],
       "measurements": ["water_temperature"]
     },
     {
@@ -112,6 +114,7 @@
         {"en": "A small piece stretches to a thin skin before it tears. It need not be perfect.", "de": "Ein kleines Stück lässt sich zu einer dünnen Haut ziehen, bevor es reißt. Perfekt muss das nicht sein."}
       ],
       "check_in": {"en": "Does a small piece stretch thin, or does it tear at once?", "de": "Lässt sich ein kleines Stück dünn ziehen, oder reißt es sofort?"},
+      "optional_equipment": ["dough-scraper", "thermometer"],
       "measurements": ["dough_temperature"]
     },
     {
@@ -148,6 +151,7 @@
       ],
       "check_in": {"en": "How many pieces do you have, and how heavy are they roughly?", "de": "Wie viele Stücke sind es, und wie schwer sind sie ungefähr?"},
       "equipment": ["scale", "knife", "tea-towel"],
+      "optional_equipment": ["dough-scraper"],
       "measurements": ["dough_mass", "shaped_mass"]
     },
     {
@@ -248,6 +252,7 @@
       ],
       "check_in": {"en": "When did the tray go in?", "de": "Wann ist das Blech in den Ofen gekommen?"},
       "equipment": ["oven", "baking-tray", "oven-gloves"],
+      "optional_equipment": ["baking-paper"],
       "settings": {"temperature_c": 220, "oven_mode": "top_bottom_heat", "shelf": "middle"}
     },
     {
@@ -266,6 +271,7 @@
       ],
       "check_in": {"en": "What colour are the rolls through the glass?", "de": "Welche Farbe haben die Brötchen durch die Scheibe?"},
       "equipment": ["oven", "baking-tray"],
+      "optional_equipment": ["baking-paper"],
       "settings": {"temperature_c": 220, "oven_mode": "top_bottom_heat", "shelf": "middle"}
     },
     {
@@ -283,7 +289,8 @@
       ],
       "check_in": {"en": "Are the rolls browning evenly?", "de": "Bräunen die Brötchen gleichmäßig?"},
       "equipment": ["oven", "baking-tray", "oven-gloves"],
-      "settings": {"temperature_c": 220}
+      "optional_equipment": ["baking-paper"],
+      "settings": {"temperature_c": 220, "oven_mode": "top_bottom_heat", "shelf": "middle"}
     },
     {
       "id": "bake-finish",
@@ -301,6 +308,7 @@
       ],
       "check_in": {"en": "What colour are top and bottom, and does the roll sound hollow?", "de": "Wie sind Ober- und Unterseite gebräunt, und klingt das Brötchen hohl?"},
       "equipment": ["oven", "baking-tray", "oven-gloves"],
+      "optional_equipment": ["baking-paper"],
       "settings": {"temperature_c": 220, "oven_mode": "top_bottom_heat", "shelf": "middle"},
       "measurements": ["core_temperature"]
     },
@@ -318,7 +326,8 @@
         {"en": "The rolls are on the rack and the oven is off.", "de": "Die Brötchen liegen auf dem Rost und der Ofen ist aus."}
       ],
       "check_in": {"en": "Is the oven off, and when did the rolls come out?", "de": "Ist der Ofen aus, und wann sind die Brötchen herausgekommen?"},
-      "equipment": ["baking-tray", "oven-gloves", "wire-rack"]
+      "equipment": ["baking-tray", "oven-gloves", "wire-rack"],
+      "optional_equipment": ["baking-paper"]
     },
     {
       "id": "cool",
@@ -352,13 +361,18 @@
       ],
       "check_in": {"en": "How close is the roll to what you wanted?", "de": "Wie nah ist das Brötchen an dem, was du wolltest?"},
       "equipment": ["knife", "scale"],
+      "optional_equipment": ["bread-knife"],
       "measurements": ["cooled_mass", "rolls_weighed"]
     }
   ],
   "preparations": [
     {
       "id": "lay-out-tools",
-      "title": {"en": "Lay out scale, sharp knife and a little flour by a clean worktop", "de": "Waage, scharfes Messer und etwas Mehl an der sauberen Arbeitsfläche bereitlegen"},
+      "title": {"en": "Lay out the tools", "de": "Werkzeug bereitlegen"},
+      "instruction": {
+        "en": "Wash and dry the worktop. Put the scale, a sharp knife and a small dish of flour beside it, so that you need not search with sticky hands.",
+        "de": "Arbeitsfläche abwaschen und trocknen. Leg Waage, scharfes Messer und ein Schälchen Mehl daneben, damit du nicht mit klebrigen Händen suchen musst."
+      },
       "duration_minutes": 5,
       "start_at": {"step": "bulk", "offset_minutes": 0},
       "before_step": "divide",
@@ -366,22 +380,36 @@
     },
     {
       "id": "prepare-tray",
-      "title": {"en": "Prepare the cold tray: baking paper marked for at least the baking temperature, cut to size, or a thin coat of fat and a dusting of flour", "de": "Kaltes Blech vorbereiten: passend zugeschnittenes Backpapier, das laut Packung mindestens die Backtemperatur verträgt, oder dünn einfetten und bemehlen"},
+      "title": {"en": "Prepare the cold tray", "de": "Kaltes Blech vorbereiten"},
+      "instruction": {
+        "en": "Line the tray with baking paper, but only if the packet allows at least the baking temperature in your plan. Cut the paper to the size of the tray: loose edges can touch a heating element and catch fire. Without such paper, coat the tray thinly with fat and dust it with flour. Keep the tray out of the oven.",
+        "de": "Blech mit Backpapier auslegen, aber nur, wenn es laut Packung mindestens die Backtemperatur aus deinem Plan verträgt. Schneid es auf die Größe des Blechs zu: Lose Ränder können an ein Heizelement kommen und brennen. Ohne solches Papier fettest du das Blech dünn ein und bemehlst es. Das Blech kommt noch nicht in den Ofen."
+      },
       "duration_minutes": 5,
       "start_at": {"step": "bulk", "offset_minutes": 0},
       "before_step": "shape",
-      "equipment": ["baking-tray"]
+      "equipment": ["baking-tray"],
+      "optional_equipment": ["baking-paper"]
     },
     {
       "id": "prepare-moisture",
-      "title": {"en": "Put water with a clean spray bottle or soft brush by the worktop. Only if the oven has its own steam function: set it up now, while it is cold, exactly as its manual says", "de": "Wasser und saubere Sprühflasche oder weichen Pinsel an die Arbeitsfläche stellen. Nur wenn der Ofen eine eigene Dampffunktion hat: jetzt im kalten Zustand genau nach Anleitung vorbereiten"},
+      "title": {"en": "Get water ready for the rolls", "de": "Wasser für die Brötchen bereitstellen"},
+      "instruction": {
+        "en": "Put water with a clean spray bottle or a soft brush by the worktop. It is for the rolls, never for the hot oven. Only if your oven has its own steam function and you want to use it: set it up now, while the oven is cold, exactly as its manual says.",
+        "de": "Stell Wasser und eine saubere Sprühflasche oder einen weichen Pinsel an die Arbeitsfläche. Das Wasser ist für die Brötchen, niemals für den heißen Ofen. Nur wenn dein Ofen eine eigene Dampffunktion hat und du sie nutzen willst: Bereite sie jetzt vor, solange der Ofen kalt ist, genau nach der Anleitung."
+      },
       "duration_minutes": 5,
       "start_at": {"step": "bench-rest", "offset_minutes": 0},
-      "before_step": "shape"
+      "before_step": "shape",
+      "optional_equipment": ["spray-bottle"]
     },
     {
       "id": "preheat",
-      "title": {"en": "With clean hands, check that nothing is in the oven except a rack for the tray, then heat it to the baking temperature. The tray stays outside", "de": "Mit sauberen Händen prüfen, dass außer einem Rost fürs Blech nichts im Ofen ist, dann auf Backtemperatur vorheizen. Das Blech bleibt draußen"},
+      "title": {"en": "Preheat the oven", "de": "Ofen vorheizen"},
+      "instruction": {
+        "en": "Do this with clean hands, before you touch the dough. Check that nothing is in the oven except a rack for the tray, if it needs one. Then set the heat and temperature from your plan. The tray stays outside.",
+        "de": "Mach das mit sauberen Händen, bevor du den Teig anfasst. Prüf, dass nichts im Ofen ist außer einem Rost fürs Blech, falls es einen braucht. Dann Heizart und Temperatur aus deinem Plan einstellen. Das Blech bleibt draußen."
+      },
       "duration_minutes": 30,
       "start_at": {"step": "shape", "offset_minutes": 0},
       "before_step": "score",
@@ -390,7 +418,11 @@
     },
     {
       "id": "clear-hot-place",
-      "title": {"en": "Clear a heat-proof place for the hot tray, for example on the hob if it is off and cold, and put the wire rack for cooling beside it", "de": "Hitzefesten Platz für das heiße Blech frei machen, zum Beispiel auf dem ausgeschalteten, kalten Herd, und den Rost zum Auskühlen danebenstellen"},
+      "title": {"en": "Make room for the hot tray", "de": "Platz für das heiße Blech schaffen"},
+      "instruction": {
+        "en": "Clear a heat-proof place for the hot tray, for example on the hob if it is off and cold. Put the wire rack for cooling beside it. You need this before you open the oven door.",
+        "de": "Mach einen hitzefesten Platz für das heiße Blech frei, zum Beispiel auf dem ausgeschalteten, kalten Herd. Stell den Rost zum Auskühlen daneben. Beides brauchst du, bevor du die Ofentür öffnest."
+      },
       "duration_minutes": 3,
       "start_at": {"step": "bake-closed", "offset_minutes": 0},
       "before_step": "vent",

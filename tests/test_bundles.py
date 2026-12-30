@@ -32,6 +32,29 @@ class Bundle:
         self.recipes = [load(self.root / name) for name in self.manifest["baseline_recipes"]]
 
 
+def heating(item, recipe):
+    """Temperature and oven mode of a step or preparation once the recipe's override applies."""
+    override = recipe["step_overrides"].get(item["id"], {})
+    settings = override.get("settings", item.get("settings", {}))
+    return settings.get("temperature_c"), settings.get("oven_mode")
+
+
+def wrong_preheats(workflow, recipe):
+    """Preparations that heat something differently from the first step that then uses it hot."""
+    steps = workflow["steps"]
+    order = [step["id"] for step in steps]
+    wrong = []
+    for item in workflow["preparations"]:
+        if heating(item, recipe)[0] is None:
+            continue
+        user = next((step for step in steps[order.index(item["before_step"]):]
+                     if heating(step, recipe)[0] is not None
+                     and set(step.get("equipment", [])) & set(item.get("equipment", []))), None)
+        if user is None or heating(user, recipe) != heating(item, recipe):
+            wrong.append(item["id"])
+    return wrong
+
+
 BUNDLES = [Bundle(entry) for entry in CATALOG["bundles"]]
 
 
@@ -93,6 +116,8 @@ class LanguageTest(BundleCase):
                     self.assert_translated(item["title"], f"{table}/{name}")
             for item in workflow["phases"] + workflow["preparations"]:
                 self.assert_translated(item["title"], item["id"])
+            for item in workflow["preparations"]:
+                self.assert_translated(item["instruction"], f"{item['id']}/instruction")
             for step in workflow["steps"]:
                 for key in ("title", "instruction", "check_in"):
                     self.assert_translated(step[key], f"{step['id']}/{key}")
@@ -167,8 +192,15 @@ class ScheduleTest(BundleCase):
                     now += duration.get("earliest", duration["min"])
             for item in bundle.workflow["preparations"]:
                 begin = start[item["start_at"]["step"]] + item["start_at"]["offset_minutes"]
-                self.assertLessEqual(begin + item["duration_minutes"], start[item["before_step"]],
+                duration = recipe["step_overrides"].get(item["id"], {}).get(
+                    "duration_minutes", item["duration_minutes"])
+                self.assertLessEqual(begin + duration, start[item["before_step"]],
                                      item["id"])
+
+
+    def test_preheat_matches_the_bake(self):
+        for bundle, recipe in self.each_recipe():
+            self.assertEqual(wrong_preheats(bundle.workflow, recipe), [], recipe["id"])
 
 
 class BroetchenTest(unittest.TestCase):
@@ -192,6 +224,20 @@ class BroetchenTest(unittest.TestCase):
             if path.name != "references.md":
                 used |= set(re.findall(r"\[([a-z]+(?:-[a-z]+)*)\](?!\()", path.read_text()))
         self.assertEqual(used, listed)
+
+    def test_a_fan_recipe_must_change_the_preheat_too(self):
+        workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
+        fan = {"settings": {"temperature_c": 200, "oven_mode": "fan", "shelf": "middle"}}
+        overrides = {name: fan for name in ("load", "bake-closed", "vent", "bake-finish")}
+        self.assertEqual(wrong_preheats(workflow, {"step_overrides": overrides}), ["preheat"])
+        overrides["preheat"] = fan
+        self.assertEqual(wrong_preheats(workflow, {"step_overrides": overrides}), [])
+
+    def test_baking_paper_is_checked_wherever_the_tray_is_hot(self):
+        workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
+        for step in workflow["steps"]:
+            if "temperature_c" in step.get("settings", {}):
+                self.assertIn("baking-paper", step.get("optional_equipment", []), step["id"])
 
     def test_no_mixer_or_thermometer_is_required(self):
         workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
