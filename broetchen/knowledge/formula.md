@@ -18,4 +18,4 @@ Flour is always 100%. Everything else is its mass divided by the flour mass, tim
 
 **Small amounts.** A kitchen scale that shows whole grams can be off by a gram. On 10 g of yeast that is 10%. Weigh salt and yeast separately, each in a small dish.
 
-**Baking loss (Backverlust)** = (dough pieces before baking − cooled rolls) / dough pieces × 100. Use the same rolls for both weighings.
+**Baking loss (Backverlust)** = (dough pieces before baking − cooled rolls) / dough pieces × 100. Both weighings must hold the same rolls. Note how many are on the scale. If one was eaten, the loss of the batch is unknown. Comparing average weights per roll then gives an estimate only; call it one.

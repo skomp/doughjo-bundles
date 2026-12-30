@@ -14,8 +14,8 @@
   },
   "status": "hypothesis",
   "hypothesis": {
-    "en": "Untested. We expect that 62% water gives a dough you can knead by hand, that 2% fresh yeast takes you from flour to cooled rolls in about four to seven hours, and that 220 °C top and bottom heat browns the rolls well without malt, sugar or added steam.",
-    "de": "Noch nicht erprobt. Wir erwarten, dass sich der Teig mit 62 % Wasser gut von Hand kneten lässt, dass du mit 2 % Frischhefe in etwa vier bis sieben Stunden vom Mehl zum ausgekühlten Brötchen kommst und dass die Brötchen bei 220 °C Ober-/Unterhitze auch ohne Malz, Zucker und zusätzlichen Dampf schön bräunen."
+    "en": "Untested. We expect that 62% water gives a dough you can knead by hand, that 2% fresh yeast takes you from flour to cooled rolls in about four to seven hours if the kitchen has 20 to 25 °C, and that 220 °C top and bottom heat browns the rolls well without malt, sugar or added steam.",
+    "de": "Noch nicht erprobt. Wir erwarten, dass sich der Teig mit 62 % Wasser gut von Hand kneten lässt, dass du mit 2 % Frischhefe bei 20 bis 25 °C in der Küche in etwa vier bis sieben Stunden vom Mehl zum ausgekühlten Brötchen kommst und dass die Brötchen bei 220 °C Ober-/Unterhitze auch ohne Malz, Zucker und zusätzlichen Dampf schön bräunen."
   },
   "changes": [],
   "ingredients": [
@@ -30,6 +30,7 @@
     "yeast_type": "fresh",
     "dough_mass_g": 830,
     "handling_allowance_g": 20,
+    "assumed_kitchen_temperature_c": {"min": 20, "max": 25},
     "target_dough_temperature_c": {"min": 24, "max": 26},
     "planned_water_temperature_c": {"min": 22, "max": 26},
     "oven_mode": "top_bottom_heat"
@@ -40,8 +41,9 @@
     "Water 62%: a Hessian vocational school sheet uses 58% for a machine-mixed roll dough; the German Wikipedia article on Brötchen gives 58 to 63% and says hand-shaped dough is usually softer. Assumption: supermarket Type 550 flour of ordinary absorption.",
     "Salt 2%: the same school sheet.",
     "Fresh yeast 2%: our choice, below the 4% of the school sheet and the 3% or so of a Weinheim bakery academy recipe, to leave more time for work by hand. Stiftung Warentest expects much slower rising at this dose, so the times are uncertain.",
-    "Times: our estimates, set between the shorter and longer times of the opened recipes, for a dough of about 25 °C. Go by the signs of the dough.",
+    "Times: our own estimate for 2% fresh yeast, dough of about 25 °C and a kitchen of 20 to 25 °C. No opened source gives times for this. The recipes we compared use more yeast, and most also pre-doughs or a warm place, so they rise faster. A cooler kitchen can take much longer than the ranges. Go by the signs of the dough.",
     "Dough temperature 24 to 26 °C: the school sheet (25 °C), the Weinheim recipe (24 to 25 °C) and King Arthur Baking (75 to 78 °F).",
+    "Water 22 to 26 °C: the school sheet's formula, (dough minus warming) times 2 minus flour, for 25 °C dough, flour of 20 to 22 °C and 2 to 3 °C warming by hand. It leaves out the kitchen temperature. A second published formula gives 28 °C at 22 °C flour and kitchen; see knowledge/dough-temperature.md.",
     "Oven 220 °C: between home recipes at 210 °C and bakery recipes at 240 °C, and the usual limit of baking paper. Assumption: home oven with top and bottom heat."
   ]
 }

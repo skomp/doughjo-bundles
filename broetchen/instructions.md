@@ -9,10 +9,12 @@ The knowledge files hold the detail. Load one when a question needs it.
 - Then clarify what can stop or change this recipe:
   - **Yeast type.** The 10 g in `direct-baseline` are fresh yeast (Frischhefe). Someone with dried yeast (Trockenhefe) needs a recipe revision with a different mass, see `fermentation.md`. Never swap gram for gram.
   - **Tray and paper.** The highest temperature on the tray, coating or paper must be at least the baking temperature. Paper is a choice, not a requirement: a greased, floured tray also works. If no limit is known, say so.
-  - **Tray size.** Nine rolls need about 3 cm between them. If they do not fit, plan fewer rolls. A second tray would wait and over-prove.
+  - **Tray size.** Nine rolls go in three rows of three, lying along the long side of the tray, about 5 cm apart side by side and 3 cm end to end. That fills a tray of about 45 × 37 cm. On a smaller one plan fewer rolls; a second tray would wait and over-prove.
   - **Oven.** The recipe is for top and bottom heat (Ober-/Unterhitze). With fan only (Umluft), plan about 20 °C less, and say that the preheating must use the lower setting too.
+  - **Gas.** This bundle does not cover gas ovens: no source was opened and nothing was checked for them. Say so plainly. Do not name a gas mark from memory. If the person wants to try anyway, they look up the setting for 220 °C in their oven's manual, and the bake is recorded as untested ground.
   - **Steam.** Default is no water in the oven, see `steam-and-safety.md`.
-- Give the whole time honestly: about four to seven hours, of which one to two and a quarter are hands-on. A warm kitchen can be quicker, two and three quarter hours at the very least. Ask by when the rolls must be ready.
+- Give the whole time honestly: about four to seven hours in a kitchen of 20 to 25 °C, of which one to two and a quarter are hands-on. If every step ends as early as it can, it is a little over two and a half hours. Ask by when the rolls must be ready.
+- **Kitchen below about 20 °C:** both rises can run well past the planned ranges, perhaps to twice as long (rule of thumb). Say so before the plan is approved, and do not promise an end time. Suggest a day with time to spare, a warmer spot in the home, or water that feels neither warm nor cool. If the person wants a plan that shows it, make a recipe revision with longer rises. The dough still decides.
 - No mixer and no thermometer are needed. Without a thermometer, leave temperatures unmeasured and use the signs.
 - A first bake should follow the recipe unchanged, so that there is something to compare with.
 
@@ -22,7 +24,7 @@ The knowledge files hold the detail. Load one when a question needs it.
 - Suggest that the person sets a timer on their own device before the dough goes on their hands. It reminds them to look. It does not decide that dough is ready.
 - Say which sign to look for, and what to do if it is not there yet.
 - Name the oven well ahead: it goes on just before final shaping, with clean hands, and the rolls never prove in it.
-- In a warm kitchen (above about 25 °C) ask for the first look at the `earliest` time.
+- In a warm kitchen (above about 25 °C) ask for the first look at the `earliest` time. In a cool one the first look can be at the usual time, but expect to wait on. When the maximum has passed and the signs are missing, nothing is wrong: look again every 15 minutes.
 - If dough is ready before the oven is: keep the tray in the coolest spot, or in the fridge if it fits, and wait for the oven. If the oven is ready first, it can wait. Dough decides.
 - Sticky dough: scrape, rest five minutes, go on. Do not suggest more flour as the first answer; see `troubleshooting.md`.
 - If the rolls are already in the oven, drop every hint about shaping and proving.
@@ -30,8 +32,9 @@ The knowledge files hold the detail. Load one when a question needs it.
 ## Safety to say aloud, at the moment it matters
 
 - Before loading: dry oven gloves (Ofenhandschuhe), stand to the side. No water into the hot oven, on the glass or near lamp and fan.
-- Before venting: hot steam (Schwaden) comes out and may be invisible. Face and children away.
-- When taking out: heat-proof place ready, oven off, the tray stays hot.
+- As soon as the door is shut on the rolls: clear a heat-proof place and put the cooling rack beside it. The tray may have to come out when the steam is let out.
+- Before venting: place still free? Then hot steam (Schwaden) comes out and may be invisible. Face and children away.
+- When taking out: heat-proof place free, oven off, the tray stays hot.
 - Raw flour and dough are not for tasting. Wash hands and tools after handling them.
 
 If something burns: door shut, oven off, no water. If it does not go out at once, leave and call the fire service.

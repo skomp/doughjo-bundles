@@ -2,7 +2,14 @@
 
 Two rises: the first in one piece (Stockgare), the last as shaped rolls (Stückgare).
 
-**Time is a hint.** The baseline expects 45 to 90 minutes and then 40 to 70. In a warm kitchen it can be 30 and 25. These are estimates, and the sources differ widely: a bakery recipe with about 3% yeast rests 30 minutes, then proves about 55 minutes at 28 to 32 °C [weinheim]; Stiftung Warentest expects 10 g fresh yeast per 500 g of flour to need about half a day to double [test-yeast]. We ask for half as much again, not double. If it takes longer in your kitchen, that is no mistake.
+**Time is a hint.** The baseline expects 45 to 90 minutes and then 40 to 70. In a warm kitchen it can be 30 and 25. These times are our own estimate for 2% fresh yeast, dough of about 25 °C and a kitchen of 20 to 25 °C. No source we opened gives them. The recipes we compared are faster for a reason:
+
+- A bakery recipe has about 3% yeast, a sourdough and a yeast pre-dough. It rests 30 minutes, then another 30 in large pieces, then proves about 55 minutes at 28 to 32 °C [weinheim].
+- A home recipe has 6% yeast and a one-hour pre-dough. It rests about 30 minutes and proves about an hour in a warm place [kuechengoetter-kaiser].
+
+In the other direction, Stiftung Warentest expects 10 g fresh yeast per 500 g of flour to need about half a day to double [test-yeast]. We ask for half as much again, not double.
+
+**Cool kitchen, below about 20 °C:** both rises can take much longer than the ranges, perhaps twice as long. (Rule of thumb; for the effect of temperature see `dough-temperature.md`.) That is no mistake. Look every 15 minutes and wait for the signs.
 
 **First rise, signs:** about one and a half times the height, domed, airy, some bubbles. Mark the start on the bowl.
 

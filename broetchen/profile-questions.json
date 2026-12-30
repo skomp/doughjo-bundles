@@ -36,7 +36,7 @@
         {"id": "gas", "title": {"en": "Gas", "de": "Gas"}},
         {"id": "unsure", "title": {"en": "I am not sure", "de": "Weiß ich nicht genau"}}
       ],
-      "why": {"en": "The starting recipe is for top and bottom heat. Fan needs a lower setting.", "de": "Das Ausgangsrezept ist für Ober-/Unterhitze. Bei Umluft wird niedriger eingestellt."}
+      "why": {"en": "The starting recipe is for top and bottom heat. Fan needs a lower setting. Gas ovens are not covered.", "de": "Das Ausgangsrezept ist für Ober-/Unterhitze. Bei Umluft wird niedriger eingestellt. Für Gasöfen ist es nicht gedacht."}
     },
     {
       "id": "oven-maximum",
@@ -54,7 +54,7 @@
       "id": "tray",
       "question": {"en": "Which baking tray do you have: size, coating, and the highest temperature it may get?", "de": "Welches Backblech hast du: Größe, Beschichtung, und wie heiß darf es höchstens werden?"},
       "kind": "text",
-      "why": {"en": "Nine rolls need room, and some coatings must not reach 220 °C.", "de": "Neun Brötchen brauchen Platz, und manche Beschichtungen vertragen keine 220 °C."}
+      "why": {"en": "Nine rolls need a tray of about 45 × 37 cm, and some coatings must not reach 220 °C.", "de": "Neun Brötchen brauchen ein Blech von etwa 45 × 37 cm, und manche Beschichtungen vertragen keine 220 °C."}
     },
     {
       "id": "baking-paper",
@@ -100,13 +100,13 @@
         {"id": "normal", "title": {"en": "Normal, about 20 to 25 °C", "de": "Normal, etwa 20 bis 25 °C"}},
         {"id": "warm", "title": {"en": "Warm, above about 25 °C", "de": "Warm, über etwa 25 °C"}}
       ],
-      "why": {"en": "Dough rises much faster in the warm.", "de": "Im Warmen geht der Teig deutlich schneller."}
+      "why": {"en": "Dough rises much faster in the warm. In a cool kitchen the bake can take hours longer.", "de": "Im Warmen geht der Teig deutlich schneller. In einer kühlen Küche kann es Stunden länger dauern."}
     },
     {
       "id": "time",
       "question": {"en": "When do you want to start, and when should the rolls be ready?", "de": "Wann möchtest du anfangen, und wann sollen die Brötchen fertig sein?"},
       "kind": "text",
-      "why": {"en": "Allow four to seven hours. Most of it is waiting.", "de": "Rechne mit vier bis sieben Stunden. Das meiste davon ist Wartezeit."}
+      "why": {"en": "Allow four to seven hours at 20 to 25 °C in the kitchen, and clearly more if it is cooler. Most of it is waiting.", "de": "Rechne bei 20 bis 25 °C in der Küche mit vier bis sieben Stunden, bei weniger Wärme mit deutlich mehr. Das meiste davon ist Wartezeit."}
     },
     {
       "id": "needs",

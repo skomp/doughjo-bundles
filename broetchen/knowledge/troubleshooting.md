@@ -5,11 +5,11 @@ First what you see, then what it may be. Most signs have several causes. Ask for
 | You see | May be | Ask or check | Small next test |
 |---|---|---|---|
 | Dough smears for a long time | too little kneading, dough warm, flour takes less water | does it stretch? new flour? warm to the touch? | 10 g less water |
-| Hardly any rise | cool dough, old yeast, too much salt weighed in | how cool is the room? yeast date? | wait; next time fresh yeast |
+| Hardly any rise | cool dough, old yeast, too much salt weighed in | how cool is the room? yeast date? | wait, a cool kitchen can take twice as long; next time fresh yeast |
 | Rolls spread flat | proved too long, weak gluten, too wet, loose shaping | what did the dent do? | end the final rise 10 minutes sooner |
 | Cut stays closed | proved too long, cut too shallow, skin dried out or set early | dent? depth? was the skin dry? | shorter final rise |
 | Torn at the side or bottom | proved too short, cut too shallow, seam not down | where was the seam? | 10 minutes longer final rise |
-| Small, dark, shiny | proved too short [wikipedia-broetchen] | times and room temperature | longer final rise |
+| Small, dark, shiny | dough too young or too cool, oven too hot; the source names them together [wikipedia-broetchen] | dent? room temperature? how early did it brown? | 10 minutes longer final rise; the oven another time |
 | Pale, flat, dull | proved too long [wikipedia-broetchen], oven too cool | dent? was the oven fully heated? | shorter final rise |
 | Matte crust | little moisture at the start | were the rolls wetted? how fast loaded? | wet them more evenly |
 | Pale sides | too close together [wikipedia-broetchen] | did they touch? | fewer rolls on the tray |

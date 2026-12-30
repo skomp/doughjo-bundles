@@ -12,10 +12,10 @@ Yeast follows the temperature of the dough, not the clock. Aim for 24 to 26 °C 
 
 **With a thermometer**, two published ways to choose the water:
 
-1. School formula [hessen-school]: (target − warming by kneading) × 2 − flour temperature. With 25 °C, 3 °C and 21 °C this gives 23 °C.
+1. School formula [hessen-school]: (target − warming by kneading) × 2 − flour temperature. With 25 °C, 3 °C and 21 °C this gives 23 °C. It leaves out the kitchen.
 2. Three factors [ka-ddt]: target × 3 − room − flour − warming. With 25 °C, 22 °C, 22 °C and 3 °C this gives 28 °C.
 
-They disagree because they are simple models. Take either, measure the dough, and correct next time by what you found.
+The baseline's 22 to 26 °C come from the first, for 25 °C dough, flour of 20 to 22 °C and 2 to 3 °C warming by hand. We chose the lower result because dough that rises slowly is easier to catch in time. In a cool kitchen the second fits better. They disagree because they are simple models. Whichever you take, measure the dough and correct next time by what you found.
 
 **Warming by hand kneading** is small. Published values are 5 °F [atk-friction] and 6 to 8 °F for 8 minutes [ka-ddt], about 3 to 4 °C. In the same article series many bakers use 0 to 4 °F [ka-friction]. A mixer can add much more.
 

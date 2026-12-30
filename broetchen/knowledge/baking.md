@@ -1,6 +1,6 @@
 # Baking and cooling (Backen und Auskühlen)
 
-**Baseline:** 220 °C top and bottom heat (Ober-/Unterhitze), middle shelf, about 20 to 27 minutes: 11 to 13 with the door shut, let the steam out, then 8 to 14 more.
+**Baseline:** 220 °C top and bottom heat (Ober-/Unterhitze), middle shelf, about 20 to 29 minutes in all: 11 to 13 with the door shut, 1 to 2 to let the steam out, then 8 to 14 more.
 
 Why 220 °C? Opened recipes range from 210 °C for about 30 minutes in a home oven [kuechengoetter-kaiser] to 240 °C for 18 to 20 minutes in a bakery oven [weinheim]. 220 °C lies between, and it is the usual limit of baking paper [utopia-paper]. It is an assumption to test.
 
@@ -16,7 +16,9 @@ Why 220 °C? Opened recipes range from 210 °C for about 30 minutes in a home ov
 
 **Done?** Golden brown, coloured underneath, firm all round, hollow when knocked. Use several signs. A core temperature alone does not prove a good crust or crumb, and the core can reach its target minutes before the bread is done [ka-done].
 
-**Too dark too soon:** set 200 °C and finish. **Pale after 27 minutes:** stay with it, look every two minutes.
+**Too dark too soon:** set 200 °C and finish. **Pale after 29 minutes:** stay with it, look every two minutes.
+
+**Gas ovens** are not covered here. We opened no source for them.
 
 **Ovens differ.** The set temperature may not be the real one. Note which corner browns first.
 

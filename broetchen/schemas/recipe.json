@@ -1,7 +1,7 @@
 {
   "title": "Values of a Brötchen recipe that its ingredient list does not hold",
   "type": "object",
-  "required": ["bakers_percent", "yeast_type", "dough_mass_g", "handling_allowance_g", "target_dough_temperature_c", "planned_water_temperature_c", "oven_mode"],
+  "required": ["bakers_percent", "yeast_type", "dough_mass_g", "handling_allowance_g", "assumed_kitchen_temperature_c", "target_dough_temperature_c", "planned_water_temperature_c", "oven_mode"],
   "additionalProperties": false,
   "properties": {
     "bakers_percent": {
@@ -13,6 +13,7 @@
     "yeast_type": {"enum": ["fresh", "active_dry", "instant"]},
     "dough_mass_g": {"description": "Sum of all ingredients", "type": "number", "exclusiveMinimum": 0},
     "handling_allowance_g": {"description": "Dough mass minus pieces; what may stick to bowl and hands", "type": "number", "minimum": 0},
+    "assumed_kitchen_temperature_c": {"description": "The kitchen the durations are meant for", "$ref": "#/$defs/range"},
     "target_dough_temperature_c": {"$ref": "#/$defs/range"},
     "planned_water_temperature_c": {"$ref": "#/$defs/range"},
     "oven_mode": {"enum": ["top_bottom_heat", "fan"]}
