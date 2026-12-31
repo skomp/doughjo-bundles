@@ -408,12 +408,12 @@ class BroetchenPlanTest(unittest.TestCase):
             self.own(oven=250, **ratings)
             self.assertEqual(self.codes(self.plan()), [("error", "temperature_exceeds_rating")])
 
-    def store_own(self, ident, changes):
-        """Store a personal copy of the baseline with ``changes`` as its overrides."""
+    def store_own(self, ident, changes, **parts):
+        """Store a personal copy of the baseline with ``changes`` as its overrides and other ``parts``."""
         recipe = self.doughjo("recipe", "get", "direct-baseline")
         own = {key: value for key, value in recipe.items() if key != "revision"} | {
             "id": ident, "parent_revision": None, "step_overrides": changes,
-            "derived_from": {"id": recipe["id"], "revision": recipe["revision"]}}
+            "derived_from": {"id": recipe["id"], "revision": recipe["revision"]}} | parts
         self.doughjo("recipe", "create", "--input", "-", given=own)
 
     def sheet(self, plan, language):
@@ -443,6 +443,32 @@ class BroetchenPlanTest(unittest.TestCase):
             self.assertIn("112", " ".join(box))
             for word in ("your plan", "deinem Plan", "dein Plan", "laut Plan", "coach", "sag Bescheid", "tell me"):
                 self.assertNotIn(word, sheet)
+
+    def test_the_sheet_fits_dried_yeast_and_six_rolls(self):
+        self.own(oven=250, baking_tray=230)
+        dried = {"en": "Instant dried yeast", "de": "Trockenhefe"}
+        shelf = {name: {"settings": {"shelf": "lower"}} for name in ("load", "bake-closed", "vent", "bake-finish")}
+        recipe = self.doughjo("recipe", "get", "direct-baseline")
+        ingredients = [item | ({"name": dried, "mass_g": 3.3} if item["id"] == "yeast" else {})
+                       for item in recipe["ingredients"]]
+        self.store_own("my-dried", shelf, ingredients=ingredients, pieces={"count": 6, "target_mass_g": 135},
+                       formula=recipe["formula"] | {"yeast_type": "instant", "dough_mass_g": 823.3})
+        plan = self.plan("my-dried")
+        self.assertEqual(plan["findings"], [])
+        expected = {
+            "en": ("Instant dried yeast: **3.3 g**", "Pieces: 6 of 135 g", "Dried yeast: take the amount",
+                   "Shelf: lower third", r"\bnine\b", "for example", r"\bmiddle (?:shelf|level)|Shelf: middle"),
+            "de": ("Trockenhefe: **3,3 g**", "Stücke: 6 zu je 135 g", "Trockenhefe: die Menge",
+                   "Einschubhöhe: unteres Drittel", r"\bneun\b", "zum Beispiel", r"in der Mitte|in die Mitte|mittlere|: Mitte")}
+        for language, (yeast, pieces, use, height, nine, example, middle) in expected.items():
+            sheet = self.sheet(plan, language)
+            for words in (yeast, pieces, use, height):
+                self.assertIn(words, sheet)
+            self.assertNotRegex(sheet, middle)
+            sentences = [s for s in re.split(r"(?<=[.!?:])\s", sheet) if re.search(nine, s, re.I)]
+            self.assertEqual(len(sentences), 2)
+            for sentence in sentences:
+                self.assertIn(example, sentence)
 
     def test_a_personal_fan_recipe_needs_its_preheat(self):
         self.own(oven=250, baking_tray=200, baking_paper=200)

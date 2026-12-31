@@ -28,7 +28,7 @@ The test is not certain: cold or very wet dough and weak flour mislead [perfect-
 **Yeast types.** Do not swap gram for gram.
 
 - Fresh yeast (Frischhefe): 10 g for the baseline. It should smell fresh and crumble. Dissolve it in the water.
-- Dried yeast (Trockenhefe): 1 g replaces about 3 g of fresh [test-yeast]. For 10 g fresh that is a little over 3 g, about half a 7 g packet. Most German packets are stirred into the flour [utopia-yeast]; the packet has the last word. This is a new recipe revision.
+- Dried yeast (Trockenhefe): 1 g replaces about 3 g of fresh [test-yeast]. For 10 g fresh that is a little over 3 g, a little under half a 7 g packet. Most German packets are stirred into the flour [utopia-yeast]; the packet has the last word. This is a new recipe revision.
 
 **More yeast** is faster, but too much leaves a yeasty smell and taste [wikipedia-broetchen].
 

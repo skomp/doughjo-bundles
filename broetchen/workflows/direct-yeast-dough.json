@@ -51,7 +51,9 @@
       "fan": {"en": "fan", "de": "Umluft"}
     }},
     "shelf": {"title": {"en": "Shelf", "de": "Einschubhöhe"}, "values": {
-      "middle": {"en": "middle", "de": "Mitte"}
+      "middle": {"en": "middle", "de": "Mitte"},
+      "lower": {"en": "lower third", "de": "unteres Drittel"},
+      "upper": {"en": "upper third", "de": "oberes Drittel"}
     }}
   },
   "emergency": [
@@ -105,8 +107,8 @@
       "operation": "prepare",
       "title": {"en": "Set up and weigh", "de": "Alles bereitstellen und abwiegen"},
       "instruction": {
-        "en": "While the oven is cold, take everything out of it. The tray will go in at the middle level. If it does not hold in the side rails by itself, push in an oven rack now, the kind that belongs to your oven. A separate cooling rack must not go in: it may have a coating or plastic feet. If the tray needs an oven rack and you have none, stop here. Keep a rack outside for cooling. If the oven rack is your only one, that is fine: it is lifted out after baking, and the rolls cool on it. Check that all the rolls fit on the tray: nine of them, in three rows of three, need about 45 × 37 cm. On a smaller tray stop here and plan fewer rolls. Then clear and wash the worktop and wash your hands. Take two small dishes for salt and yeast, and weigh each ingredient separately. Put a timer, a towel, a dough scraper or blunt knife, tape for marking the bowl and a little extra flour within reach: your hands will be sticky soon. Do not eat raw flour or raw dough.",
-        "de": "Räum den kalten Ofen ganz leer. Das Blech kommt später auf die mittlere Ebene. Hält es dort nicht von selbst in den seitlichen Schienen, schieb jetzt einen Ofenrost ein, also einen, der zu deinem Ofen gehört. Ein eigenes Kuchengitter darf nicht hinein, denn es kann eine Beschichtung oder Plastikfüße haben. Braucht das Blech einen Ofenrost und du hast keinen, hör hier auf. Ein Rost bleibt draußen zum Auskühlen. Ist der Ofenrost dein einziger, geht das auch: Er kommt nach dem Backen heraus, und die Brötchen kühlen darauf aus. Prüf, ob alle Brötchen aufs Blech passen: Neun Stück in drei Reihen zu je drei brauchen etwa 45 × 37 cm. Ist das Blech kleiner, hör hier auf und plane weniger Brötchen. Dann Arbeitsfläche frei räumen und abwaschen und Hände waschen. Nimm zwei kleine Schälchen für Salz und Hefe und wieg jede Zutat einzeln ab. Leg Timer, Handtuch, Teigschaber oder stumpfes Messer, Klebeband für die Schüssel und etwas Mehl zum Stäuben in Reichweite, denn gleich kleben die Hände. Rohes Mehl und rohen Teig nicht essen."
+        "en": "While the oven is cold, take everything out of it. The tray will go in at the height given in the step “Moisten and load”. If it does not hold in the side rails by itself, push in an oven rack now, the kind that belongs to your oven. A separate cooling rack must not go in: it may have a coating or plastic feet. If the tray needs an oven rack and you have none, stop here. Keep a rack outside for cooling. If the oven rack is your only one, that is fine: it is lifted out after baking, and the rolls cool on it. Check that all the rolls fit on the tray: nine rolls of 90 g, for example, lie in three rows of three and need about 45 × 37 cm, and fewer rolls need less. If they do not fit, stop here and plan fewer rolls. Then clear and wash the worktop and wash your hands. Take two small dishes for salt and yeast, and weigh each ingredient separately. Put a timer, a towel, a dough scraper or blunt knife, tape for marking the bowl and a little extra flour within reach: your hands will be sticky soon. Do not eat raw flour or raw dough.",
+        "de": "Räum den kalten Ofen ganz leer. Das Blech kommt später auf die Einschubhöhe, die im Schritt „Befeuchten und in den Ofen schieben“ steht. Hält es dort nicht von selbst in den seitlichen Schienen, schieb jetzt einen Ofenrost ein, also einen, der zu deinem Ofen gehört. Ein eigenes Kuchengitter darf nicht hinein, denn es kann eine Beschichtung oder Plastikfüße haben. Braucht das Blech einen Ofenrost und du hast keinen, hör hier auf. Ein Rost bleibt draußen zum Auskühlen. Ist der Ofenrost dein einziger, geht das auch: Er kommt nach dem Backen heraus, und die Brötchen kühlen darauf aus. Prüf, ob alle Brötchen aufs Blech passen: Neun Stück zu 90 g liegen zum Beispiel in drei Reihen zu je drei und brauchen etwa 45 × 37 cm, weniger Brötchen brauchen weniger Platz. Passen sie nicht, hör hier auf und plane weniger Brötchen. Dann Arbeitsfläche frei räumen und abwaschen und Hände waschen. Nimm zwei kleine Schälchen für Salz und Hefe und wieg jede Zutat einzeln ab. Leg Timer, Handtuch, Teigschaber oder stumpfes Messer, Klebeband für die Schüssel und etwas Mehl zum Stäuben in Reichweite, denn gleich kleben die Hände. Rohes Mehl und rohen Teig nicht essen."
       },
       "duration_minutes": {"min": 10, "max": 20, "earliest": 5},
       "readiness": [
@@ -124,8 +126,8 @@
       "operation": "mix",
       "title": {"en": "Mix the dough", "de": "Teig mischen"},
       "instruction": {
-        "en": "The water should feel slightly cool on your wrist, not warm. In a hot kitchen use cold tap water; in a cold one it may feel neither warm nor cool. Crumble the fresh yeast into the water and stir until it has dissolved. Mix flour and salt in the bowl, pour in the yeast water and stir with a sturdy spoon or one hand until no dry flour is left.",
-        "de": "Das Wasser soll sich am Handgelenk leicht kühl anfühlen, nicht warm. In einer heißen Küche nimmst du kaltes Leitungswasser, in einer kalten darf es sich weder warm noch kühl anfühlen. Frischhefe ins Wasser bröckeln und rühren, bis sie sich aufgelöst hat. Mehl und Salz in der Schüssel mischen, das Hefewasser dazugießen und mit einem stabilen Löffel oder einer Hand rühren, bis kein trockenes Mehl mehr zu sehen ist."
+        "en": "The water should feel slightly cool on your wrist, not warm. In a hot kitchen use cold tap water; in a cold one it may feel neither warm nor cool. Fresh yeast: crumble it into the water and stir until it has dissolved. Dried yeast: take the amount from your ingredients and use it the way the packet says; most kinds are mixed dry into the flour. If yours has to be stirred into liquid first, take some of the weighed water. Mix flour, salt and any other dry ingredients in the bowl, pour in the water and any other liquid ones, and stir with a sturdy spoon or one hand until no dry flour is left.",
+        "de": "Das Wasser soll sich am Handgelenk leicht kühl anfühlen, nicht warm. In einer heißen Küche nimmst du kaltes Leitungswasser, in einer kalten darf es sich weder warm noch kühl anfühlen. Frischhefe: ins Wasser bröckeln und rühren, bis sie sich aufgelöst hat. Trockenhefe: die Menge von deiner Zutatenliste nehmen und so verwenden, wie es auf der Packung steht; die meisten Sorten kommen trocken ins Mehl. Muss deine erst angerührt werden, nimm dafür etwas vom abgewogenen Wasser. Mehl, Salz und, falls vorhanden, weitere trockene Zutaten in der Schüssel mischen, das Wasser und weitere flüssige Zutaten dazugießen und mit einem stabilen Löffel oder einer Hand rühren, bis kein trockenes Mehl mehr zu sehen ist."
       },
       "duration_minutes": {"min": 4, "max": 10, "earliest": 3},
       "readiness": [
@@ -142,8 +144,8 @@
       "operation": "rest",
       "title": {"en": "Let the flour soak", "de": "Mehl quellen lassen"},
       "instruction": {
-        "en": "Cover the bowl and leave it. The flour takes up water, and kneading by hand gets easier. Wash and dry your hands meanwhile.",
-        "de": "Schüssel abdecken und stehen lassen. Das Mehl quillt, danach lässt sich der Teig leichter von Hand kneten. Wasch und trockne dir inzwischen die Hände."
+        "en": "Cover the bowl and leave it. The flour takes up water, and kneading gets easier. Wash and dry your hands meanwhile.",
+        "de": "Schüssel abdecken und stehen lassen. Das Mehl quillt, danach lässt sich der Teig leichter kneten. Wasch und trockne dir inzwischen die Hände."
       },
       "passive": true,
       "duration_minutes": {"min": 10, "max": 15, "earliest": 10},
@@ -157,7 +159,7 @@
       "id": "knead",
       "phase": "mixing",
       "operation": "knead",
-      "title": {"en": "Knead by hand", "de": "Von Hand kneten"},
+      "title": {"en": "Knead the dough", "de": "Teig kneten"},
       "instruction": {
         "en": "Tip the dough onto the bare worktop. Push it away with the heel of your hand, fold it back, turn it a quarter, and repeat. It sticks at first; that is normal. Scrape it together and carry on instead of adding flour. If it still smears after a good while, cover it, clean your hands, wait five minutes and go on. For the test, pull a small piece apart gently between your fingers.",
         "de": "Teig auf die unbemehlte Arbeitsfläche geben. Mit dem Handballen wegschieben, zurückklappen, um ein Viertel drehen und wiederholen. Am Anfang klebt er, das ist normal. Kratz ihn zusammen und knete weiter, statt Mehl zuzugeben. Schmiert er nach einer ganzen Weile immer noch, deck ihn ab, mach die Hände sauber, warte fünf Minuten und knete dann weiter. Zum Prüfen ein kleines Stück Teig vorsichtig zwischen den Fingern auseinanderziehen."
@@ -230,8 +232,8 @@
       "operation": "rest",
       "title": {"en": "Short rest (Zwischengare)", "de": "Kurze Ruhe (Zwischengare)"},
       "instruction": {
-        "en": "Leave the balls on the worktop, seam down, and cover them with the floured towel. They relax and will be easier to roll. Wash your hands: they must be clean when you switch on the oven, usually just before you shape.",
-        "de": "Kugeln mit dem Schluss (der Naht) nach unten auf der Arbeitsfläche liegen lassen und mit dem bemehlten Tuch abdecken. Sie entspannen sich und lassen sich danach leichter rollen. Wasch dir die Hände: Zum Einschalten des Ofens, meist kurz vor dem Formen, müssen sie sauber sein."
+        "en": "Leave the balls on the worktop, seam down, and cover them with the floured towel. They relax and will be easier to roll. Wash your hands: they must be clean whenever you switch on the oven.",
+        "de": "Kugeln mit dem Schluss (der Naht) nach unten auf der Arbeitsfläche liegen lassen und mit dem bemehlten Tuch abdecken. Sie entspannen sich und lassen sich danach leichter rollen. Wasch dir die Hände: Zum Einschalten des Ofens müssen sie sauber sein."
       },
       "passive": true,
       "duration_minutes": {"min": 10, "max": 20, "earliest": 8},
@@ -247,8 +249,8 @@
       "operation": "shape",
       "title": {"en": "Shape the rolls", "de": "Brötchen formen"},
       "instruction": {
-        "en": "If the oven is due now, switch it on before you touch the dough. Flatten a ball gently, fold it over lengthwise and press the edge closed. Roll it lightly to 10 or 11 cm, a little thinner at the ends. Lay it seam down on the prepared cold tray. Spread the rolls over the whole tray: nine go in three rows of three, each roll parallel to the long side of the tray, about 5 cm apart side by side and 3 cm end to end. They will get much wider. Then wash hands and tools with soap.",
-        "de": "Ist der Ofen jetzt an der Reihe, schalte ihn ein, bevor du den Teig anfasst. Eine Kugel sanft flach drücken, der Länge nach einschlagen und die Kante andrücken. Locker auf 10 bis 11 cm rollen, an den Enden etwas schmaler. Mit dem Schluss (der Naht) nach unten auf das vorbereitete kalte Blech legen. Verteil die Brötchen über das ganze Blech: neun Stück in drei Reihen zu je drei, jedes Brötchen parallel zur langen Blechseite. Nebeneinander etwa 5 cm Abstand lassen, an den Enden etwa 3 cm. Sie gehen noch stark in die Breite. Danach Hände und Werkzeug mit Spülmittel oder Seife waschen."
+        "en": "If the oven is due now, switch it on before you touch the dough. Flatten a ball gently, fold it over lengthwise and press the edge closed. Roll it lightly, a little thinner at the ends; a piece of 90 g gets 10 or 11 cm long, a lighter one shorter. Lay it seam down on the prepared cold tray. Spread the rolls over the whole tray: nine, for example, in three rows of three. Lay each roll parallel to the long side of the tray, about 5 cm apart side by side and 3 cm end to end. They will get much wider. Then wash hands and tools with soap.",
+        "de": "Ist der Ofen jetzt an der Reihe, schalte ihn ein, bevor du den Teig anfasst. Eine Kugel sanft flach drücken, der Länge nach einschlagen und die Kante andrücken. Locker länglich rollen, an den Enden etwas schmaler; ein Stück von 90 g wird 10 bis 11 cm lang, ein leichteres kürzer. Mit dem Schluss (der Naht) nach unten auf das vorbereitete kalte Blech legen. Verteil die Brötchen über das ganze Blech: neun Stück zum Beispiel in drei Reihen zu je drei. Leg jedes Brötchen parallel zur langen Blechseite. Nebeneinander etwa 5 cm Abstand lassen, an den Enden etwa 3 cm. Sie gehen noch stark in die Breite. Danach Hände und Werkzeug mit Spülmittel oder Seife waschen."
       },
       "duration_minutes": {"min": 10, "max": 20, "earliest": 8},
       "readiness": [
@@ -298,12 +300,12 @@
       "operation": "load",
       "title": {"en": "Moisten and load", "de": "Befeuchten und in den Ofen schieben"},
       "instruction": {
-        "en": "Spray the rolls with water, brush them gently or stroke them with wet, clean hands, on the worktop and well away from the oven. Wipe up drips and dry your hands. Put on dry, sound oven gloves. Stand to the side, open the door and let the hot air out, slide the tray onto the middle shelf and close the door. Never spray or pour water into the hot oven. Start a timer for the next step.",
-        "de": "Brötchen auf der Arbeitsfläche, ein gutes Stück vom Ofen entfernt, mit Wasser besprühen, sanft bepinseln oder mit nassen, sauberen Händen einstreichen. Tropfen aufwischen und Hände abtrocknen. Trockene, unbeschädigte Ofenhandschuhe anziehen. Seitlich hinstellen, Tür öffnen, die heiße Luft entweichen lassen, Blech in die Mitte schieben und Tür schließen. Niemals Wasser in den heißen Ofen sprühen oder gießen. Timer für den nächsten Schritt starten."
+        "en": "Spray the rolls with water, brush them gently or stroke them with wet, clean hands, on the worktop and well away from the oven. Wipe up drips and dry your hands. Put on dry, sound oven gloves. Stand to the side, open the door and let the hot air out, slide the tray in at the height given here and close the door. Never spray or pour water into the hot oven. Start a timer for the next step.",
+        "de": "Brötchen auf der Arbeitsfläche, ein gutes Stück vom Ofen entfernt, mit Wasser besprühen, sanft bepinseln oder mit nassen, sauberen Händen einstreichen. Tropfen aufwischen und Hände abtrocknen. Trockene, unbeschädigte Ofenhandschuhe anziehen. Seitlich hinstellen, Tür öffnen, die heiße Luft entweichen lassen, Blech auf der angegebenen Einschubhöhe hineinschieben und Tür schließen. Niemals Wasser in den heißen Ofen sprühen oder gießen. Timer für den nächsten Schritt starten."
       },
       "duration_minutes": {"min": 1, "max": 3, "earliest": 1},
       "readiness": [
-        {"en": "The tray is on the middle shelf, the door is shut and the timer is running.", "de": "Das Blech ist in der Mitte, die Tür ist zu und der Timer läuft."}
+        {"en": "The tray is in at the given height, the door is shut and the timer is running.", "de": "Das Blech steckt auf der angegebenen Höhe, die Tür ist zu und der Timer läuft."}
       ],
       "check_in": {"en": "When did the tray go in?", "de": "Wann ist das Blech in den Ofen gekommen?"},
       "equipment": ["oven", "baking-tray", "oven-gloves"],
@@ -373,7 +375,7 @@
       "operation": "cool",
       "title": {"en": "Take the rolls out", "de": "Brötchen herausnehmen"},
       "instruction": {
-        "en": "Check that the heat-proof place is free, with room for the rack too if your only one is in the oven. With dry, sound oven gloves lift the tray out, put it down there, and switch the oven off. If your only rack is in the oven, lift it out now, still with the gloves, and put it on its heat-proof place beside the tray. It is as hot as the oven. Close the oven door. Move the rolls to the rack with the gloves on. Tray and oven rack stay hot for a long time: leave them where nobody will touch it.",
+        "en": "Check that the heat-proof place is free, with room for the rack too if your only one is in the oven. With dry, sound oven gloves lift the tray out, put it down there, and switch the oven off. If your only rack is in the oven, lift it out now, still with the gloves, and put it on its heat-proof place beside the tray. It is as hot as the oven. Close the oven door. Move the rolls to the rack with the gloves on. Tray and oven rack stay hot for a long time: leave them where nobody will touch them.",
         "de": "Prüf, ob der hitzefeste Platz frei ist, auch für den Rost, falls dein einziger im Ofen steckt. Blech mit trockenen, unbeschädigten Ofenhandschuhen herausheben, dort abstellen und den Ofen ausschalten. Steckt dein einziger Rost im Ofen, heb ihn jetzt heraus, weiter mit Handschuhen, und leg ihn auf seinen hitzefesten Platz neben dem Blech. Er ist so heiß wie der Ofen. Ofentür schließen. Brötchen mit den Handschuhen auf den Rost legen. Blech und Ofenrost bleiben lange heiß: Lass sie dort, wo niemand hinfasst."
       },
       "duration_minutes": {"min": 1, "max": 4, "earliest": 1},
@@ -450,8 +452,8 @@
       "id": "prepare-moisture",
       "title": {"en": "Get water ready for the rolls", "de": "Wasser für die Brötchen bereitstellen"},
       "instruction": {
-        "en": "Put water with a clean spray bottle or a soft brush by the worktop. If you have neither, a small bowl of water is enough: you will stroke the rolls with wet hands. The water is for the rolls, never for the hot oven. Only if your oven has its own steam function and you want to use it: set it up now, while the oven is cold, exactly as its manual says.",
-        "de": "Stell Wasser und eine saubere Sprühflasche oder einen weichen Pinsel an die Arbeitsfläche. Hast du beides nicht, reicht ein Schälchen Wasser: Du streichst die Brötchen dann mit nassen Händen ein. Das Wasser ist für die Brötchen, niemals für den heißen Ofen. Nur wenn dein Ofen eine eigene Dampffunktion hat und du sie nutzen willst: Bereite sie jetzt vor, solange der Ofen kalt ist, genau nach der Anleitung."
+        "en": "Put water with a clean spray bottle or a soft brush by the worktop. If you have neither, a small bowl of water is enough: you will stroke the rolls with wet hands. The water is for the rolls, never for the hot oven. Only if your oven has its own steam function and you want to use it: set it up while the oven is still cold, exactly as its manual says.",
+        "de": "Stell Wasser und eine saubere Sprühflasche oder einen weichen Pinsel an die Arbeitsfläche. Hast du beides nicht, reicht ein Schälchen Wasser: Du streichst die Brötchen dann mit nassen Händen ein. Das Wasser ist für die Brötchen, niemals für den heißen Ofen. Nur wenn dein Ofen eine eigene Dampffunktion hat und du sie nutzen willst: Bereite sie vor, solange der Ofen noch kalt ist, genau nach der Anleitung."
       },
       "duration_minutes": 5,
       "start_at": {"step": "bench-rest", "offset_minutes": 0},

@@ -7,7 +7,7 @@ The knowledge files hold the detail. Load one when a question needs it.
 
 - Ask about the wish first: crisp and light, or denser and more filling? Both are good Brötchen. Bigger is not better.
 - Then clarify what can stop or change this recipe:
-  - **Yeast type.** The 10 g in `direct-baseline` are fresh yeast (Frischhefe). Someone with dried yeast (Trockenhefe) needs a recipe of their own (`my-...`) with a different mass, see `fermentation.md`. Never swap gram for gram.
+  - **Yeast type.** The 10 g in `direct-baseline` are fresh yeast (Frischhefe). Someone with dried yeast (Trockenhefe) needs a recipe of their own (`my-...`) with a different mass, see `fermentation.md`. Never swap gram for gram. Change `yeast_type` and the ingredient's name too, and put a help for weighing into the name, such as "a little under half a 7 g packet": many kitchen scales show only whole grams. The text of `mix` fits both kinds.
   - **Tray and paper.** The highest temperature on the tray, coating or paper must be at least the baking temperature. Paper is a choice, not a requirement: a greased, floured tray also works. Record the tray as `baking-tray` and the paper as `baking-paper`, each with its limit, so that the plan is checked against it. Record paper only if the person wants to use it. If recorded paper is too weak, set its `available` to false and grease and flour the tray instead. If no limit is found, record it as unknown and say so; never fill in a usual value.
   - **Tray size.** Nine rolls go in three rows of three, parallel to the long side of the tray, about 5 cm apart side by side and 3 cm end to end. That fills a tray of about 45 × 37 cm. On a smaller one plan fewer rolls; a second tray would wait and over-prove.
   - **Oven.** The recipe is for top and bottom heat (Ober-/Unterhitze). **Compare the oven answer with the recipe yourself before you propose a plan.** Doughjo compares temperatures, not kinds of heat: a plan without findings can still be wrong for a fan-only oven. Someone who is unsure can look at the symbols on the knob and in the manual.
@@ -27,6 +27,15 @@ The knowledge files hold the detail. Load one when a question needs it.
   ```
 
   That plan takes about five to nine and a half hours in all. Never shorten the 30 minutes of `preheat`. Its offset plus 30 may be at most the `earliest` of `final-proof`; for a kitchen only a little cool, make all of these smaller. Look at the rolls before the oven goes on: if they have hardly grown, wait and look again every 15 minutes. If they are ready before the oven is hot, the tray waits in the coolest spot.
+- **Changes the step texts do not fit.** The texts hold for any number of rolls, both kinds of yeast, any temperature and heat, and the shelves `lower`, `middle` and `upper`. For the following, give the step a new `instruction` in `step_overrides`, in English and German, because the printed sheet must be right without you:
+  - kneading with a mixer: `knead`, and shorter times, see `mixing.md`
+  - fat, whole seeds or anything else that is not simply mixed into flour or water: `mix` or `knead`
+  - water that should be warmer or colder than slightly cool: `mix`
+  - round or other shapes: `shape`; no cut: `score`
+  - a rise in the fridge: `bulk` or `final-proof`, with their times and the start of `preheat`
+  - a stone or a second tray: `prepare`, `prepare-tray`, `preheat`, `load`, `take-out`
+
+  An override replaces the whole text, so keep its safety sentences. Titles and signs of readiness cannot be changed: say in the new text which sign does not count, for example the opened cut. The signs are for wheat dough; one with much wholegrain or rye flour stays stickier and tears sooner (rule of thumb).
 - Used only when present: `baking-paper`, `thermometer`, `dough-scraper`, `spray-bottle`, `bread-knife`. The recipe works without all of them. No mixer and no thermometer are needed. Without a thermometer, leave temperatures unmeasured and use the signs.
 - Record what the person has under these names, so that the plan stops asking: `oven` (its limit is the highest setting), `baking-tray`, `scale`, `bowl`, `knife`, `wire-rack`, `oven-gloves`, `tea-towel`. Only oven, tray and paper need a limit.
 - Before the dough is mixed, suggest printing the sheet of the approved plan (`export plan`), or keeping it open on another device. It holds everything the person needs if you stop in the middle of a bake. The sheet does not know changes agreed to later: have the person write those on it.
