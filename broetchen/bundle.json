@@ -1,0 +1,26 @@
+{
+  "id": "broetchen",
+  "version": "0.1.0",
+  "schema_version": 1,
+  "name": {"en": "German bread rolls", "de": "Brötchen"},
+  "recipe_schema": "schemas/recipe.json",
+  "workflow": "workflows/direct-yeast-dough.json",
+  "baseline_recipes": ["recipes/direct-baseline.json"],
+  "knowledge": [
+    "knowledge/flour-and-hydration.md",
+    "knowledge/formula.md",
+    "knowledge/dough-temperature.md",
+    "knowledge/mixing.md",
+    "knowledge/fermentation.md",
+    "knowledge/shaping.md",
+    "knowledge/baking.md",
+    "knowledge/steam-and-safety.md",
+    "knowledge/malt.md",
+    "knowledge/troubleshooting.md",
+    "knowledge/calibration.md",
+    "knowledge/references.md"
+  ],
+  "evaluation_schema": "schemas/evaluation.json",
+  "coach_instructions": "instructions.md",
+  "profile_questions": "profile-questions.json"
+}

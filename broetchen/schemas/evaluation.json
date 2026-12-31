@@ -1,0 +1,80 @@
+{
+  "title": "What to judge after baking Brötchen",
+  "description": "Every judgement is made against the person's own target. Volume is recorded as wanted or not wanted, never as better when bigger. Use null for what was not observed.",
+  "type": "object",
+  "required": ["style_target", "cooled", "match_to_target"],
+  "additionalProperties": false,
+  "properties": {
+    "style_target": {
+      "description": "Agreed before baking",
+      "type": "object",
+      "required": ["description"],
+      "additionalProperties": false,
+      "properties": {
+        "description": {"description": "In the person's own words", "type": "string", "minLength": 1},
+        "style": {"enum": ["classic", "light", "substantial", "soft", "other", null]},
+        "most_important": {"description": "What matters most to this person", "type": "array", "items": {"enum": ["crust", "crumb", "flavour", "aroma", "mouthfeel", "shape", "volume"]}}
+      }
+    },
+    "dough": {
+      "description": "Dough handling and fermentation, as observed",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "handling": {"enum": ["stiff", "tacky_but_workable", "sticky", "very_sticky", null]},
+        "stretch_after_kneading": {"enum": ["tears_at_once", "stretches_then_tears", "thin_skin", null]},
+        "shape_after_proof": {"enum": ["tight", "relaxed_and_round", "spreading", "collapsed", null]},
+        "dent_before_baking": {"enum": ["springs_back_at_once", "slow_and_partial", "stays", null]},
+        "notes": {"type": "string"}
+      }
+    },
+    "warm": {
+      "description": "Observed before the rolls had cooled. Not comparable with cooled observations.",
+      "type": ["object", "null"],
+      "required": ["minutes_after_baking"],
+      "additionalProperties": false,
+      "properties": {
+        "minutes_after_baking": {"type": ["number", "null"], "minimum": 0},
+        "crust_sound": {"enum": ["crackles", "silent", null]},
+        "aroma": {"type": ["string", "null"]},
+        "mouthfeel": {"type": ["string", "null"]},
+        "flavour": {"type": ["string", "null"]},
+        "notes": {"type": "string"}
+      }
+    },
+    "cooled": {
+      "description": "Observed after cooling. This is the part to compare between bakes.",
+      "type": "object",
+      "required": ["minutes_after_baking"],
+      "additionalProperties": false,
+      "properties": {
+        "minutes_after_baking": {"description": "null if not known", "type": ["number", "null"], "minimum": 30},
+        "oven_spring": {"enum": ["less_than_wanted", "as_wanted", "more_than_wanted", null]},
+        "volume": {"enum": ["smaller_than_wanted", "as_wanted", "larger_than_wanted", null]},
+        "score_opening": {"enum": ["closed", "narrow", "open", "torn_elsewhere", null]},
+        "crust_colour": {"enum": ["pale", "golden", "golden_brown", "dark", "uneven", null]},
+        "crust_surface": {"enum": ["matte", "slightly_glossy", "glossy", null]},
+        "crust_crispness": {"$ref": "#/$defs/fit"},
+        "crumb_structure": {"enum": ["dense", "fine_and_even", "open", "uneven", "gummy", null]},
+        "crumb": {"$ref": "#/$defs/fit"},
+        "mouthfeel": {"$ref": "#/$defs/fit"},
+        "aroma": {"$ref": "#/$defs/fit"},
+        "flavour": {"$ref": "#/$defs/fit"},
+        "mouthfeel_notes": {"type": ["string", "null"]},
+        "aroma_and_flavour_notes": {"type": ["string", "null"]},
+        "notes": {"type": "string"}
+      }
+    },
+    "match_to_target": {"$ref": "#/$defs/fit"},
+    "would_bake_again": {"type": ["boolean", "null"]},
+    "notes": {"type": "string"}
+  },
+  "$defs": {
+    "fit": {
+      "description": "1 = far from what the person wanted, 5 = just what they wanted, null = not observed",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 5
+    }
+  }
+}
