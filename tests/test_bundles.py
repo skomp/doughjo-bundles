@@ -210,8 +210,63 @@ class ScheduleTest(BundleCase):
             self.assertEqual(wrong_preheats(bundle.workflow, recipe), [], recipe["id"])
 
 
+NUMBER = (r"(?:\d+(?:[.,]\d+)?|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty"
+          r"|forty|ninety|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|fünfzehn|zwanzig"
+          r"|dreißig|vierzig|fünfzig|sechzig|neunzig)")
+TIME_OR_HEAT = re.compile(
+    rf"\b{NUMBER}(?: more| weitere)?[ -]?(?:minut|min\b|°|degree|grad\b)|\bhours?\b|\bstunden?\b", re.I)
+LENGTH = re.compile(r"\d+(?: (?:×|or|to|bis|oder) \d+)? cm\b")
+
+
+def planned_values(item):
+    """Every number of minutes and every temperature that a plan can change in ``item``."""
+    duration = item.get("duration_minutes")
+    values = list(duration.values()) if isinstance(duration, dict) else [duration]
+    values += [value for key, value in item.get("settings", {}).items() if key.startswith("temperature")]
+    values.append(item.get("start_at", {}).get("offset_minutes"))
+    return {f"{value:g}" for value in values if value}
+
+
+def repeated_plan_values(item, text, allowed=()):
+    """What ``text`` says about times and temperatures that belongs in the plan."""
+    for phrase in allowed:
+        text = text.replace(phrase, "")
+    text = LENGTH.sub("", text)
+    return ([match.group() for match in TIME_OR_HEAT.finditer(text)]
+            + [number for number in re.findall(r"\d+(?:\.\d+)?", text) if number in planned_values(item)])
+
+
 class BroetchenTest(unittest.TestCase):
     ROOT = ROOT / "broetchen"
+
+    # Pauses between two looks and extra time. They are not in the plan, so no plan contradicts them.
+    INTERVALS = {
+        "knead": ("wait five minutes", "warte fünf Minuten"),
+        "final-proof": ("wait ten minutes", "warte zehn Minuten"),
+        "bake-finish": ("every two minutes", "alle zwei Minuten",
+                        "three more minutes", "noch drei Minuten"),
+    }
+
+    def test_step_texts_leave_times_and_temperatures_to_the_plan(self):
+        workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
+        used = set()
+        for item in workflow["steps"] + workflow["preparations"]:
+            allowed = self.INTERVALS.get(item["id"], ())
+            for text in [item[key] for key in ("title", "instruction", "check_in") if key in item] + \
+                    item.get("readiness", []):
+                for language in LANGUAGES:
+                    used |= {phrase for phrase in allowed if phrase in text[language]}
+                    self.assertEqual(repeated_plan_values(item, text[language], allowed), [],
+                                     f"{item['id']}/{language}")
+        self.assertEqual(used, {phrase for phrases in self.INTERVALS.values() for phrase in phrases})
+
+    def test_a_repeated_time_or_temperature_is_noticed(self):
+        item = {"duration_minutes": {"earliest": 30, "min": 45, "max": 90},
+                "settings": {"temperature_c": 220}}
+        for text in ("First look after 30 minutes.", "Sonst nach 45.", "Heat it to 220.",
+                     "Wait ten minutes.", "Nach zwanzig Minuten.", "Set 200 °C.", "In an hour."):
+            self.assertTrue(repeated_plan_values(item, text), text)
+        self.assertEqual(repeated_plan_values(item, "It needs about 45 × 37 cm."), [])
 
     def test_baseline_is_a_plain_hypothesis(self):
         recipe = load(self.ROOT / "recipes" / "direct-baseline.json")

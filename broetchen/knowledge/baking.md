@@ -16,7 +16,7 @@ Why 220 °C? Opened recipes range from 210 °C for about 30 minutes in a home ov
 
 **Done?** Golden brown, coloured underneath, firm all round, hollow when knocked. Use several signs. A core temperature alone does not prove a good crust or crumb, and the core can reach its target minutes before the bread is done [ka-done].
 
-**Too dark too soon:** set 20 °C less than the plan says (200 instead of 220 °C, with fan 180 instead of 200 °C) and finish. **Pale after 29 minutes:** stay with it, look every two minutes.
+**Too dark too soon:** set 20 °C less than the plan says (200 instead of 220 °C, with fan 180 instead of 200 °C) and finish. **Still pale when the planned time is over:** stay with it, look every two minutes.
 
 **Gas ovens** are not covered here. We opened no source for them.
 

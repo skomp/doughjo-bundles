@@ -119,8 +119,8 @@
       "operation": "knead",
       "title": {"en": "Knead by hand", "de": "Von Hand kneten"},
       "instruction": {
-        "en": "Tip the dough onto the bare worktop. Push it away with the heel of your hand, fold it back, turn it a quarter, and repeat. It sticks at first; that is normal. Scrape it together and carry on instead of adding flour. If it still smears after five minutes, cover it, clean your hands, wait five minutes and go on. For the test, pull a small piece apart gently between your fingers.",
-        "de": "Teig auf die unbemehlte Arbeitsfläche geben. Mit dem Handballen wegschieben, zurückklappen, um ein Viertel drehen und wiederholen. Am Anfang klebt er, das ist normal. Kratz ihn zusammen und knete weiter, statt Mehl zuzugeben. Schmiert er nach fünf Minuten immer noch, deck ihn ab, mach die Hände sauber, warte fünf Minuten und knete dann weiter. Zum Prüfen ein kleines Stück Teig vorsichtig zwischen den Fingern auseinanderziehen."
+        "en": "Tip the dough onto the bare worktop. Push it away with the heel of your hand, fold it back, turn it a quarter, and repeat. It sticks at first; that is normal. Scrape it together and carry on instead of adding flour. If it still smears after a good while, cover it, clean your hands, wait five minutes and go on. For the test, pull a small piece apart gently between your fingers.",
+        "de": "Teig auf die unbemehlte Arbeitsfläche geben. Mit dem Handballen wegschieben, zurückklappen, um ein Viertel drehen und wiederholen. Am Anfang klebt er, das ist normal. Kratz ihn zusammen und knete weiter, statt Mehl zuzugeben. Schmiert er nach einer ganzen Weile immer noch, deck ihn ab, mach die Hände sauber, warte fünf Minuten und knete dann weiter. Zum Prüfen ein kleines Stück Teig vorsichtig zwischen den Fingern auseinanderziehen."
       },
       "duration_minutes": {"min": 10, "max": 20, "earliest": 8},
       "readiness": [
@@ -138,8 +138,8 @@
       "operation": "ferment",
       "title": {"en": "First rise (Stockgare)", "de": "Erstes Gehen (Stockgare)"},
       "instruction": {
-        "en": "Put the dough in the bowl, press it level and mark its height with tape on the outside. Cover it and leave it at room temperature, out of the sun. First look after 30 minutes in a warm kitchen, after 45 otherwise. In a cool kitchen it can take much longer than planned; wait for the signs. It should grow by about half; it need not double.",
-        "de": "Teig in die Schüssel legen, flach drücken und die Höhe außen mit Klebeband markieren. Abdecken und bei Raumtemperatur stehen lassen, nicht in der Sonne. In einer warmen Küche schaust du nach 30 Minuten das erste Mal nach, sonst nach 45. In einer kühlen Küche kann es deutlich länger dauern als geplant, dann warte auf die Anzeichen. Der Teig soll etwa um die Hälfte größer werden, verdoppeln muss er sich nicht."
+        "en": "Put the dough in the bowl, press it level and mark its height with tape on the outside. Cover it and leave it at room temperature, out of the sun. Look for the first time when your plan says so. In a warm kitchen the dough may be ready then; in a cool one it can take much longer. Go by the signs, not by the clock. It should grow by about half; it need not double.",
+        "de": "Teig in die Schüssel legen, flach drücken und die Höhe außen mit Klebeband markieren. Abdecken und bei Raumtemperatur stehen lassen, nicht in der Sonne. Schau das erste Mal nach, wenn es in deinem Plan steht. In einer warmen Küche kann der Teig dann schon so weit sein, in einer kühlen dauert es oft deutlich länger. Richte dich nach den Anzeichen, nicht nach der Uhr. Der Teig soll etwa um die Hälfte größer werden, verdoppeln muss er sich nicht."
       },
       "passive": true,
       "duration_minutes": {"min": 45, "max": 90, "earliest": 30},
@@ -223,8 +223,8 @@
       "operation": "ferment",
       "title": {"en": "Final rise (Stückgare)", "de": "Letztes Gehen (Stückgare)"},
       "instruction": {
-        "en": "Cover the tray loosely with a lightly floured towel and leave it outside the oven, away from draughts. The oven is heating or soon will be, so do not let the rolls rise in it. First check after 25 minutes in a warm kitchen, after 40 otherwise. A cool kitchen can take much longer. Press the side of one roll gently with a floured finger.",
-        "de": "Blech locker mit einem leicht bemehlten Tuch abdecken und außerhalb des Ofens vor Zugluft geschützt stehen lassen. Der Ofen heizt schon oder wird bald eingeschaltet, die Brötchen dürfen also nicht darin gehen. In einer warmen Küche prüfst du nach 25 Minuten das erste Mal, sonst nach 40. In einer kühlen Küche kann es deutlich länger dauern. Drück zum Prüfen ein Brötchen seitlich sanft mit einem bemehlten Finger ein."
+        "en": "Cover the tray loosely with a lightly floured towel and leave it outside the oven, away from draughts. The oven is heating or soon will be, so do not let the rolls rise in it. Check for the first time when your plan says so. In a warm kitchen the rolls may be ready then; in a cool one it can take much longer. To check, press the side of one roll gently with a floured finger.",
+        "de": "Blech locker mit einem leicht bemehlten Tuch abdecken und außerhalb des Ofens vor Zugluft geschützt stehen lassen. Der Ofen heizt schon oder wird bald eingeschaltet, die Brötchen dürfen also nicht darin gehen. Prüf das erste Mal, wenn es in deinem Plan steht. In einer warmen Küche können die Brötchen dann schon so weit sein, in einer kühlen dauert es oft deutlich länger. Drück zum Prüfen ein Brötchen seitlich sanft mit einem bemehlten Finger ein."
       },
       "passive": true,
       "duration_minutes": {"min": 40, "max": 70, "earliest": 25},

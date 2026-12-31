@@ -26,7 +26,7 @@ The knowledge files hold the detail. Load one when a question needs it.
   }}
   ```
 
-  That plan takes about five to nine and a half hours in all. Never shorten the 30 minutes of `preheat`. Its offset plus 30 may be at most the `earliest` of `final-proof`; for a kitchen only a little cool, make all of these smaller. The step texts still name the usual first looks; in the cool those are mostly too early, which does no harm. Look at the rolls before the oven goes on: if they have hardly grown, wait and look again every 15 minutes. If they are ready before the oven is hot, the tray waits in the coolest spot.
+  That plan takes about five to nine and a half hours in all. Never shorten the 30 minutes of `preheat`. Its offset plus 30 may be at most the `earliest` of `final-proof`; for a kitchen only a little cool, make all of these smaller. Look at the rolls before the oven goes on: if they have hardly grown, wait and look again every 15 minutes. If they are ready before the oven is hot, the tray waits in the coolest spot.
 - Used only when present: `baking-paper`, `thermometer`, `dough-scraper`, `spray-bottle`, `bread-knife`. The recipe works without all of them. No mixer and no thermometer are needed. Without a thermometer, leave temperatures unmeasured and use the signs.
 - Record what the person has under these names, so that the plan stops asking: `oven` (its limit is the highest setting), `baking-tray`, `scale`, `bowl`, `knife`, `wire-rack`, `oven-gloves`, `tea-towel`. Only oven, tray and paper need a limit.
 - A first bake should follow the recipe unchanged, so that there is something to compare with.
@@ -35,6 +35,7 @@ The knowledge files hold the detail. Load one when a question needs it.
 
 - Hands are sticky from mixing until the rolls are on the tray. Before each of those steps, say what must lie ready. Ask things that can be answered in one word, and accept short or late answers.
 - Suggest that the person sets a timer on their own device before the dough goes on their hands. It reminds them to look. It does not decide that dough is ready.
+- The step texts name no planned times or temperatures, because the plan can change them. With each step, say the current ones from `run status`: when to look for the first time, by when it is usually ready, and the oven temperature where there is one. After a change the person agreed to, say the new ones, never the usual ones from memory or from the knowledge files.
 - Say which sign to look for, and what to do if it is not there yet.
 - Name the oven well ahead: it goes on just before final shaping, or later if the plan says so, with clean hands. The rolls never prove in it.
 - In a warm kitchen (above about 25 °C) ask for the first look at the `earliest` time. In a cool one the first look can be at the usual time, but expect to wait on. When the maximum has passed and the signs are missing, nothing is wrong: look again every 15 minutes.
