@@ -40,4 +40,4 @@ Raise `version` in both files whenever anything in a bundle changes.
 
 ## Licence
 
-Not chosen yet. Until there is one, no permission to reuse the content is given.
+[MIT](LICENSE).
