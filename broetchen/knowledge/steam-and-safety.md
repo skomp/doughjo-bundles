@@ -25,7 +25,8 @@ Change the steam method on its own, not together with other things.
 - Do not carry a dish of boiling water. Let it cool in the oven.
 - **Baking paper (Backpapier):** usually up to 220 °C, the packet decides [utopia-paper]. Cut it to size; loose paper can touch a heating element and catch fire [bosch]. Do not heat it up empty.
 - **Coated trays and mats** have limits too. No known limit means no proof that it is safe: ask the maker or use a plain metal tray.
-- Fire in the oven: door shut, oven off, no water. If it does not go out at once, leave and call the fire service.
+- **Fire or smoke in the oven:** door shut, oven off [bosch] [toronto-fire]. No water: an oven is an electrical appliance [cornwall-fire]. If it does not go out at once, everybody out, doors shut, and call the fire service from outside [bw-fire] [oregon-fire]. The number is 112 everywhere in the EU [eu-emergency], elsewhere the local one.
+- **Burns and scalds:** cool at once with cool, not icy, water for 20 minutes [drk-burns] [nhs-burns], best from the tap [toronto-fire]. Keep the rest of the body warm; take special care with large burns and small children, who cool down quickly [drk-burns]. Call the emergency number for a very large or deep burn or one in the face [nhs-burns]. Other pages name shorter times, for example 5 to 10 minutes [toronto-fire]; we follow the Red Cross and the NHS.
 
 ## Raw flour
 

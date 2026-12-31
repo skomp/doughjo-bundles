@@ -44,6 +44,46 @@
     "bread-knife": {"title": {"en": "Bread knife", "de": "Brotmesser"}, "heated": false},
     "thermometer": {"title": {"en": "Thermometer", "de": "Thermometer"}}
   },
+  "settings": {
+    "temperature_c": {"title": {"en": "Temperature", "de": "Temperatur"}, "unit": "C"},
+    "oven_mode": {"title": {"en": "Heat", "de": "Heizart"}, "values": {
+      "top_bottom_heat": {"en": "top and bottom heat", "de": "Ober-/Unterhitze"},
+      "fan": {"en": "fan", "de": "Umluft"}
+    }},
+    "shelf": {"title": {"en": "Shelf", "de": "Einschubhöhe"}, "values": {
+      "middle": {"en": "middle", "de": "Mitte"}
+    }}
+  },
+  "emergency": [
+    {
+      "en": "Smoke or fire in the oven: keep the door shut and switch the oven off. No water.",
+      "de": "Rauch oder Feuer im Ofen: Tür zulassen und den Ofen ausschalten. Kein Wasser."
+    },
+    {
+      "en": "If the fire does not go out at once, or something outside the oven burns: everybody out, shut the doors behind you, and call the fire service from outside. In the EU the number is 112, elsewhere the local emergency number.",
+      "de": "Geht das Feuer nicht sofort aus oder brennt es außerhalb des Ofens: Alle raus, Türen hinter euch schließen und von draußen die Feuerwehr rufen. In der EU gilt die 112, sonst die örtliche Notrufnummer."
+    },
+    {
+      "en": "Burnt or scalded: hold it under cool running water at once, for 20 minutes, no ice. Keep the rest of the body warm. If the burn is large, deep or in the face, call the emergency number.",
+      "de": "Verbrannt oder verbrüht: sofort 20 Minuten unter kühles, fließendes Wasser halten, kein Eis. Den übrigen Körper warm halten. Ist die Verbrennung groß, tief oder im Gesicht, ruf den Notruf."
+    },
+    {
+      "en": "The assistant no longer answers: go on with this sheet. All you need for the bake is here.",
+      "de": "Der Assistent antwortet nicht mehr: Mach nach diesem Blatt weiter. Alles, was du zum Backen brauchst, steht hier."
+    },
+    {
+      "en": "You cannot go on or have to leave: switch the oven off.",
+      "de": "Du kannst nicht weitermachen oder musst weg: Schalte den Ofen aus."
+    },
+    {
+      "en": "The rolls are ready and the oven is not hot yet: put the tray in the coolest place you have, or in the fridge if it fits. Bake as soon as the oven is hot.",
+      "de": "Die Brötchen sind so weit, aber der Ofen ist noch nicht heiß: Stell das Blech an den kühlsten Platz, den du hast, oder in den Kühlschrank, wenn es hineinpasst. Back, sobald der Ofen heiß ist."
+    },
+    {
+      "en": "The oven is hot and the rolls are not ready: let them rise on. The oven can wait while you stay near it. If it takes much longer, switch it off and preheat again later.",
+      "de": "Der Ofen ist heiß, aber die Brötchen sind noch nicht so weit: Lass sie weiter gehen. Der Ofen kann warten, solange du in der Nähe bleibst. Dauert es noch lange, schalte ihn aus und heiz später neu vor."
+    }
+  ],
   "phases": [
     {"id": "preparation", "title": {"en": "Preparation", "de": "Vorbereitung"}},
     {"id": "mixing", "title": {"en": "Mixing and kneading", "de": "Mischen und Kneten"}},
@@ -89,7 +129,7 @@
       },
       "duration_minutes": {"min": 4, "max": 10, "earliest": 3},
       "readiness": [
-        {"en": "One rough, lumpy mass with no dry flour at the bottom of the bowl.", "de": "Ein grober, zottiger Klumpen, und am Schüsselboden liegt kein trockenes Mehl mehr."}
+        {"en": "The dough is one rough, lumpy mass with no dry flour at the bottom of the bowl.", "de": "Der Teig ist ein grober, zottiger Klumpen, und am Schüsselboden liegt kein trockenes Mehl mehr."}
       ],
       "check_in": {"en": "Is all the flour wet?", "de": "Ist alles Mehl feucht?"},
       "equipment": ["bowl"],
@@ -138,8 +178,8 @@
       "operation": "ferment",
       "title": {"en": "First rise (Stockgare)", "de": "Erstes Gehen (Stockgare)"},
       "instruction": {
-        "en": "Put the dough in the bowl, press it level and mark its height with tape on the outside. Cover it and leave it at room temperature, out of the sun. Look for the first time when your plan says so. In a warm kitchen the dough may be ready then; in a cool one it can take much longer. Go by the signs, not by the clock. It should grow by about half; it need not double.",
-        "de": "Teig in die Schüssel legen, flach drücken und die Höhe außen mit Klebeband markieren. Abdecken und bei Raumtemperatur stehen lassen, nicht in der Sonne. Schau das erste Mal nach, wenn es in deinem Plan steht. In einer warmen Küche kann der Teig dann schon so weit sein, in einer kühlen dauert es oft deutlich länger. Richte dich nach den Anzeichen, nicht nach der Uhr. Der Teig soll etwa um die Hälfte größer werden, verdoppeln muss er sich nicht."
+        "en": "Put the dough in the bowl, press it level and mark its height with tape on the outside. Cover it and leave it at room temperature, out of the sun. Set a timer and look for the first time after the time given. In a warm kitchen the dough may be ready then; in a cool one it can take much longer. If it is not, look again every 15 minutes. Go by the signs, not by the clock. It should grow by about half; it need not double.",
+        "de": "Teig in die Schüssel legen, flach drücken und die Höhe außen mit Klebeband markieren. Abdecken und bei Raumtemperatur stehen lassen, nicht in der Sonne. Stell einen Timer und schau nach der angegebenen Zeit das erste Mal nach. In einer warmen Küche kann der Teig dann schon so weit sein, in einer kühlen dauert es oft deutlich länger. Ist er es nicht, schau alle 15 Minuten wieder nach. Richte dich nach den Anzeichen, nicht nach der Uhr. Der Teig soll etwa um die Hälfte größer werden, verdoppeln muss er sich nicht."
       },
       "passive": true,
       "duration_minutes": {"min": 45, "max": 90, "earliest": 30},
@@ -157,8 +197,8 @@
       "operation": "divide",
       "title": {"en": "Divide the dough", "de": "Teig teilen"},
       "instruction": {
-        "en": "Dust the worktop and your hands very lightly with flour. Tip the dough out and weigh it. Cut it, do not tear it, into the number of pieces in your plan, all about the same weight. A few grams more or less do not matter; press small leftovers onto the underside of light pieces. If your hands stick, rub them clean with a little flour. Cover the pieces with a lightly floured towel.",
-        "de": "Arbeitsfläche und Hände ganz leicht bemehlen. Teig aus der Schüssel kippen und wiegen. In so viele gleich schwere Stücke schneiden, nicht reißen, wie dein Plan vorsieht. Ein paar Gramm mehr oder weniger machen nichts. Kleine Reste drückst du bei leichten Stücken unten an. Kleben die Hände, reib sie mit etwas Mehl sauber. Fertige Stücke mit einem leicht bemehlten Tuch abdecken."
+        "en": "Dust the worktop and your hands very lightly with flour. Tip the dough out and weigh it. Cut it, do not tear it, into the planned number of pieces, all about the same weight. A few grams more or less do not matter; press small leftovers onto the underside of light pieces. If your hands stick, rub them clean with a little flour. Cover the pieces with a lightly floured towel.",
+        "de": "Arbeitsfläche und Hände ganz leicht bemehlen. Teig aus der Schüssel kippen und wiegen. In die geplante Anzahl gleich schwerer Stücke schneiden, nicht reißen. Ein paar Gramm mehr oder weniger machen nichts. Kleine Reste drückst du bei leichten Stücken unten an. Kleben die Hände, reib sie mit etwas Mehl sauber. Fertige Stücke mit einem leicht bemehlten Tuch abdecken."
       },
       "duration_minutes": {"min": 5, "max": 10, "earliest": 3},
       "readiness": [
@@ -207,8 +247,8 @@
       "operation": "shape",
       "title": {"en": "Shape the rolls", "de": "Brötchen formen"},
       "instruction": {
-        "en": "If your plan has the oven come on now, switch it on before you touch the dough. Flatten a ball gently, fold it over lengthwise and press the edge closed. Roll it lightly to 10 or 11 cm, a little thinner at the ends. Lay it seam down on the prepared cold tray. Spread the rolls over the whole tray: nine go in three rows of three, each roll parallel to the long side of the tray, about 5 cm apart side by side and 3 cm end to end. They will get much wider.",
-        "de": "Soll der Ofen laut Plan jetzt angehen, schalte ihn ein, bevor du den Teig anfasst. Eine Kugel sanft flach drücken, der Länge nach einschlagen und die Kante andrücken. Locker auf 10 bis 11 cm rollen, an den Enden etwas schmaler. Mit dem Schluss (der Naht) nach unten auf das vorbereitete kalte Blech legen. Verteil die Brötchen über das ganze Blech: neun Stück in drei Reihen zu je drei, jedes Brötchen parallel zur langen Blechseite. Nebeneinander etwa 5 cm Abstand lassen, an den Enden etwa 3 cm. Sie gehen noch stark in die Breite."
+        "en": "If the oven is due now, switch it on before you touch the dough. Flatten a ball gently, fold it over lengthwise and press the edge closed. Roll it lightly to 10 or 11 cm, a little thinner at the ends. Lay it seam down on the prepared cold tray. Spread the rolls over the whole tray: nine go in three rows of three, each roll parallel to the long side of the tray, about 5 cm apart side by side and 3 cm end to end. They will get much wider. Then wash hands and tools with soap.",
+        "de": "Ist der Ofen jetzt an der Reihe, schalte ihn ein, bevor du den Teig anfasst. Eine Kugel sanft flach drücken, der Länge nach einschlagen und die Kante andrücken. Locker auf 10 bis 11 cm rollen, an den Enden etwas schmaler. Mit dem Schluss (der Naht) nach unten auf das vorbereitete kalte Blech legen. Verteil die Brötchen über das ganze Blech: neun Stück in drei Reihen zu je drei, jedes Brötchen parallel zur langen Blechseite. Nebeneinander etwa 5 cm Abstand lassen, an den Enden etwa 3 cm. Sie gehen noch stark in die Breite. Danach Hände und Werkzeug mit Spülmittel oder Seife waschen."
       },
       "duration_minutes": {"min": 10, "max": 20, "earliest": 8},
       "readiness": [
@@ -223,8 +263,8 @@
       "operation": "ferment",
       "title": {"en": "Final rise (Stückgare)", "de": "Letztes Gehen (Stückgare)"},
       "instruction": {
-        "en": "Cover the tray loosely with a lightly floured towel and leave it outside the oven, away from draughts. The oven is heating or soon will be, so do not let the rolls rise in it. Check for the first time when your plan says so. In a warm kitchen the rolls may be ready then; in a cool one it can take much longer. To check, press the side of one roll gently with a floured finger.",
-        "de": "Blech locker mit einem leicht bemehlten Tuch abdecken und außerhalb des Ofens vor Zugluft geschützt stehen lassen. Der Ofen heizt schon oder wird bald eingeschaltet, die Brötchen dürfen also nicht darin gehen. Prüf das erste Mal, wenn es in deinem Plan steht. In einer warmen Küche können die Brötchen dann schon so weit sein, in einer kühlen dauert es oft deutlich länger. Drück zum Prüfen ein Brötchen seitlich sanft mit einem bemehlten Finger ein."
+        "en": "Cover the tray loosely with a lightly floured towel and leave it outside the oven, away from draughts. The oven is heating or soon will be, so do not let the rolls rise in it. Set a timer and check for the first time after the time given. In a warm kitchen the rolls may be ready then; in a cool one it can take much longer. To check, press the side of one roll gently with a floured finger.",
+        "de": "Blech locker mit einem leicht bemehlten Tuch abdecken und außerhalb des Ofens vor Zugluft geschützt stehen lassen. Der Ofen heizt schon oder wird bald eingeschaltet, die Brötchen dürfen also nicht darin gehen. Stell einen Timer und prüf nach der angegebenen Zeit das erste Mal. In einer warmen Küche können die Brötchen dann schon so weit sein, in einer kühlen dauert es oft deutlich länger. Drück zum Prüfen ein Brötchen seitlich sanft mit einem bemehlten Finger ein."
       },
       "passive": true,
       "duration_minutes": {"min": 40, "max": 70, "earliest": 25},
@@ -258,8 +298,8 @@
       "operation": "load",
       "title": {"en": "Moisten and load", "de": "Befeuchten und in den Ofen schieben"},
       "instruction": {
-        "en": "Spray the rolls with water, brush them gently or stroke them with wet, clean hands, on the worktop and well away from the oven. Wipe up drips and dry your hands. Put on dry, sound oven gloves. Stand to the side, open the door and let the hot air out, slide the tray onto the middle shelf and close the door. Never spray or pour water into the hot oven. Start your timer.",
-        "de": "Brötchen auf der Arbeitsfläche, ein gutes Stück vom Ofen entfernt, mit Wasser besprühen, sanft bepinseln oder mit nassen, sauberen Händen einstreichen. Tropfen aufwischen und Hände abtrocknen. Trockene, unbeschädigte Ofenhandschuhe anziehen. Seitlich hinstellen, Tür öffnen, die heiße Luft entweichen lassen, Blech in die Mitte schieben und Tür schließen. Niemals Wasser in den heißen Ofen sprühen oder gießen. Timer starten."
+        "en": "Spray the rolls with water, brush them gently or stroke them with wet, clean hands, on the worktop and well away from the oven. Wipe up drips and dry your hands. Put on dry, sound oven gloves. Stand to the side, open the door and let the hot air out, slide the tray onto the middle shelf and close the door. Never spray or pour water into the hot oven. Start a timer for the next step.",
+        "de": "Brötchen auf der Arbeitsfläche, ein gutes Stück vom Ofen entfernt, mit Wasser besprühen, sanft bepinseln oder mit nassen, sauberen Händen einstreichen. Tropfen aufwischen und Hände abtrocknen. Trockene, unbeschädigte Ofenhandschuhe anziehen. Seitlich hinstellen, Tür öffnen, die heiße Luft entweichen lassen, Blech in die Mitte schieben und Tür schließen. Niemals Wasser in den heißen Ofen sprühen oder gießen. Timer für den nächsten Schritt starten."
       },
       "duration_minutes": {"min": 1, "max": 3, "earliest": 1},
       "readiness": [
@@ -313,8 +353,8 @@
       "operation": "bake",
       "title": {"en": "Finish baking", "de": "Ausbacken"},
       "instruction": {
-        "en": "Stay near the oven and look every two minutes. To test, put on oven gloves, take one roll out and knock on its underside. If it is pale underneath or feels soft, give the rolls three more minutes.",
-        "de": "Bleib in der Nähe und schau alle zwei Minuten nach. Zum Prüfen mit Ofenhandschuhen ein Brötchen herausnehmen und unten anklopfen. Ist es unten noch blass oder fühlt es sich weich an, brauchen die Brötchen noch drei Minuten."
+        "en": "Stay near the oven and look every two minutes. To test, put on oven gloves, take one roll out and knock on its underside. If it is pale underneath or feels soft, give the rolls three more minutes. If they get dark too fast, set the oven 20 °C lower and finish by the signs.",
+        "de": "Bleib in der Nähe und schau alle zwei Minuten nach. Zum Prüfen mit Ofenhandschuhen ein Brötchen herausnehmen und unten anklopfen. Ist es unten noch blass oder fühlt es sich weich an, brauchen die Brötchen noch drei Minuten. Werden sie zu schnell dunkel, stell den Ofen 20 °C niedriger und back nach den Anzeichen fertig."
       },
       "duration_minutes": {"min": 8, "max": 14, "earliest": 6},
       "readiness": [
@@ -397,8 +437,8 @@
       "id": "prepare-tray",
       "title": {"en": "Prepare the cold tray", "de": "Kaltes Blech vorbereiten"},
       "instruction": {
-        "en": "Line the tray with baking paper, but only if the packet allows at least the baking temperature in your plan. Cut the paper to the size of the tray: loose edges can touch a heating element and catch fire. Without such paper, coat the tray thinly with fat and dust it with flour. Keep the tray out of the oven.",
-        "de": "Blech mit Backpapier auslegen, aber nur, wenn es laut Packung mindestens die Backtemperatur aus deinem Plan verträgt. Schneid es auf die Größe des Blechs zu: Lose Ränder können an ein Heizelement kommen und Feuer fangen. Ohne solches Papier fettest du das Blech dünn ein und bemehlst es. Das Blech kommt noch nicht in den Ofen."
+        "en": "Line the tray with baking paper, but only if the packet allows at least the baking temperature. Cut the paper to the size of the tray: loose edges can touch a heating element and catch fire. Without such paper, coat the tray thinly with fat and dust it with flour. Keep the tray out of the oven.",
+        "de": "Blech mit Backpapier auslegen, aber nur, wenn es laut Packung mindestens die Backtemperatur verträgt. Schneid es auf die Größe des Blechs zu: Lose Ränder können an ein Heizelement kommen und Feuer fangen. Ohne solches Papier fettest du das Blech dünn ein und bemehlst es. Das Blech kommt noch nicht in den Ofen."
       },
       "duration_minutes": 5,
       "start_at": {"step": "bulk", "offset_minutes": 0},
@@ -422,8 +462,8 @@
       "id": "preheat",
       "title": {"en": "Preheat the oven", "de": "Ofen vorheizen"},
       "instruction": {
-        "en": "Do this with clean hands. Check that nothing is in the oven except an oven rack for the tray, if it needs one. Then set the heat and temperature from your plan. The tray stays outside.",
-        "de": "Mach das mit sauberen Händen. Prüf, dass nichts im Ofen ist außer einem Ofenrost fürs Blech, falls es einen braucht. Dann Heizart und Temperatur aus deinem Plan einstellen. Das Blech bleibt draußen."
+        "en": "Do this with clean hands. Check that nothing is in the oven except an oven rack for the tray, if it needs one. If the shaped rolls are already rising and have hardly grown, wait and look again after 15 minutes. Then set the heat and temperature given here. The tray stays outside. Heat for the whole time, even if the oven signals sooner.",
+        "de": "Mach das mit sauberen Händen. Prüf, dass nichts im Ofen ist außer einem Ofenrost fürs Blech, falls es einen braucht. Gehen die geformten Brötchen schon und sind kaum gewachsen, warte noch und schau nach 15 Minuten wieder. Dann Heizart und Temperatur wie angegeben einstellen. Das Blech bleibt draußen. Heiz die ganze Zeit vor, auch wenn der Ofen sich früher meldet."
       },
       "duration_minutes": 30,
       "start_at": {"step": "shape", "offset_minutes": 0},

@@ -29,6 +29,7 @@ The knowledge files hold the detail. Load one when a question needs it.
   That plan takes about five to nine and a half hours in all. Never shorten the 30 minutes of `preheat`. Its offset plus 30 may be at most the `earliest` of `final-proof`; for a kitchen only a little cool, make all of these smaller. Look at the rolls before the oven goes on: if they have hardly grown, wait and look again every 15 minutes. If they are ready before the oven is hot, the tray waits in the coolest spot.
 - Used only when present: `baking-paper`, `thermometer`, `dough-scraper`, `spray-bottle`, `bread-knife`. The recipe works without all of them. No mixer and no thermometer are needed. Without a thermometer, leave temperatures unmeasured and use the signs.
 - Record what the person has under these names, so that the plan stops asking: `oven` (its limit is the highest setting), `baking-tray`, `scale`, `bowl`, `knife`, `wire-rack`, `oven-gloves`, `tea-towel`. Only oven, tray and paper need a limit.
+- Before the dough is mixed, suggest printing the sheet of the approved plan (`export plan`), or keeping it open on another device. It holds everything the person needs if you stop in the middle of a bake. The sheet does not know changes agreed to later: have the person write those on it.
 - A first bake should follow the recipe unchanged, so that there is something to compare with.
 
 ## During the bake
@@ -51,7 +52,7 @@ The knowledge files hold the detail. Load one when a question needs it.
 - When taking out: heat-proof place free, oven off, the tray stays hot.
 - Raw flour and dough are not for tasting. Wash hands and tools after handling them.
 
-If something burns: door shut, oven off, no water. If it does not go out at once, leave and call the fire service.
+If something burns or smokes: door shut, oven off, no water. If it does not go out at once, everybody out, doors shut, and call the fire service from outside: 112 in the EU, elsewhere the local number. The sheet of a plan and `run status --full` have this and the first help for burns in a box.
 
 ## Judging the result
 

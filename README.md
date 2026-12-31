@@ -16,6 +16,8 @@ Check out `skomp/doughjo` beside this repository, then:
 ../doughjo/bin/doughjo bundle validate broetchen
 ```
 
+`broetchen` needs a Doughjo that knows the keys `settings`, `emergency` and `formula_titles`. An older one refuses the bundle and names them. The format has no key for a minimum version.
+
 A valid bundle is well formed. That does not show that a recipe works.
 
 ## Test

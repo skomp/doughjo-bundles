@@ -35,6 +35,11 @@
     "planned_water_temperature_c": {"min": 22, "max": 26},
     "oven_mode": "top_bottom_heat"
   },
+  "formula_titles": {
+    "assumed_kitchen_temperature_c": {"title": {"en": "Assumed kitchen temperature (nothing to set)", "de": "Angenommene Küchentemperatur (nichts einstellen)"}, "unit": "C"},
+    "planned_water_temperature_c": {"title": {"en": "Assumed water temperature (nothing to set)", "de": "Angenommene Wassertemperatur (nichts einstellen)"}, "unit": "C"},
+    "target_dough_temperature_c": {"title": {"en": "Assumed dough temperature after kneading (nothing to set)", "de": "Angenommene Teigtemperatur nach dem Kneten (nichts einstellen)"}, "unit": "C"}
+  },
   "step_overrides": {},
   "sources": [
     "Untested starting hypothesis, put together for this bundle. No source below gives this exact recipe. Full references: knowledge/references.md.",

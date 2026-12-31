@@ -1,6 +1,6 @@
 # Sources
 
-Every page here was opened on 2026-12-30 while this bundle was written. Claims without a tag in the other files are rules of thumb. No source gives the baseline recipe; it is an untested hypothesis. "Undated" means that the page or file shows no date.
+Every page here was opened on 2026-12-30 or 2026-12-31 while this bundle was written. Claims without a tag in the other files are rules of thumb. No source gives the baseline recipe; it is an untested hypothesis. "Undated" means that the page or file shows no date.
 
 | Tag | Source | Supports |
 |---|---|---|
@@ -30,9 +30,16 @@ Every page here was opened on 2026-12-30 while this bundle was written. Claims w
 | exploratorium | "Ask the Inquisitive Cooks!", Anne Gardiner and Sue Wilson, Exploratorium, 2003. https://annex.exploratorium.edu/cooking/icooks/4-1-03.html | Steam early, dry oven later |
 | innograin | "Baking II", Innograin, 2024. https://innograin.uva.es/en/2024/01/13/baking-ii/ | Crumb sets at about 70 °C; browning |
 | ka-done | "How to tell if bread is done baking", Annabelle Shippee, King Arthur Baking, 2023. https://www.kingarthurbaking.com/blog/2023/05/31/how-to-tell-if-bread-is-done | Signs of a finished bake; thermometer alone misleads; cooling |
-| bosch | "Combi steam oven CSG656B.2B, User manual and installation instructions", Bosch, undated (file created July 2021). https://media3.bosch-home.com/Documents/9001674610_A.pdf | No water into a hot oven; no water dish on the floor; hidden steam; loose paper |
+| bosch | "Combi steam oven CSG656B.2B, User manual and installation instructions", Bosch, undated (file created July 2021). https://media3.bosch-home.com/Documents/9001674610_A.pdf | No water into a hot oven; no water dish on the floor; hidden steam; loose paper; if smoke is emitted, switch off and keep the door closed to stifle flames |
 | miele | "Miele H6160B Operating And Installation Instructions", page 16, on manualslib.com, undated. https://www.manualslib.com/manual/986465/Miele-H6160b.html?page=16 | Scalding steam and enamel damage from cold liquid |
 | balay | "BALAY 3HB507C Instruction Manual", page 7, on manualslib.com, undated. https://www.manualslib.com/manual/1586593/Balay-3hb507c.html?page=7 | No water into a hot oven |
 | aeg | "AEG BCP6240M User Manual", page 14, on manualslib.com, undated. https://www.manualslib.com/manual/3053129/Aeg-Bcp6240m.html?page=14 | A steam function filled when cold, at most 250 ml, never refilled hot |
 | utopia-paper | "Backpapier richtig verwenden: Diese Temperatur solltest du nicht überschreiten", Benita Wintermantel, Utopia, 2024, updated 8 December 2026. https://utopia.de/ratgeber/backpapier-richtig-verwenden-diese-temperatur-solltest-du-nicht-ueberschreiten-2_741127/ | 220 °C as the usual limit; greased and floured tray instead |
 | bfr | "Escherichia coli in flour and dough - What is important for enjoyment without remorse?", Bundesinstitut für Risikobewertung, 15 January 2024. https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse | Do not eat raw dough; hygiene |
+| toronto-fire | "Kitchen and Cooking", City of Toronto, undated. https://www.toronto.ca/community-people/public-safety-alerts/safety-tips-prevention/home-high-rise-school-workplace-safety/kitchen-and-cooking/ | Oven fire: door closed, oven off; get out if a fire is not under control at once; 5 to 10 minutes of cooling for a burn |
+| oregon-fire | "Cooking Safety", Oregon State Fire Marshal, undated. https://www.oregon.gov/osfm/education/fire-safe/pages/cooking-safety.aspx | Oven fire: heat off, door closed; if it continues, get outside, close doors, call from outside |
+| cornwall-fire | "Kitchen fires", Cornwall Council, 16 July 2025. https://www.cornwall.gov.uk/fire-and-rescue-service/keeping-safe/fire-safety/fire-safety-at-home/kitchen-fires/ | Never use water on an electrical fire |
+| bw-fire | "Richtiges Verhalten im Brandfall", Innenministerium Baden-Württemberg, undated. https://im.baden-wuerttemberg.de/de/sicherheit/feuerwehr/tipps/richtiges-verhalten-im-brandfall | Get everybody out, close the door, call 112; smoke can kill |
+| eu-emergency | "112 - the EU's emergency phone number", European Commission, updated 23 November 2026. https://digital-strategy.ec.europa.eu/en/policies/112 | 112 works everywhere in the EU |
+| drk-burns | "Verbrennungen & Brandwunden behandeln", Deutsches Rotes Kreuz, undated. https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/ | At least 20 minutes of cool, not icy water; keep warm; care with large burns and small children |
+| nhs-burns | "Burns and scalds", NHS, reviewed 31 March 2026. https://www.nhs.uk/conditions/burns-and-scalds/ | 20 minutes of cool water; emergency call for very large or deep burns and burns of the face |

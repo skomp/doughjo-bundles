@@ -102,6 +102,11 @@ class CatalogTest(BundleCase):
             self.assertEqual(entry["source"]["type"], "relative")
             self.assert_translated(entry["description"], "description")
 
+    def test_file_names_are_plain(self):
+        for bundle in BUNDLES:
+            for path in bundle.root.rglob("*"):
+                self.assertRegex(path.name, r"^[A-Za-z0-9._][A-Za-z0-9._-]*$")
+
     def test_every_bundle_directory_is_listed(self):
         found = {path.parent.name for path in ROOT.glob("*/bundle.json")}
         self.assertEqual(found, {bundle.entry["source"]["path"] for bundle in BUNDLES})
@@ -149,6 +154,31 @@ class LanguageTest(BundleCase):
                 self.assert_translated(item["why"], item["id"])
                 for option in item.get("options", []):
                     self.assert_translated(option["title"], f"{item['id']}/{option['id']}")
+
+
+    def test_settings_and_emergency_text(self):
+        for bundle in BUNDLES:
+            workflow = bundle.workflow
+            titles = workflow["settings"]
+            for name, item in titles.items():
+                self.assert_translated(item["title"], name)
+                for value, title in item.get("values", {}).items():
+                    self.assert_translated(title, f"{name}/{value}")
+            changes = [change for recipe in bundle.recipes for change in recipe["step_overrides"].values()]
+            for item in workflow["steps"] + workflow["preparations"] + changes:
+                for name, value in item.get("settings", {}).items():
+                    self.assertIn(name, titles)
+                    if isinstance(value, str):
+                        self.assertIn(value, titles[name]["values"], name)
+            self.assertTrue(workflow["emergency"])
+            for number, text in enumerate(workflow["emergency"]):
+                self.assert_translated(text, f"emergency/{number}")
+
+    def test_formula_titles(self):
+        for _, recipe in self.each_recipe():
+            for name, item in recipe.get("formula_titles", {}).items():
+                self.assertIn(name, recipe["formula"])
+                self.assert_translated(item["title"], name)
 
 
 class ArithmeticTest(BundleCase):
@@ -239,12 +269,15 @@ def repeated_plan_values(item, text, allowed=()):
 class BroetchenTest(unittest.TestCase):
     ROOT = ROOT / "broetchen"
 
-    # Pauses between two looks and extra time. They are not in the plan, so no plan contradicts them.
+    # Pauses between two looks, extra time and a difference. They are not in the plan, so no plan contradicts them.
     INTERVALS = {
+        "bulk": ("every 15 minutes", "alle 15 Minuten"),
+        "preheat": ("after 15 minutes", "nach 15 Minuten"),
         "knead": ("wait five minutes", "warte fünf Minuten"),
         "final-proof": ("wait ten minutes", "warte zehn Minuten"),
         "bake-finish": ("every two minutes", "alle zwei Minuten",
-                        "three more minutes", "noch drei Minuten"),
+                        "three more minutes", "noch drei Minuten",
+                        "20 °C lower", "20 °C niedriger"),  # a difference, true for every plan
     }
 
     def test_step_texts_leave_times_and_temperatures_to_the_plan(self):
@@ -375,17 +408,49 @@ class BroetchenPlanTest(unittest.TestCase):
             self.own(oven=250, **ratings)
             self.assertEqual(self.codes(self.plan()), [("error", "temperature_exceeds_rating")])
 
+    def store_own(self, ident, changes):
+        """Store a personal copy of the baseline with ``changes`` as its overrides."""
+        recipe = self.doughjo("recipe", "get", "direct-baseline")
+        own = {key: value for key, value in recipe.items() if key != "revision"} | {
+            "id": ident, "parent_revision": None, "step_overrides": changes,
+            "derived_from": {"id": recipe["id"], "revision": recipe["revision"]}}
+        self.doughjo("recipe", "create", "--input", "-", given=own)
+
+    def sheet(self, plan, language):
+        target = self.home / f"{plan['id']}-{language}"
+        written = self.doughjo("export", "plan", plan["id"], "--language", language, "--to", str(target))
+        (name,) = [name for name in written["files"] if name.endswith(".md")]
+        return (target / name).read_text(encoding="utf-8")
+
+    def test_the_sheet_can_be_followed_without_the_coach(self):
+        self.own(oven=250, baking_tray=230)
+        workflow = load(ROOT / "broetchen" / "workflows" / "direct-yeast-dough.json")
+        self.store_own("my-fan", {name: self.FAN for name in
+                                  ("preheat", "load", "bake-closed", "vent", "bake-finish")})
+        codes = set(workflow["settings"]) | {
+            value for item in workflow["settings"].values() for value in item.get("values", {}) if "_" in value}
+        codes |= {code.replace("_", " ") for code in codes}
+        heat = {("direct-baseline", "en"): "Heat: top and bottom heat",
+                ("direct-baseline", "de"): "Heizart: Ober-/Unterhitze",
+                ("my-fan", "en"): "Heat: fan", ("my-fan", "de"): "Heizart: Umluft"}
+        for (recipe, language), words in heat.items():
+            sheet = self.sheet(self.plan(recipe), language)
+            for code in codes - {"shelf"}:
+                self.assertNotIn(code, sheet)
+            self.assertIn(words, sheet)
+            box = [line for line in sheet.splitlines() if line.startswith("> - ")]
+            self.assertEqual(len(box), len(workflow["emergency"]))
+            self.assertIn("112", " ".join(box))
+            for word in ("your plan", "deinem Plan", "dein Plan", "laut Plan", "coach", "sag Bescheid", "tell me"):
+                self.assertNotIn(word, sheet)
+
     def test_a_personal_fan_recipe_needs_its_preheat(self):
         self.own(oven=250, baking_tray=200, baking_paper=200)
-        recipe = self.doughjo("recipe", "get", "direct-baseline")
         overrides = {name: self.FAN for name in ("load", "bake-closed", "vent", "bake-finish")}
         for ident, changes, expected in (
                 ("my-fan-forgotten", overrides, [("warning", "preparation_temperature_differs")]),
                 ("my-fan", overrides | {"preheat": self.FAN}, [])):
-            own = {key: value for key, value in recipe.items() if key != "revision"} | {
-                "id": ident, "parent_revision": None, "step_overrides": changes,
-                "derived_from": {"id": recipe["id"], "revision": recipe["revision"]}}
-            self.doughjo("recipe", "create", "--input", "-", given=own)
+            self.store_own(ident, changes)
             self.assertEqual(self.codes(self.plan(ident)), expected)
 
     def test_the_cool_kitchen_example_of_the_instructions_works(self):
