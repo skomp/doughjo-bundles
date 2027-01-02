@@ -8,6 +8,23 @@
       "why": {"en": "Your own target decides what counts as a good result. Bigger is not automatically better.", "de": "Dein eigenes Ziel entscheidet, was ein gutes Ergebnis ist. Größer ist nicht automatisch besser."}
     },
     {
+      "id": "reference-recipe",
+      "question": {"en": "Which approach would you prefer: a same-day dough or a long fermentation?", "de": "Welchen Ansatz möchtest du: eine direkte Teigführung am selben Tag oder lange Fermentation?"},
+      "kind": "choice",
+      "options": [
+        {"id": "school-direct", "title": {"en": "Same-day reference", "de": "Tagesrezept"}},
+        {"id": "school-long", "title": {"en": "Long fermentation (reference only for now)", "de": "Lange Teigführung (derzeit nur Referenz)"}},
+        {"id": "unsure", "title": {"en": "Not sure yet", "de": "Noch unsicher"}}
+      ],
+      "why": {"en": "The school formulas use different yeast amounts and processes.", "de": "Die Fachschulrezepte verwenden unterschiedliche Hefemengen und Prozesse."}
+    },
+    {
+      "id": "improver",
+      "question": {"en": "Do you have or want to use roll improver, malt, or neither? If you have a product, which one?", "de": "Hast du oder möchtest du Backmittel, Backmalz oder keines von beiden verwenden? Falls du ein Produkt hast, welches?"},
+      "kind": "text",
+      "why": {"en": "The direct school recipe uses improver; product dosing and any substitution must be considered separately.", "de": "Das direkte Fachschulrezept verwendet Backmittel; Produktdosierung und jeder Ersatz sind getrennt zu betrachten."}
+    },
+    {
       "id": "yeast-type",
       "question": {"en": "Which yeast do you have or can you buy?", "de": "Welche Hefe hast du da oder kannst du kaufen?"},
       "kind": "choice",
@@ -82,7 +99,7 @@
       "id": "scale",
       "question": {"en": "Do you have a kitchen scale, and does it show single grams?", "de": "Hast du eine Küchenwaage, und zeigt sie einzelne Gramm an?"},
       "kind": "text",
-      "why": {"en": "Salt and yeast are only 10 g each.", "de": "Salz und Hefe sind nur je 10 g."}
+      "why": {"en": "Small yeast and salt quantities need sufficient scale precision.", "de": "Kleine Hefe- und Salzmengen brauchen eine ausreichend genaue Waage."}
     },
     {
       "id": "small-tools",
@@ -122,7 +139,7 @@
       "id": "time",
       "question": {"en": "When do you want to start, and when should the rolls be ready?", "de": "Wann möchtest du anfangen, und wann sollen die Brötchen fertig sein?"},
       "kind": "text",
-      "why": {"en": "Allow four to seven hours at 20 to 25 °C in the kitchen, and clearly more if it is cooler. Most of it is waiting.", "de": "Rechne bei 20 bis 25 °C in der Küche mit vier bis sieben Stunden, bei weniger Wärme mit deutlich mehr. Das meiste davon ist Wartezeit."}
+      "why": {"en": "Time availability determines the reference and adaptation. The long-fermentation reference requires a different workflow.", "de": "Die verfügbare Zeit bestimmt Referenz und Anpassung. Die Langzeitführungsreferenz benötigt einen anderen Workflow."}
     },
     {
       "id": "needs",

@@ -3,7 +3,7 @@
   "id": "direct-baseline",
   "revision": 1,
   "parent_revision": null,
-  "bundle": {"id": "broetchen", "version": "0.1.0"},
+  "bundle": {"id": "broetchen", "version": "0.2.0"},
   "title": {
     "en": "Plain wheat rolls, made by hand (starting recipe)",
     "de": "Einfache Weizenbrötchen von Hand (Ausgangsrezept)"

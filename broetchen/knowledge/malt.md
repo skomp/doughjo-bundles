@@ -1,6 +1,6 @@
 # Malt (Backmalz)
 
-The baseline has none, on purpose. Good flour usually has enough enzymes of its own [libretexts-malt]. Bake it plain first; then you can tell what malt changes.
+The legacy executable scaffold has none, on purpose. Good flour usually has enough enzymes of its own [libretexts-malt]. The professional direct reference uses a roll improver, not a specified malt. Check the actual product and agree on a personal adaptation before experimenting. A plain comparison bake is useful only if it matches the agreed goal.
 
 **Two different things**
 
