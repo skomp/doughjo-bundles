@@ -1,6 +1,6 @@
 # Sources
 
-Every page here was opened on 2026-12-30 or 2026-12-31 while this bundle was written. Claims without a tag in the other files are rules of thumb. No source gives the baseline recipe; it is an untested hypothesis. "Undated" means that the page or file shows no date.
+Every page here was opened on 2026-12-30 or 2026-12-31 while this bundle was written. Claims without a tag in the other files are rules of thumb. The Saxon school references were opened on 2027-01-02; the runnable home adaptation is an untested hypothesis. "Undated" means that the page or file shows no date.
 
 | Tag | Source | Supports |
 |---|---|---|
@@ -43,3 +43,6 @@ Every page here was opened on 2026-12-30 or 2026-12-31 while this bundle was wri
 | eu-emergency | "112 - the EU's emergency phone number", European Commission, updated 23 November 2026. https://digital-strategy.ec.europa.eu/en/policies/112 | 112 works everywhere in the EU |
 | drk-burns | "Verbrennungen & Brandwunden behandeln", Deutsches Rotes Kreuz, undated. https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/ | At least 20 minutes of cool, not icy water; keep warm; care with large burns and small children |
 | nhs-burns | "Burns and scalds", NHS, reviewed 31 March 2026. https://www.nhs.uk/conditions/burns-and-scalds/ | 20 minutes of cool water; emergency call for very large or deep burns and burns of the face |
+
+| saxon-direct | Sächsische Bäckerfachschule Dresden-Helmsdorf e.V., Brötchen. https://www.oekolandbau.de/bio-im-alltag/bio-rezepte/zubereitung/broetchen/ | Original formula and documented direct-process parameters |
+| saxon-long | Same school, Brötchen ohne Backmittel. https://www.oekolandbau.de/bio-im-alltag/bio-geniessen/bio-rezepte/zubereitung/broetchen-ohne-backmittel/ and teaching sheet https://www.oekolandbau.de/fileadmin/redaktion/dokumente/lehrer/0005A88AEEAD13799C196666C0A87836.0.pdf | Original formula, 18 h fermentation and example timetable |

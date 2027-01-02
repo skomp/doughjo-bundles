@@ -4,7 +4,7 @@ Product bundles for [Doughjo](https://github.com/skomp/doughjo), a Claude Code p
 
 | Bundle | Version | Product | State |
 |---|---|---|---|
-| [`broetchen`](broetchen/) | 0.1.0 | German bread rolls (Brötchen) from a direct yeast dough | The recipe is a hypothesis and has not been baked yet |
+| [`broetchen`](broetchen/) | 0.2.0 | German bread rolls (Brötchen): two professional references | Direct home adaptation untested; long reference pending recipe-specific workflows |
 
 `catalog.json` is the list Doughjo reads to find them.
 

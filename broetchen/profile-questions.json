@@ -20,6 +20,12 @@
       "why": {"en": "The amounts differ a lot. The starting recipe is written for fresh yeast.", "de": "Die Mengen sind sehr verschieden. Das Ausgangsrezept ist für Frischhefe geschrieben."}
     },
     {
+      "id": "improver",
+      "question": {"en": "Do you have roll improver and margarine? What does the improver label specify for dosage and allergens?", "de": "Hast du Brötchenbackmittel und Margarine? Welche Dosierung und Allergene nennt die Packung des Backmittels?"},
+      "kind": "text",
+      "why": {"en": "The school direct formula includes both. Any omission or substitution is a separate personal adaptation.", "de": "Die direkte Fachschulrezeptur enthält beides. Weglassen oder Ersatz ist eine eigene persönliche Adaption."}
+    },
+    {
       "id": "flour",
       "question": {"en": "Which flour will you use? Brand, type and protein per 100 g, if they are on the bag.", "de": "Welches Mehl nimmst du? Marke, Type und Eiweiß pro 100 g, falls es auf der Packung steht."},
       "kind": "text",
@@ -82,7 +88,7 @@
       "id": "scale",
       "question": {"en": "Do you have a kitchen scale, and does it show single grams?", "de": "Hast du eine Küchenwaage, und zeigt sie einzelne Gramm an?"},
       "kind": "text",
-      "why": {"en": "Salt and yeast are only 10 g each.", "de": "Salz und Hefe sind nur je 10 g."}
+      "why": {"en": "Yeast and improver need accurate weighing; the long reference needs sub-gram precision at home scale.", "de": "Hefe und Backmittel genau abwiegen; die Langzeitreferenz braucht bei Haushaltsmengen eine Feinwaage."}
     },
     {
       "id": "small-tools",
@@ -122,13 +128,13 @@
       "id": "time",
       "question": {"en": "When do you want to start, and when should the rolls be ready?", "de": "Wann möchtest du anfangen, und wann sollen die Brötchen fertig sein?"},
       "kind": "text",
-      "why": {"en": "Allow four to seven hours at 20 to 25 °C in the kitchen, and clearly more if it is cooler. Most of it is waiting.", "de": "Rechne bei 20 bis 25 °C in der Küche mit vier bis sieben Stunden, bei weniger Wärme mit deutlich mehr. Das meiste davon ist Wartezeit."}
+      "why": {"en": "Direct rolls take several hours; the school long-fermentation example takes 21 hours to the start of baking. Use the actual plan schedule.", "de": "Direkte Brötchen brauchen mehrere Stunden; die lange Fachschulführung dauert im Beispiel 21 Stunden bis zum Backbeginn. Maßgeblich ist der konkrete Plan."}
     },
     {
       "id": "needs",
       "question": {"en": "Is there anything we should plan around, such as sore hands, little space or allergies?", "de": "Gibt es etwas, worauf wir Rücksicht nehmen sollen, zum Beispiel schmerzende Hände, wenig Platz oder Allergien?"},
       "kind": "text",
-      "why": {"en": "Kneading can be split up or done by machine. The rolls contain wheat gluten.", "de": "Kneten kann man aufteilen oder der Maschine überlassen. Die Brötchen enthalten Weizengluten."}
+      "why": {"en": "Kneading can be adapted to equipment. Check wheat gluten and the ingredients of your chosen improver and margarine.", "de": "Kneten lässt sich an die Ausstattung anpassen. Weizengluten sowie Zutaten des gewählten Backmittels und der Margarine prüfen."}
     }
   ]
 }

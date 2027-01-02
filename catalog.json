@@ -5,10 +5,10 @@
       "id": "broetchen",
       "title": {"en": "German bread rolls", "de": "Brötchen"},
       "description": {
-        "en": "Classic German wheat rolls from a direct yeast dough: one starting recipe with flour, water, salt and yeast, made by hand in one day.",
-        "de": "Klassische Weizenbrötchen aus direkt geführtem Hefeteig: ein Ausgangsrezept mit Mehl, Wasser, Salz und Hefe, von Hand an einem Tag gebacken."
+        "en": "Classic German wheat rolls: professional references for direct and long fermentation, with a home-kitchen adaptation for direct dough.",
+        "de": "Klassische Weizenbrötchen: Fachschulreferenzen für kurze und lange Teigführung, mit einer Haushaltsadaption für direkte Führung."
       },
-      "version": "0.1.0",
+      "version": "0.2.0",
       "subjects": ["bread-rolls", "wheat", "yeast-dough"],
       "source": {"type": "relative", "path": "broetchen"}
     }

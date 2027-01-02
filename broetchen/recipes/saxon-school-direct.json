@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "saxon-school-direct",
+  "revision": 1,
+  "parent_revision": null,
+  "bundle": {
+    "id": "broetchen",
+    "version": "0.2.0"
+  },
+  "title": {
+    "en": "Saxon bakery school: direct wheat rolls (home adaptation)",
+    "de": "Sächsische Bäckerfachschule: direkte Weizenbrötchen (Haushaltsadaption)"
+  },
+  "goal": {
+    "en": "Crisp scored wheat rolls based on the school formula; learn to adapt it to your kitchen.",
+    "de": "Knusprige Schnittbrötchen auf Basis der Fachschulrezeptur; lerne, sie an deine Küche anzupassen."
+  },
+  "status": "hypothesis",
+  "hypothesis": {
+    "en": "The school formula is published; our home workflow has not been tested. Its hand mixing, piece size, final proof and baking profile are assumptions, not school instructions.",
+    "de": "Die Fachschulrezeptur ist veröffentlicht; unser Haushaltsablauf ist noch nicht erprobt. Handknetung, Teiglingsgröße, Stückgare und Backprofil sind Annahmen, keine Schulvorgaben."
+  },
+  "changes": [],
+  "ingredients": [
+    {
+      "id": "flour",
+      "name": {
+        "en": "Wheat flour, German Type 550",
+        "de": "Weizenmehl Type 550"
+      },
+      "role": "flour",
+      "mass_g": 500,
+      "optional": false
+    },
+    {
+      "id": "water",
+      "name": {
+        "en": "Tap water",
+        "de": "Leitungswasser"
+      },
+      "role": "water",
+      "mass_g": 300,
+      "optional": false
+    },
+    {
+      "id": "salt",
+      "name": {
+        "en": "Fine salt",
+        "de": "Feines Salz"
+      },
+      "role": "salt",
+      "mass_g": 10,
+      "optional": false
+    },
+    {
+      "id": "yeast",
+      "name": {
+        "en": "Fresh yeast (this mass is not for dried yeast)",
+        "de": "Frischhefe (die Menge gilt nicht für Trockenhefe)"
+      },
+      "role": "yeast",
+      "mass_g": 12.5,
+      "optional": false
+    },
+    {
+      "id": "improver",
+      "name": {
+        "en": "Roll improver (verify the product dosage)",
+        "de": "Brötchenbackmittel (Produktdosierung prüfen)"
+      },
+      "role": "improver",
+      "mass_g": 20,
+      "optional": false
+    },
+    {
+      "id": "margarine",
+      "name": {
+        "en": "Margarine",
+        "de": "Margarine"
+      },
+      "role": "fat",
+      "mass_g": 7.5,
+      "optional": false
+    }
+  ],
+  "pieces": {
+    "count": 9,
+    "target_mass_g": 93
+  },
+  "formula": {
+    "bakers_percent": {
+      "flour": 100,
+      "water": 60,
+      "salt": 2,
+      "yeast": 2.5,
+      "improver": 4,
+      "margarine": 1.5
+    },
+    "yeast_type": "fresh",
+    "dough_mass_g": 850,
+    "handling_allowance_g": 13,
+    "assumed_kitchen_temperature_c": {
+      "min": 20,
+      "max": 25
+    },
+    "target_dough_temperature_c": {
+      "min": 24,
+      "max": 24
+    },
+    "planned_water_temperature_c": {
+      "min": 20,
+      "max": 24
+    },
+    "oven_mode": "top_bottom_heat"
+  },
+  "formula_titles": {
+    "assumed_kitchen_temperature_c": {
+      "title": {
+        "en": "Assumed kitchen temperature (nothing to set)",
+        "de": "Angenommene Küchentemperatur (nichts einstellen)"
+      },
+      "unit": "C"
+    },
+    "planned_water_temperature_c": {
+      "title": {
+        "en": "Assumed water temperature (nothing to set)",
+        "de": "Angenommene Wassertemperatur (nichts einstellen)"
+      },
+      "unit": "C"
+    },
+    "target_dough_temperature_c": {
+      "title": {
+        "en": "Target dough temperature after kneading",
+        "de": "Zielteigtemperatur nach dem Kneten"
+      },
+      "unit": "C"
+    }
+  },
+  "step_overrides": {
+    "bulk": {
+      "duration_minutes": {
+        "earliest": 60,
+        "min": 60,
+        "max": 60
+      }
+    },
+    "mix": {
+      "instruction": {
+        "en": "Use the weighed water and the yeast according to its type. Combine flour, salt and the roll improver according to its label. Add water and mix until no dry flour remains. Keep the weighed margarine ready for kneading. Do not substitute malt or another improver gram for gram.",
+        "de": "Verwende das abgewogene Wasser und die Hefe entsprechend ihrer Art. Mehl, Salz und Brötchenbackmittel gemäß dessen Packungsanleitung mischen. Wasser zugeben und mischen, bis kein trockenes Mehl mehr zu sehen ist. Abgewogene Margarine fürs Kneten bereithalten. Malz oder anderes Backmittel nicht grammgleich ersetzen."
+      }
+    },
+    "knead": {
+      "instruction": {
+        "en": "Knead as usual by hand until the dough begins to develop, then work in the weighed margarine gradually. Keep kneading until the dough is smooth and extensible. If it smears, scrape together, cover, rest briefly and try again. Check the dough temperature if possible.",
+        "de": "Wie gewohnt von Hand kneten, bis der Teig sich entwickelt, dann die abgewogene Margarine nach und nach einarbeiten. Weiterkneten, bis der Teig glatt und dehnbar ist. Schmiert er, zusammenkratzen, abdecken, kurz ruhen lassen und weiterkneten. Wenn möglich die Teigtemperatur prüfen."
+      }
+    }
+  },
+  "sources": [
+    "Professional reference: Sächsische Bäckerfachschule Dresden-Helmsdorf e.V., Brötchen, https://www.oekolandbau.de/bio-im-alltag/bio-rezepte/zubereitung/broetchen/ (accessed 2027-01-02). Formula scaled to 500 g flour, water volume treated as approximately the same mass.",
+    "Source specifies 24 °C dough, two kneading intervals of 2 and 5 minutes, 60 minutes dough rest and 20 minutes ball rest. Fresh yeast is an interpretation of the unspecified yeast type; verify it with the baker. The school does not specify the improver product.",
+    "Home adaptation (hypothesis): hand mixing and kneading, hydration rest and margarine incorporation, 9 pieces of 93 g, kitchen and water temperature estimate, dough readiness signs, shaping, final proof, 220 °C conventional oven, steam strategy, baking and cooling. These are NOT school parameters. Adapt to equipment and goals before approval. See knowledge/saxon-school-references.md and knowledge/references.md."
+  ]
+}

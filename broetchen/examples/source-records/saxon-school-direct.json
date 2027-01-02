@@ -1,0 +1,61 @@
+{
+  "id": "saxon-school-direct",
+  "publisher": "Sächsische Bäckerfachschule Dresden-Helmsdorf e.V.",
+  "accessed": "2027-01-02",
+  "kind": "professional-reference",
+  "yeast_type": null,
+  "title": {
+    "en": "Wheat rolls with improver",
+    "de": "Brötchen mit Backmittel"
+  },
+  "source_urls": [
+    "https://www.oekolandbau.de/bio-im-alltag/bio-rezepte/zubereitung/broetchen/"
+  ],
+  "ingredients": {
+    "flour_type_550": {
+      "amount": 1000,
+      "unit": "g"
+    },
+    "water": {
+      "amount": 600,
+      "unit": "ml"
+    },
+    "salt": {
+      "amount": 20,
+      "unit": "g"
+    },
+    "yeast": {
+      "amount": 25,
+      "unit": "g"
+    },
+    "margarine": {
+      "amount": 15,
+      "unit": "g"
+    },
+    "roll_improver": {
+      "amount": 40,
+      "unit": "g"
+    }
+  },
+  "process": {
+    "target_dough_temperature_c": 24,
+    "kneading_intervals_minutes": [
+      2,
+      5
+    ],
+    "bulk_minutes": 60,
+    "ball_rest_minutes": 20
+  },
+  "unspecified": [
+    "yeast_type",
+    "improver_product",
+    "kneader_speeds",
+    "room_temperature_c",
+    "pieces",
+    "final_proof",
+    "oven_settings",
+    "steam",
+    "baking_duration"
+  ],
+  "runnable_adaptation": "recipes/saxon-school-direct.json"
+}
