@@ -1,9 +1,11 @@
 # Sources
 
-Every page here was opened on 2026-12-30 or 2026-12-31 while this bundle was written. Claims without a tag in the other files are rules of thumb. No source gives the baseline recipe; it is an untested hypothesis. "Undated" means that the page or file shows no date.
+The original sources were opened on 2026-12-30 or 2026-12-31 while this bundle was written; the two Saxon school sources were checked on 2027-01-02. Claims without a tag in the other files are rules of thumb. No source gives the executable `direct-baseline` scaffold; it remains an untested hypothesis. The school references are separate. "Undated" means that the page or file shows no date.
 
 | Tag | Source | Supports |
 |---|---|---|
+| saxon-school-direct | [Brötchen](https://www.oekolandbau.de/bio-im-alltag/bio-rezepte/zubereitung/broetchen/), supplied by Sächsische Bäckerfachschule in Dresden-Helmsdorf e.V., Oekolandbau.de, undated | Professional formula with improver; four published dough-process parameters |
+| saxon-school-long | [Brötchen ohne Backmittel](https://www.oekolandbau.de/bio-im-alltag/bio-rezepte/zubereitung/broetchen-ohne-backmittel/), supplied by Sächsische Bäckerfachschule in Dresden-Helmsdorf e.V., Oekolandbau.de, undated | Professional four-ingredient formula; 18-hour rest and repeated degassing |
 | hessen-school | "Herstellung von Weizenbrot und Weizenkleingebäck, Lösungsblatt", teaching material, Bildungsserver Hessen, undated (file created March 2021). https://djaco.bildung.hessen.de/materialien/beruf/gastgewerbe/fachstufe/weizenkleingeback/weizenkleingeback-losungen.pdf | Roll dough with 58% water, 4% yeast, 2% salt; water temperature formula; 25 °C dough; signs of kneaded dough |
 | weinheim | "Weizenbrötchen aus traditioneller Herstellung", Akademie Deutsches Bäckerhandwerk Weinheim, 14 March 2023. https://akademie-weinheim.de/fileadmin/editorial-content/documents/Rezept/Weizenbroetchen_aus_traditioneller_Herstellung.PDF | Bakery recipe with a sourdough and a yeast pre-dough: about 3% yeast, 24 to 25 °C dough, 30 minutes rest, 30 more in large pieces, about 55 minutes final proof at 28 to 32 °C; 240 °C, 18 to 20 minutes |
 | kuechengoetter-kaiser | "Kaiserbrötchen", Küchengötter, undated. https://www.kuechengoetter.de/rezepte/download/Kaiserbroetchen-63837.pdf | Ten rolls from 500 g flour with 30 g fresh yeast (6%) and a one-hour pre-dough, about 30 minutes rest, about an hour final proof in the warm, 10 minutes kneading by hand, 210 °C for about 30 minutes, rolls sprayed with water |

@@ -1,12 +1,16 @@
 # Coaching Brötchen
 
-Guidance for this product: rolls from a direct yeast dough (direkte Führung), made in one day.
+Guidance for this product: classic wheat rolls. The bundle has professional reference formulas for direct and long fermentation, but the currently executable workflow covers a same-day direct yeast dough only.
 The knowledge files hold the detail. Load one when a question needs it.
 
 ## Before the plan
 
-- Ask about the wish first: crisp and light, or denser and more filling? Both are good Brötchen. Bigger is not better.
-- Then clarify what can stop or change this recipe:
+- Ask about the wish first: crisp and light, or denser and more filling? Both are good Brötchen. Bigger is not better. Ask about available time and whether the baker wants to use a baking improver (Backmittel).
+- **Choose a professional reference first.** Read `knowledge/reference-school-direct.md` and `knowledge/reference-school-long.md`. Both are published formulas from the Sächsische Bäckerfachschule; name the chosen one and its source. Explain the difference between the same-day formula with improver and the long-fermentation formula without.
+- **Direct reference:** derive a personal `my-...` recipe before making a plan. The only machine-readable baseline, `direct-baseline`, is an older four-ingredient hypothesis and a technical scaffold for the current engine; it is not the school recipe. Use its ID/revision for technical lineage and the school reference ID and URL in `sources`. Record explicit differences to the published formula, the hypothesis, and all missing process values that the coach proposes. Recalculate ingredient masses, baker's percentages, dough and piece masses, and update instructions and durations as needed. Do not treat scaffold defaults as professional facts. When improver is unwanted, discuss an explicitly adapted same-day hypothesis rather than silently deleting it; verify dosing and suitability of any alternative ingredients.
+- **Long reference:** the school specifies a long rest with repeated degassing. The current workflow does not explicitly model those interventions; do not approve or run it as that recipe. Offer the supported direct adaptation if desired or explain that an appropriate workflow is needed (Doughjo #11). Do not promise an executable overnight plan by stretching the old scaffold's timings.
+- A returning baker's approved recipes and history take precedence. Do not restart or reinterpret an active run or replace a personal experiment merely because these references were added.
+- Then clarify what can stop or change the chosen recipe. The numbers and times in the following examples refer to the current `direct-baseline` scaffold unless stated otherwise; for personal recipes use the resolved plan instead:
   - **Yeast type.** The 10 g in `direct-baseline` are fresh yeast (Frischhefe). Someone with dried yeast (Trockenhefe) needs a recipe of their own (`my-...`) with a different mass, see `fermentation.md`. Never swap gram for gram. Change `yeast_type` and the ingredient's name too, and put a help for weighing into the name, such as "a little under half a 7 g packet": many kitchen scales show only whole grams. The text of `mix` fits both kinds.
   - **Tray and paper.** The highest temperature on the tray, coating or paper must be at least the baking temperature. Paper is a choice, not a requirement: a greased, floured tray also works. Record the tray as `baking-tray` and the paper as `baking-paper`, each with its limit, so that the plan is checked against it. Record paper only if the person wants to use it. If recorded paper is too weak, set its `available` to false and grease and flour the tray instead. If no limit is found, record it as unknown and say so; never fill in a usual value.
   - **Tray size.** Nine rolls go in three rows of three, parallel to the long side of the tray, about 5 cm apart side by side and 3 cm end to end. That fills a tray of about 45 × 37 cm. On a smaller one plan fewer rolls; a second tray would wait and over-prove.
@@ -39,7 +43,7 @@ The knowledge files hold the detail. Load one when a question needs it.
 - Used only when present: `baking-paper`, `thermometer`, `dough-scraper`, `spray-bottle`, `bread-knife`. The recipe works without all of them. No mixer and no thermometer are needed. Without a thermometer, leave temperatures unmeasured and use the signs.
 - Record what the person has under these names, so that the plan stops asking: `oven` (its limit is the highest setting), `baking-tray`, `scale`, `bowl`, `knife`, `wire-rack`, `oven-gloves`, `tea-towel`. Only oven, tray and paper need a limit.
 - Before the dough is mixed, suggest printing the sheet of the approved plan (`export plan`), or keeping it open on another device. It holds everything the person needs if you stop in the middle of a bake. The sheet does not know changes agreed to later: have the person write those on it.
-- A first bake should follow the recipe unchanged, so that there is something to compare with.
+- A first bake should follow the approved personal adaptation unchanged, so that there is something to compare with. Record the source, actual measurements and any deviations; source facts, assumptions, and results are separate. Do not claim a professional source is an experiment you have performed.
 
 ## During the bake
 

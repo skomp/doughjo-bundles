@@ -4,9 +4,20 @@ Product bundles for [Doughjo](https://github.com/skomp/doughjo), a Claude Code p
 
 | Bundle | Version | Product | State |
 |---|---|---|---|
-| [`broetchen`](broetchen/) | 0.1.0 | German bread rolls (Brötchen) from a direct yeast dough | The recipe is a hypothesis and has not been baked yet |
+| [`broetchen`](broetchen/) | 0.2.0 | German bread rolls (Brötchen) | Two professional source references; the executable same-day scaffold remains an untested hypothesis |
 
 `catalog.json` is the list Doughjo reads to find them.
+
+### Brötchen: professional reference recipes
+
+- [With roll improver (Sächsische Bäckerfachschule)](broetchen/knowledge/reference-school-direct.md)
+- [Without roll improver, long fermentation (Sächsische Bäckerfachschule)](broetchen/knowledge/reference-school-long.md)
+
+The coach starts with the appropriate source, then derives a personal recipe from it.
+The existing `direct-baseline` is retained as an executable compatibility scaffold, not
+as a professionally sourced recipe. The long-fermentation source is reference-only
+until the engine supports its distinct workflow ([Doughjo #11](https://github.com/skomp/doughjo/issues/11)).
+Neither reference provides a complete executable home-baking plan.
 
 ## Validate
 

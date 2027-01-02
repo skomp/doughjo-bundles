@@ -1,12 +1,14 @@
 {
   "id": "broetchen",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "schema_version": 1,
   "name": {"en": "German bread rolls", "de": "Brötchen"},
   "recipe_schema": "schemas/recipe.json",
   "workflow": "workflows/direct-yeast-dough.json",
   "baseline_recipes": ["recipes/direct-baseline.json"],
   "knowledge": [
+    "knowledge/reference-school-direct.md",
+    "knowledge/reference-school-long.md",
     "knowledge/flour-and-hydration.md",
     "knowledge/formula.md",
     "knowledge/dough-temperature.md",

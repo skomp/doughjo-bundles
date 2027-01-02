@@ -311,6 +311,29 @@ class BroetchenTest(unittest.TestCase):
         manifest = load(self.ROOT / "bundle.json")
         self.assertEqual(manifest["baseline_recipes"], ["recipes/direct-baseline.json"])
 
+    def test_school_references_are_registered_but_not_executable_recipes(self):
+        manifest = load(self.ROOT / "bundle.json")
+        instructions = (self.ROOT / "instructions.md").read_text(encoding="utf-8")
+        for filename, ident, expected in (
+                ("reference-school-direct.md", "school-direct",
+                 ("1000 g | 500 g | 100%", "600 ml | 300 ml | 60%",
+                  "25 g | 12.5 g | 2.5%", "40 g | 20 g | 4%",
+                  "24 °C", "2 + 5 min", "60 min", "20 min")),
+                ("reference-school-long.md", "school-long",
+                 ("1000 g | 500 g | 100%", "600 ml | 300 ml | 60%",
+                  "1 g | 0.5 g | 0.1%", "20 °C", "18 h", "2–3 times"))):
+            path = "knowledge/" + filename
+            self.assertIn(path, manifest["knowledge"])
+            self.assertNotIn(path, manifest["baseline_recipes"])
+            self.assertIn(path, instructions)
+            reference = (self.ROOT / path).read_text(encoding="utf-8")
+            self.assertIn(f"`{ident}`", reference)
+            self.assertIn("Sächsische Bäckerfachschule", reference)
+            self.assertIn("Not specified / Nicht angegeben", reference)
+            self.assertIn("not a Doughjo-tested recipe", reference)
+            for value in expected:
+                self.assertIn(value, reference)
+
     def test_every_source_tag_is_listed_and_used(self):
         folder = self.ROOT / "knowledge"
         listed = set(re.findall(r"^\| ([a-z-]+) \|", (folder / "references.md").read_text(), re.M))
@@ -396,6 +419,12 @@ class BroetchenPlanTest(unittest.TestCase):
 
     def codes(self, plan):
         return [(finding["level"], finding["code"]) for finding in plan["findings"]]
+
+    def test_installed_school_references_are_visible_to_the_coach(self):
+        files = self.doughjo("bundle", "read", "broetchen")["files"]
+        names = {entry["file"] for entry in files}
+        self.assertIn("knowledge/reference-school-direct.md", names)
+        self.assertIn("knowledge/reference-school-long.md", names)
 
     def test_everything_there_and_rated_gives_no_finding(self):
         self.own(oven=250, baking_tray=230, baking_paper=220)
