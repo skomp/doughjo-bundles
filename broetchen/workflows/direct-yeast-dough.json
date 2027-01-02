@@ -194,6 +194,69 @@
       "equipment": ["bowl", "tea-towel"]
     },
     {
+      "id": "form-ball",
+      "phase": "bulk-fermentation",
+      "operation": "shape",
+      "title": {
+        "en": "Form the dough ball (Ballen)",
+        "de": "Teigballen formen"
+      },
+      "instruction": {
+        "en": "Bring the whole batch together into a loose, smooth ball without tearing the surface. Cover it on the clean worktop. This is the large dough ball, not the individual rolls.",
+        "de": "Den gesamten Teig vorsichtig zu einem lockeren, glatten Ballen formen, ohne die Oberfläche einzureißen. Auf der sauberen Arbeitsfläche abdecken. Gemeint ist der große Teigballen, noch nicht die einzelnen Brötchen."
+      },
+      "duration_minutes": {
+        "earliest": 2,
+        "min": 3,
+        "max": 5
+      },
+      "readiness": [
+        {
+          "en": "The whole dough is a relaxed ball with intact surface.",
+          "de": "Der gesamte Teig ist ein lockerer Ballen mit intakter Oberfläche."
+        }
+      ],
+      "check_in": {
+        "en": "Is the large dough ball formed?",
+        "de": "Ist der große Teigballen geformt?"
+      },
+      "equipment": [
+        "tea-towel"
+      ]
+    },
+    {
+      "id": "ball-rest",
+      "phase": "bulk-fermentation",
+      "operation": "rest",
+      "title": {
+        "en": "Rest the dough ball (Ballengare)",
+        "de": "Ballengare"
+      },
+      "instruction": {
+        "en": "Let the covered large dough ball relax before dividing it into individual rolls.",
+        "de": "Den abgedeckten großen Teigballen vor dem Teilen in einzelne Brötchen entspannen lassen."
+      },
+      "passive": true,
+      "duration_minutes": {
+        "earliest": 20,
+        "min": 20,
+        "max": 20
+      },
+      "readiness": [
+        {
+          "en": "The ball is relaxed enough to divide.",
+          "de": "Der Ballen ist entspannt genug zum Teilen."
+        }
+      ],
+      "check_in": {
+        "en": "Is the ball relaxed and ready to divide?",
+        "de": "Ist der Ballen entspannt und bereit zum Teilen?"
+      },
+      "equipment": [
+        "tea-towel"
+      ]
+    },
+    {
       "id": "divide",
       "phase": "dividing",
       "operation": "divide",

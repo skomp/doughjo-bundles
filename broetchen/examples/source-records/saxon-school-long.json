@@ -1,0 +1,80 @@
+{
+  "id": "saxon-school-long",
+  "publisher": "Sächsische Bäckerfachschule Dresden-Helmsdorf e.V.",
+  "accessed": "2027-01-02",
+  "kind": "professional-reference",
+  "yeast_type": null,
+  "title": {
+    "en": "Wheat rolls without improver",
+    "de": "Brötchen ohne Backmittel"
+  },
+  "source_urls": [
+    "https://www.oekolandbau.de/bio-im-alltag/bio-geniessen/bio-rezepte/zubereitung/broetchen-ohne-backmittel/",
+    "https://www.oekolandbau.de/fileadmin/redaktion/dokumente/lehrer/0005A88AEEAD13799C196666C0A87836.0.pdf"
+  ],
+  "ingredients": {
+    "flour_type_550": {
+      "amount": 1000,
+      "unit": "g"
+    },
+    "water": {
+      "amount": 600,
+      "unit": "g"
+    },
+    "salt": {
+      "amount": 20,
+      "unit": "g"
+    },
+    "yeast": {
+      "amount": 1,
+      "unit": "g"
+    }
+  },
+  "process": {
+    "target_dough_temperature_c": 20,
+    "kneading": "gentle",
+    "bulk_minutes": 1080,
+    "degassing_count": {
+      "min": 2,
+      "max": 3
+    },
+    "example_schedule": [
+      {
+        "elapsed_minutes": 0,
+        "operation": "mix"
+      },
+      {
+        "elapsed_minutes": 360,
+        "operation": "degas"
+      },
+      {
+        "elapsed_minutes": 720,
+        "operation": "degas"
+      },
+      {
+        "elapsed_minutes": 1080,
+        "operation": "ball-rest"
+      },
+      {
+        "elapsed_minutes": 1140,
+        "operation": "proof"
+      },
+      {
+        "elapsed_minutes": 1260,
+        "operation": "bake"
+      }
+    ]
+  },
+  "unspecified": [
+    "yeast_type",
+    "kneading_duration",
+    "room_temperature_c",
+    "pieces",
+    "shaping",
+    "proof_temperature_c",
+    "oven_settings",
+    "steam",
+    "baking_duration"
+  ],
+  "runnable_adaptation": null
+}

@@ -2,7 +2,7 @@
 
 > **History, not a recommendation.** This is the record of one bake. It is not validated, not a
 > target and not a starting recipe, and the bundle does not offer it as one. Start with
-> `recipes/direct-baseline.json`. Figures and gaps are kept as they were recorded.
+> `recipes/saxon-school-direct.json`. Figures and gaps are kept as they were recorded.
 
 Goal: classic artisan German scored wheat rolls; direct dough without preferment or overnight fermentation.
 

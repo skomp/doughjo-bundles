@@ -1,8 +1,8 @@
 # Fermentation (Gare)
 
-Two rises: the first in one piece (Stockgare), the last as shaped rolls (Stückgare).
+The direct school reference distinguishes bulk fermentation (Stockgare), large-ball rest (Ballengare) and the later proof of individual rolls (Stückgare). The home workflow also has a short rest after rounding individual rolls.
 
-**Time is a hint.** The baseline expects 45 to 90 minutes and then 40 to 70. In a warm kitchen it can be 30 and 25. These times are our own estimate for 2% fresh yeast, dough of about 25 °C and a kitchen of 20 to 25 °C. No source we opened gives them. The recipes we compared are faster for a reason:
+**Time is a hint.** The direct school source gives 60 minutes bulk and 20 minutes ball rest. The home workflow estimates 40 to 70 minutes for final proof, with a first check at 25 minutes. These final-proof times are hypotheses. Use the actual plan and signs; see `saxon-school-references.md` for the different long process. Compare these other sources:
 
 - A bakery recipe has about 3% yeast, a sourdough and a yeast pre-dough. It rests 30 minutes, then another 30 in large pieces, then proves about 55 minutes at 28 to 32 °C [weinheim].
 - A home recipe has 6% yeast and a one-hour pre-dough. It rests about 30 minutes and proves about an hour in a warm place [kuechengoetter-kaiser].
@@ -27,8 +27,8 @@ The test is not certain: cold or very wet dough and weak flour mislead [perfect-
 
 **Yeast types.** Do not swap gram for gram.
 
-- Fresh yeast (Frischhefe): 10 g for the baseline. It should smell fresh and crumble. Dissolve it in the water.
-- Dried yeast (Trockenhefe): 1 g replaces about 3 g of fresh [test-yeast]. For 10 g fresh that is a little over 3 g, a little under half a 7 g packet. Most German packets are stirred into the flour [utopia-yeast]; the packet has the last word. This is a new recipe revision.
+- Fresh yeast (Frischhefe): 12.5 g for the direct school adaptation. It should smell fresh and crumble. Dissolve it in the water.
+- Dried yeast (Trockenhefe): 1 g replaces about 3 g of fresh [test-yeast]. For 12.5 g fresh that is about 4.2 g, if the packet confirms that ratio. The long reference uses far less yeast and needs a precise scale. Most German packets are stirred into the flour [utopia-yeast]; the packet has the last word. This is a new recipe revision.
 
 **More yeast** is faster, but too much leaves a yeasty smell and taste [wikipedia-broetchen].
 

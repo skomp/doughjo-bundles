@@ -301,15 +301,37 @@ class BroetchenTest(unittest.TestCase):
             self.assertTrue(repeated_plan_values(item, text), text)
         self.assertEqual(repeated_plan_values(item, "It needs about 45 × 37 cm."), [])
 
-    def test_baseline_is_a_plain_hypothesis(self):
-        recipe = load(self.ROOT / "recipes" / "direct-baseline.json")
-        self.assertEqual({i["id"] for i in recipe["ingredients"]}, {"flour", "water", "salt", "yeast"})
+    def test_direct_school_adaptation_preserves_the_reference_formula(self):
+        recipe = load(self.ROOT / "recipes" / "saxon-school-direct.json")
+        self.assertEqual({i["id"]: i["mass_g"] for i in recipe["ingredients"]},
+                         {"flour": 500, "water": 300, "salt": 10, "yeast": 12.5, "improver": 20, "margarine": 7.5})
         self.assertEqual((recipe["status"], recipe["revision"]), ("hypothesis", 1))
         self.assertEqual(recipe["formula"]["yeast_type"], "fresh")
 
-    def test_only_the_baseline_is_offered(self):
+    def test_professional_references_and_home_adaptation_are_separate(self):
+        direct = load(self.ROOT / "examples" / "source-records" / "saxon-school-direct.json")
+        long = load(self.ROOT / "examples" / "source-records" / "saxon-school-long.json")
+        recipe = load(self.ROOT / direct["runnable_adaptation"])
+        source_names = {"flour": "flour_type_550", "water": "water", "salt": "salt",
+                        "yeast": "yeast", "margarine": "margarine", "improver": "roll_improver"}
+        for item in recipe["ingredients"]:
+            self.assertEqual(item["mass_g"] * 2, direct["ingredients"][source_names[item["id"]]]["amount"])
+        self.assertEqual(recipe["formula"]["target_dough_temperature_c"], {"min": 24, "max": 24})
+        self.assertEqual(recipe["step_overrides"]["bulk"]["duration_minutes"]["min"], 60)
+        workflow = load(self.ROOT / "workflows" / "direct-yeast-dough.json")
+        order = [step["id"] for step in workflow["steps"]]
+        self.assertLess(order.index("bulk"), order.index("ball-rest"))
+        self.assertLess(order.index("ball-rest"), order.index("divide"))
+        self.assertEqual(workflow["steps"][order.index("ball-rest")]["duration_minutes"]["min"], 20)
+        self.assertEqual(long["ingredients"]["yeast"], {"amount": 1, "unit": "g"})
+        self.assertEqual(long["process"]["bulk_minutes"], 1080)
+        self.assertEqual([x["elapsed_minutes"] for x in long["process"]["example_schedule"]
+                          if x["operation"] == "degas"], [360, 720])
+        self.assertIsNone(long["runnable_adaptation"])
+
+    def test_only_the_runnable_school_adaptation_is_offered(self):
         manifest = load(self.ROOT / "bundle.json")
-        self.assertEqual(manifest["baseline_recipes"], ["recipes/direct-baseline.json"])
+        self.assertEqual(manifest["baseline_recipes"], ["recipes/saxon-school-direct.json"])
 
     def test_every_source_tag_is_listed_and_used(self):
         folder = self.ROOT / "knowledge"
@@ -390,7 +412,7 @@ class BroetchenPlanTest(unittest.TestCase):
         self.doughjo("profile", "update", "--input", "-", "--expect-revision", str(revision),
                      given={"equipment": equipment})
 
-    def plan(self, recipe="direct-baseline", overrides=None, language="en"):
+    def plan(self, recipe="saxon-school-direct", overrides=None, language="en"):
         return self.doughjo("plan", "create", "--recipe", recipe, "--language", language,
                             "--input", "-", given={"step_overrides": overrides or {}})
 
@@ -410,9 +432,9 @@ class BroetchenPlanTest(unittest.TestCase):
 
     def store_own(self, ident, changes, **parts):
         """Store a personal copy of the baseline with ``changes`` as its overrides and other ``parts``."""
-        recipe = self.doughjo("recipe", "get", "direct-baseline")
+        recipe = self.doughjo("recipe", "get", "saxon-school-direct")
         own = {key: value for key, value in recipe.items() if key != "revision"} | {
-            "id": ident, "parent_revision": None, "step_overrides": changes,
+            "id": ident, "parent_revision": None, "step_overrides": recipe["step_overrides"] | changes,
             "derived_from": {"id": recipe["id"], "revision": recipe["revision"]}} | parts
         self.doughjo("recipe", "create", "--input", "-", given=own)
 
@@ -430,8 +452,8 @@ class BroetchenPlanTest(unittest.TestCase):
         codes = set(workflow["settings"]) | {
             value for item in workflow["settings"].values() for value in item.get("values", {}) if "_" in value}
         codes |= {code.replace("_", " ") for code in codes}
-        heat = {("direct-baseline", "en"): "Heat: top and bottom heat",
-                ("direct-baseline", "de"): "Heizart: Ober-/Unterhitze",
+        heat = {("saxon-school-direct", "en"): "Heat: top and bottom heat",
+                ("saxon-school-direct", "de"): "Heizart: Ober-/Unterhitze",
                 ("my-fan", "en"): "Heat: fan", ("my-fan", "de"): "Heizart: Umluft"}
         for (recipe, language), words in heat.items():
             sheet = self.sheet(self.plan(recipe), language)
@@ -448,17 +470,19 @@ class BroetchenPlanTest(unittest.TestCase):
         self.own(oven=250, baking_tray=230)
         dried = {"en": "Instant dried yeast", "de": "Trockenhefe"}
         shelf = {name: {"settings": {"shelf": "lower"}} for name in ("load", "bake-closed", "vent", "bake-finish")}
-        recipe = self.doughjo("recipe", "get", "direct-baseline")
-        ingredients = [item | ({"name": dried, "mass_g": 3.3} if item["id"] == "yeast" else {})
+        recipe = self.doughjo("recipe", "get", "saxon-school-direct")
+        ingredients = [item | ({"name": dried, "mass_g": 4.2} if item["id"] == "yeast" else {})
                        for item in recipe["ingredients"]]
-        self.store_own("my-dried", shelf, ingredients=ingredients, pieces={"count": 6, "target_mass_g": 135},
-                       formula=recipe["formula"] | {"yeast_type": "instant", "dough_mass_g": 823.3})
+        self.store_own("my-dried", shelf, ingredients=ingredients, pieces={"count": 6, "target_mass_g": 138},
+                       formula=recipe["formula"] | {"yeast_type": "instant", "dough_mass_g": 841.7,
+                                                   "handling_allowance_g": 13.7,
+                                                   "bakers_percent": recipe["formula"]["bakers_percent"] | {"yeast": 0.84}})
         plan = self.plan("my-dried")
         self.assertEqual(plan["findings"], [])
         expected = {
-            "en": ("Instant dried yeast: **3.3 g**", "Pieces: 6 of 135 g", "Dried yeast: take the amount",
+            "en": ("Instant dried yeast: **4.2 g**", "Pieces: 6 of 138 g", "yeast according to its type",
                    "Shelf: lower third", r"\bnine\b", "for example", r"\bmiddle (?:shelf|level)|Shelf: middle"),
-            "de": ("Trockenhefe: **3,3 g**", "Stücke: 6 zu je 135 g", "Trockenhefe: die Menge",
+            "de": ("Trockenhefe: **4,2 g**", "Stücke: 6 zu je 138 g", "Hefe entsprechend ihrer Art",
                    "Einschubhöhe: unteres Drittel", r"\bneun\b", "zum Beispiel", r"in der Mitte|in die Mitte|mittlere|: Mitte")}
         for language, (yeast, pieces, use, height, nine, example, middle) in expected.items():
             sheet = self.sheet(plan, language)
